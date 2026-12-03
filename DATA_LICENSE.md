@@ -1,6 +1,7 @@
 # Data and software licensing
 
-The MIT licence in `LICENSE` covers **the code in this repository**. The data and the
+The MIT licence in `LICENSE` covers **only the code written for this project**
+(`scripts/`, `configs/`, `docs/`) — see [`NOTICE.md`](NOTICE.md). The data and the
 external programs have their own terms, listed here.
 
 ## 1. Structures and metadata — RCSB PDB

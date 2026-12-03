@@ -548,8 +548,9 @@ contents of `scripts/`, `configs/` and `docs/`. It does **not** extend to the ex
 programs above, which keep their own licences and are not included here, nor to the
 PDB-derived data. Coordinates and metadata in `structures/` and `data/` derive from RCSB
 PDB archive files, which wwPDB policy places under **CC0 1.0**; attribution to the
-original depositors is encouraged. Full breakdown, including what is deliberately absent
-and why: [`DATA_LICENSE.md`](DATA_LICENSE.md).
+original depositors is encouraged. Scope statement: [`NOTICE.md`](NOTICE.md). Full
+breakdown, including what is deliberately absent and why:
+[`DATA_LICENSE.md`](DATA_LICENSE.md).
 
 ---
 
