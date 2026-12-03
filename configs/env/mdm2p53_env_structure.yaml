@@ -1,0 +1,22 @@
+# structure — P1. 수용체 준비(gemmi), 포켓 탐지(fpocket/P2Rank), 복합체 예측(Boltz-2).
+#
+# 분리 이유: boltz 는 자체 torch 휠을 끌고 오고, P2Rank 는 JVM 이 필요하다.
+# core 에 넣으면 core 가 수 GB 가 되고 P0 스모크가 CI 에서 못 돈다.
+# DockQ 는 pip 전용이다.
+name: mdm2p53-structure
+channels: [conda-forge, bioconda]
+dependencies:
+  - python=3.11
+  - gemmi>=0.6
+  - rdkit>=2024.03
+  - openbabel>=3.1
+  - fpocket
+  - openjdk>=17          # P2Rank 는 JAR 이다 (scripts/setup_external.sh 로 받는다)
+  - numpy
+  - pandas
+  - pyyaml
+  - jsonschema>=4.18
+  - pip
+  - pip:
+      - boltz            # 8GB 에 들어가는지 P1b 에서 피크 VRAM 을 측정해 기록한다
+      - DockQ

@@ -1,0 +1,13 @@
+target,arm,status,structure_file,structure_sha256,n_crystal,n_pred,n_recovered,recall,precision
+mdm2p53,reference,ok,mdm2p53_reference.pdb,af602b4edc34a076d059838c731b280368f562659213f330e7f1a21a4852f297,22,,,,
+mdm2p53,B_boltz2,ok,mdm2p53_mdm2_p53_model_4_B_boltz2.pdb,164d6080f5907de36d935d92ea6e0372f2d9da68bf1e9df730379bd218cf8060,22,12.0,11.0,0.5,0.917
+mdm2p53,C1,ok,mdm2p53_mdm2_p53_model_4_C1.pdb,a943e34e84f207c4b0be0d77caa39e9595f560627aface6c6dd1fdf17e5ecf70,22,16.0,13.0,0.591,0.812
+mdm2p53,C2b,ok,mdm2p53_mdm2_p53_model_4_C2b.pdb,f2db500fc1478ef0c63c2e9b9b46a4c120d967a36511a12caa36a12ebed4c26f,22,21.0,15.0,0.682,0.714
+36ou,reference,ok,36ou_reference.pdb,796fe0ac552dbd7ccc44cd84f5736846615c05810d888b7534c41ac17710e4cb,14,,,,
+36ou,B_boltz2,ok,36ou_36ou_model_1_B_boltz2.pdb,9c54b37e171bda5b41c88a4a4161198b85404b0718bbc340ccde8753dd978c4b,14,14.0,9.0,0.643,0.643
+36ou,C1,ok,36ou_36ou_model_1_C1.pdb,5cbb4230c1b4777797fbc3823c82e3fdd20b4757f700a070868796cefb81864d,14,18.0,9.0,0.643,0.5
+36ou,C2b,ok,36ou_36ou_model_1_C2b.pdb,bb6d6433086df27aed2333afc785a494440a85831f9d79c15cc5a4a3e9506df3,14,23.0,10.0,0.714,0.435
+8kdx,reference,ok,8kdx_reference.pdb,38ba701cb6f20b2ff38cbc458e4639200b2f32fb902a537eac0aa0e219249d12,8,,,,
+8kdx,B_boltz2,ok,8kdx_8kdx_model_4_B_boltz2.pdb,01f6ca088b61104f704de013d6c515ba3516eed0c7af7f5052b7d3398721de5d,8,11.0,5.0,0.625,0.455
+8kdx,C1,ok,8kdx_8kdx_model_4_C1.pdb,9ef45487b7a78c0272f460d6b0759b57fe06508d1bcb158d8159cc65f0918ab4,8,9.0,5.0,0.625,0.556
+8kdx,C2b,ok,8kdx_8kdx_model_4_C2b.pdb,b3c0ebb68ecbd76dab88d6d258f6e5a9006a94908c30c654ab757f5d7b180199,8,14.0,3.0,0.375,0.214

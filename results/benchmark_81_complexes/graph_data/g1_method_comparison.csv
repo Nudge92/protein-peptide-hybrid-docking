@@ -1,0 +1,317 @@
+set,method,information_given,scale,pdb_id,dockq,capri
+set49,Boltz-2 co-folding,sequence only,in-house,1b6j,0.5295,medium
+set49,Boltz-2 co-folding,sequence only,in-house,1bhf,0.3087,acceptable
+set49,Boltz-2 co-folding,sequence only,in-house,1elr,0.9965,high
+set49,Boltz-2 co-folding,sequence only,in-house,1fiv,0.0669,incorrect
+set49,Boltz-2 co-folding,sequence only,in-house,1jq8,0.9629,high
+set49,Boltz-2 co-folding,sequence only,in-house,1nh0,0.8666,high
+set49,Boltz-2 co-folding,sequence only,in-house,2pv1,0.9748,high
+set49,Boltz-2 co-folding,sequence only,in-house,2qbw,0.6136,medium
+set49,Boltz-2 co-folding,sequence only,in-house,2v88,0.8835,high
+set49,Boltz-2 co-folding,sequence only,in-house,2vpe,0.9062,high
+set49,Boltz-2 co-folding,sequence only,in-house,3ery,0.97,high
+set49,Boltz-2 co-folding,sequence only,in-house,3fvh,0.8134,high
+set49,Boltz-2 co-folding,sequence only,in-house,3fwv,0.991,high
+set49,Boltz-2 co-folding,sequence only,in-house,3ov1,0.7987,medium
+set49,Boltz-2 co-folding,sequence only,in-house,3ove,0.5305,medium
+set49,Boltz-2 co-folding,sequence only,in-house,3s8l,0.6914,medium
+set49,Boltz-2 co-folding,sequence only,in-house,3s8n,0.6819,medium
+set49,Boltz-2 co-folding,sequence only,in-house,3s8o,0.9502,high
+set49,Boltz-2 co-folding,sequence only,in-house,3upv,0.9699,high
+set49,Boltz-2 co-folding,sequence only,in-house,4b3b,0.9513,high
+set49,Boltz-2 co-folding,sequence only,in-house,4e67,0.7206,medium
+set49,Boltz-2 co-folding,sequence only,in-house,4ezx,0.8734,high
+set49,Boltz-2 co-folding,sequence only,in-house,4h75,0.8107,high
+set49,Boltz-2 co-folding,sequence only,in-house,4mn3,0.9837,high
+set49,Boltz-2 co-folding,sequence only,in-house,4o6w,0.1053,incorrect
+set49,Boltz-2 co-folding,sequence only,in-house,4o9w,0.3572,acceptable
+set49,Boltz-2 co-folding,sequence only,in-house,4sga,0.9588,high
+set49,Boltz-2 co-folding,sequence only,in-house,4tt2,0.3518,acceptable
+set49,Boltz-2 co-folding,sequence only,in-house,4x3k,0.7666,medium
+set49,Boltz-2 co-folding,sequence only,in-house,4ynl,0.9422,high
+set49,Boltz-2 co-folding,sequence only,in-house,5a2i,0.9603,high
+set49,Boltz-2 co-folding,sequence only,in-house,5e8f,0.9525,high
+set49,Boltz-2 co-folding,sequence only,in-house,5epl,0.4444,acceptable
+set49,Boltz-2 co-folding,sequence only,in-house,5fot,0.9437,high
+set49,Boltz-2 co-folding,sequence only,in-house,5fou,0.9782,high
+set49,Boltz-2 co-folding,sequence only,in-house,5fov,0.9404,high
+set49,Boltz-2 co-folding,sequence only,in-house,5fox,0.9904,high
+set49,Boltz-2 co-folding,sequence only,in-house,5fpk,0.9611,high
+set49,Boltz-2 co-folding,sequence only,in-house,5lso,0.9004,high
+set49,Boltz-2 co-folding,sequence only,in-house,5ovc,0.9958,high
+set49,Boltz-2 co-folding,sequence only,in-house,5ovp,0.956,high
+set49,Boltz-2 co-folding,sequence only,in-house,5ovv,0.9826,high
+set49,Boltz-2 co-folding,sequence only,in-house,5wxh,0.0642,incorrect
+set49,Boltz-2 co-folding,sequence only,in-house,5yyf,0.725,medium
+set49,Boltz-2 co-folding,sequence only,in-house,6b5q,0.0345,incorrect
+set49,Boltz-2 co-folding,sequence only,in-house,6evn,0.9889,high
+set49,Boltz-2 co-folding,sequence only,in-house,6exj,0.9555,high
+set49,Boltz-2 co-folding,sequence only,in-house,6nsv,0.9914,high
+set49,Boltz-2 co-folding,sequence only,in-house,6q3q,0.9635,high
+set49,smina docking (blind),sequence only,in-house,1b6j,0.0583,incorrect
+set49,smina docking (blind),sequence only,in-house,1bhf,0.0404,incorrect
+set49,smina docking (blind),sequence only,in-house,1elr,0.5076,medium
+set49,smina docking (blind),sequence only,in-house,1fiv,0.0523,incorrect
+set49,smina docking (blind),sequence only,in-house,1jq8,0.1791,incorrect
+set49,smina docking (blind),sequence only,in-house,1nh0,0.4403,acceptable
+set49,smina docking (blind),sequence only,in-house,2pv1,0.7527,medium
+set49,smina docking (blind),sequence only,in-house,2qbw,0.5391,medium
+set49,smina docking (blind),sequence only,in-house,2v88,0.6253,medium
+set49,smina docking (blind),sequence only,in-house,2vpe,0.7123,medium
+set49,smina docking (blind),sequence only,in-house,3ery,0.1451,incorrect
+set49,smina docking (blind),sequence only,in-house,3fvh,0.0446,incorrect
+set49,smina docking (blind),sequence only,in-house,3fwv,0.4197,acceptable
+set49,smina docking (blind),sequence only,in-house,3s8o,0.4156,acceptable
+set49,smina docking (blind),sequence only,in-house,3upv,0.2414,acceptable
+set49,smina docking (blind),sequence only,in-house,4b3b,0.0549,incorrect
+set49,smina docking (blind),sequence only,in-house,4e67,0.0489,incorrect
+set49,smina docking (blind),sequence only,in-house,4ezx,0.2653,acceptable
+set49,smina docking (blind),sequence only,in-house,4h75,0.3112,acceptable
+set49,smina docking (blind),sequence only,in-house,4mn3,0.2964,acceptable
+set49,smina docking (blind),sequence only,in-house,4o6w,0.4537,acceptable
+set49,smina docking (blind),sequence only,in-house,4o9w,0.5174,medium
+set49,smina docking (blind),sequence only,in-house,4sga,0.8987,high
+set49,smina docking (blind),sequence only,in-house,4tt2,0.2291,incorrect
+set49,smina docking (blind),sequence only,in-house,4x3k,0.2678,acceptable
+set49,smina docking (blind),sequence only,in-house,4ynl,0.14,incorrect
+set49,smina docking (blind),sequence only,in-house,5a2i,0.351,acceptable
+set49,smina docking (blind),sequence only,in-house,5e8f,0.1744,incorrect
+set49,smina docking (blind),sequence only,in-house,5epl,0.3725,acceptable
+set49,smina docking (blind),sequence only,in-house,5fot,0.0283,incorrect
+set49,smina docking (blind),sequence only,in-house,5fou,0.0564,incorrect
+set49,smina docking (blind),sequence only,in-house,5fov,0.0568,incorrect
+set49,smina docking (blind),sequence only,in-house,5fox,0.0535,incorrect
+set49,smina docking (blind),sequence only,in-house,5fpk,0.0599,incorrect
+set49,smina docking (blind),sequence only,in-house,5lso,0.5328,medium
+set49,smina docking (blind),sequence only,in-house,5ovc,0.2483,acceptable
+set49,smina docking (blind),sequence only,in-house,5ovp,0.2088,incorrect
+set49,smina docking (blind),sequence only,in-house,5ovv,0.152,incorrect
+set49,smina docking (blind),sequence only,in-house,5wxh,0.0317,incorrect
+set49,smina docking (blind),sequence only,in-house,5yyf,0.0342,incorrect
+set49,smina docking (blind),sequence only,in-house,6evn,0.2391,acceptable
+set49,smina docking (blind),sequence only,in-house,6exj,0.13,incorrect
+set49,smina docking (blind),sequence only,in-house,6nsv,0.5868,medium
+set49,smina docking (blind),sequence only,in-house,6q3q,0.357,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,1b6j,0.3827,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,1bhf,0.3752,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,1elr,0.6908,medium
+set49,smina docking (site given),binding site GIVEN,in-house,1fiv,0.4236,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,1jq8,0.2457,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,1nh0,0.4236,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,2pv1,0.2031,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,2qbw,0.7704,medium
+set49,smina docking (site given),binding site GIVEN,in-house,2v88,0.6202,medium
+set49,smina docking (site given),binding site GIVEN,in-house,2vpe,0.9142,high
+set49,smina docking (site given),binding site GIVEN,in-house,3ery,0.1605,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,3fvh,0.2609,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,3fwv,0.2969,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,3s8o,0.2732,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,3upv,0.4697,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,4b3b,0.346,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,4e67,0.4687,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,4ezx,0.694,medium
+set49,smina docking (site given),binding site GIVEN,in-house,4h75,0.2239,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,4mn3,0.2919,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,4o6w,0.4631,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,4o9w,0.5151,medium
+set49,smina docking (site given),binding site GIVEN,in-house,4sga,0.8928,high
+set49,smina docking (site given),binding site GIVEN,in-house,4tt2,0.2175,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,4x3k,0.5877,medium
+set49,smina docking (site given),binding site GIVEN,in-house,4ynl,0.2177,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,5a2i,0.4883,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5e8f,0.1737,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,5epl,0.3616,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5fot,0.8848,high
+set49,smina docking (site given),binding site GIVEN,in-house,5fou,0.9778,high
+set49,smina docking (site given),binding site GIVEN,in-house,5fov,0.2336,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5fox,0.8769,high
+set49,smina docking (site given),binding site GIVEN,in-house,5fpk,0.9331,high
+set49,smina docking (site given),binding site GIVEN,in-house,5lso,0.4444,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5ovc,0.2651,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5ovp,0.2582,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5ovv,0.2525,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5wxh,0.434,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,5yyf,0.2872,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,6evn,0.2404,acceptable
+set49,smina docking (site given),binding site GIVEN,in-house,6exj,0.1705,incorrect
+set49,smina docking (site given),binding site GIVEN,in-house,6nsv,0.4965,medium
+set49,smina docking (site given),binding site GIVEN,in-house,6q3q,0.2379,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,24sq,0.2687,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,36ou,0.0514,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,7r5i,0.0194,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,7yaa,0.0448,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,7z8o,0.0222,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8alx,0.2482,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,8b2f,0.0913,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8bp4,0.2674,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,8bzc,0.0388,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8ebk,0.1364,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8gck,0.0725,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8ibp,0.0692,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8jug,0.2721,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,8kdx,0.0573,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8pfe,0.0348,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8r7s,,unscored
+postcutoff,smina docking (blind),sequence only,in-house,8s6a,0.0409,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,8sii,0.4043,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,8sp6,0.429,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,8t4r,0.3001,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,8vjp,0.0512,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,9eik,0.5774,medium
+postcutoff,smina docking (blind),sequence only,in-house,9f6s,0.3905,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,9grf,0.0341,incorrect
+postcutoff,smina docking (blind),sequence only,in-house,9mux,0.4739,acceptable
+postcutoff,smina docking (blind),sequence only,in-house,9yb9,0.0986,incorrect
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,1b6j,0.577,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,1b6j,0.53,medium
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,1bhf,0.348,acceptable
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,1bhf,0.322,acceptable
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,1elr,0.992,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,1elr,0.988,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,1fiv,0.106,incorrect
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,1fiv,0.081,incorrect
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,1jq8,0.956,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,1jq8,0.961,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,1nh0,0.881,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,1nh0,0.886,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,2pv1,0.969,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,2pv1,0.966,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,2qbw,0.614,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,2qbw,0.576,medium
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,2v88,0.895,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,2v88,0.907,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,2vpe,0.853,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,2vpe,0.86,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3ery,0.97,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3ery,0.942,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3fvh,0.892,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3fvh,0.833,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3fwv,0.988,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3fwv,0.962,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3ov1,0.926,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3ove,0.518,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3ove,0.418,acceptable
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3s8l,0.867,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3s8l,0.929,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3s8n,0.877,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3s8n,0.865,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3s8o,0.933,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3s8o,0.966,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,3upv,0.969,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,3upv,0.992,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4b3b,0.951,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4b3b,0.932,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4e67,0.845,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4e67,0.835,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4ezx,0.844,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4ezx,0.802,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4h75,0.795,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4h75,0.773,medium
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4mn3,0.948,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4mn3,0.965,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4o6w,0.093,incorrect
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4o6w,0.074,incorrect
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4o9w,0.42,acceptable
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4o9w,0.346,acceptable
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4sga,0.97,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4sga,0.975,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4tt2,0.43,acceptable
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4tt2,0.38,acceptable
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4x3k,0.753,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4x3k,0.823,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,4ynl,0.903,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,4ynl,0.936,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5a2i,0.976,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5a2i,0.97,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5e8f,0.967,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5e8f,0.931,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5epl,0.522,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5epl,0.447,acceptable
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5fot,0.957,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5fot,0.943,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5fou,0.978,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5fou,0.93,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5fov,0.958,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5fov,0.917,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5fox,0.99,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5fox,0.931,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5fpk,0.96,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5fpk,0.925,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5lso,0.913,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5lso,0.859,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5ovc,0.987,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5ovc,0.995,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5ovp,0.949,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5ovp,0.947,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5ovv,0.975,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5ovv,0.949,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5wxh,0.042,incorrect
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,5yyf,0.798,medium
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,5yyf,0.661,medium
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,6evn,0.98,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,6evn,0.984,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,6exj,0.947,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,6exj,0.932,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,6nsv,0.991,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,6nsv,0.962,high
+set49,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,6q3q,0.97,high
+set49,Boltz-2 co-folding,sequence only,official --capri_peptide,6q3q,0.959,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,24sq,0.061,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,24sq,0.052,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,36ou,0.831,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,36ou,0.731,medium
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,7r5i,0.031,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,7r5i,0.03,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,7yaa,0.314,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,7yaa,0.266,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,7z8o,0.012,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,7z8o,0.013,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8alx,0.147,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8alx,0.134,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8b2f,0.961,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8b2f,0.865,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8bp4,0.925,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8bp4,0.92,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8bzc,0.958,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8bzc,0.871,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8ebk,0.627,medium
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8ebk,0.488,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8gck,0.944,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8gck,0.888,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8ibp,0.137,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8ibp,0.135,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8jug,0.745,medium
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8jug,0.41,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8kdx,0.177,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8kdx,0.142,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8pef,0.6,medium
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8pef,0.57,medium
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8pfe,0.922,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8pfe,0.925,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8q64,0.773,medium
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8q64,0.728,medium
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8s6a,0.23,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8s6a,0.177,incorrect
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8sii,0.519,medium
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8sii,0.446,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8sp6,0.877,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8sp6,0.892,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8t4r,0.367,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8t4r,0.295,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,8vjp,0.911,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,8vjp,0.91,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9eik,0.907,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9eik,0.878,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9f6s,0.878,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9f6s,0.83,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9grf,0.236,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9hfv,0.285,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9hfv,0.257,acceptable
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9mux,0.896,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9mux,0.85,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9mxd,0.814,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9mxd,0.78,medium
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9syn,0.914,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9syn,0.865,high
+postcutoff,Boltz-2 co-folding,sequence only,official DockQ 2.1.3,9yb9,0.938,high
+postcutoff,Boltz-2 co-folding,sequence only,official --capri_peptide,9yb9,0.876,high

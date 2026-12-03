@@ -1,0 +1,4 @@
+scale,set49_clusters,set49_median,set49_high,postcutoff_clusters,postcutoff_median,postcutoff_high,diff_median,ci95_low,ci95_high,mwu_p,verdict
+"in-house (CA, 5 A)",22,0.911,16/22,13,0.878,8/13,0.033,-0.066,0.376,0.1565,구분 안 됨
+official DockQ 2.1.3,22,0.91,16/22,13,0.878,9/13,0.032,-0.072,0.201,0.2255,구분 안 됨
+official --capri_peptide,22,0.9,16/22,13,0.85,8/13,0.05,-0.028,0.484,0.0422,구분 안 됨

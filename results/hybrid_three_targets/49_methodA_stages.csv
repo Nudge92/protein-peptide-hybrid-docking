@@ -1,0 +1,16 @@
+target,stage,n,median,best,score_top1,n_distinct_dockq,n_distinct_score,n_improved,n_worsened
+mdm2p53,A1 rigidbody,200,0.301,0.348,0.283,4.0,21.0,,
+mdm2p53,A2 flexref,20,0.269,0.269,0.221,2.0,2.0,,
+mdm2p53,A3 emref,20,0.28,0.28,0.22,2.0,2.0,,
+mdm2p53,paired_rigid_to_flexref,20,-0.014,,,,,0.0,20.0
+mdm2p53,paired_flexref_to_emref,20,0.011,,,,,11.0,0.0
+36ou,A1 rigidbody,200,0.281,0.401,0.257,98.0,199.0,,
+36ou,A2 flexref,20,0.269,0.296,0.287,19.0,20.0,,
+36ou,A3 emref,20,0.273,0.295,0.244,17.0,20.0,,
+36ou,paired_rigid_to_flexref,20,0.005,,,,,8.0,4.0
+36ou,paired_flexref_to_emref,20,0.0005,,,,,2.0,0.0
+8kdx,A1 rigidbody,200,0.152,0.344,0.244,86.0,195.0,,
+8kdx,A2 flexref,20,0.168,0.281,0.16,20.0,20.0,,
+8kdx,A3 emref,20,0.1775,0.299,0.18,19.0,20.0,,
+8kdx,paired_rigid_to_flexref,20,-0.0075,,,,,4.0,10.0
+8kdx,paired_flexref_to_emref,20,0.001,,,,,6.0,0.0

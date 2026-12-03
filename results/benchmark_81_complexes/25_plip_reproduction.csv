@@ -1,0 +1,10 @@
+structure,n_crystal,n_predicted,n_recovered,recall,precision,hydrophobic_interaction_crystal,hydrophobic_interaction_recovered,hydrophobic_interaction_recall,hydrogen_bond_crystal,hydrogen_bond_recovered,hydrogen_bond_recall,salt_bridge_crystal,salt_bridge_recovered,salt_bridge_recall,pi_stack_crystal,pi_stack_recovered,pi_stack_recall
+01_crystal_1YCR,22,22,22,1.0,1.0,12,12,1.0,7,7,1.0,3,3,1.0,0,0,
+02_crystal_4HFZ,22,16,13,0.591,0.812,12,8,0.667,7,3,0.429,3,2,0.667,0,0,
+03_boltz2_best_dockq,22,12,11,0.5,0.917,12,8,0.667,7,1,0.143,3,2,0.667,0,0,
+04_boltz2_highest_confidence,22,12,9,0.409,0.75,12,6,0.5,7,1,0.143,3,2,0.667,0,0,
+05_boltz2_median_dockq,22,15,11,0.5,0.733,12,8,0.667,7,1,0.143,3,2,0.667,0,0,
+06_haddock3_best_score,22,6,2,0.091,0.333,12,2,0.167,7,0,0.0,3,0,0.0,0,0,
+07_haddock3_best_dockq,22,11,3,0.136,0.273,12,2,0.167,7,1,0.143,3,0,0.0,0,0,
+08_template_baseline,22,11,9,0.409,0.818,12,5,0.417,7,2,0.286,3,2,0.667,0,0,
+09_extended_baseline,22,10,1,0.045,0.1,12,1,0.083,7,0,0.0,3,0,0.0,0,0,

@@ -1,0 +1,4 @@
+target,model,model_id,model_path,arm,status,dockq,irmsd,lrmsd,fnat,ilrmsd,score,wall_s,returncode,convert_max_shift_A,note
+36ou_C2actrl,36ou_model_0.cif,36ou_C2actrl_boltz_results_36ou_36ou_model_0,work/boltz/36ou_seed20261128/out/boltz_results_36ou/predictions/36ou/36ou_model_0.cif,C2a,ok,0.244,3.731,10.91,0.216,11.183,-14.095,20.7,0,0.00081,
+36ou_C2actrl,36ou_model_1.cif,36ou_C2actrl_boltz_results_36ou_36ou_model_1,work/boltz/36ou_seed20261128/out/boltz_results_36ou/predictions/36ou/36ou_model_1.cif,C2a,ok,0.228,3.664,10.885,0.162,11.027,-10.96,20.8,0,0.000849,
+36ou_C2actrl,36ou_model_2.cif,36ou_C2actrl_boltz_results_36ou_36ou_model_2,work/boltz/36ou_seed20261128/out/boltz_results_36ou/predictions/36ou/36ou_model_2.cif,C2a,ok,0.31,2.696,8.004,0.162,7.962,-37.923,21.1,0,0.000814,

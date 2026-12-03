@@ -1,0 +1,4 @@
+target,pdb_id,receptor,peptide,binding_mode,resolution_A,release_date,receptor_len,peptide_len,total_residues,after_training_cutoff,hetero_atoms,receptor_state
+mdm2p53,1YCR,MDM2 N-terminal domain,p53 TAD,alpha helix,2.6,1997-11-19,109,15,124,False,none,holo
+36ou,36OU,PSD-95 PDZ3 (DLG4),CRIPT,extended / beta-strand addition,1.35,2026-11-04,119,9,128,True,none,holo
+8kdx,8KDX,Fyn SH3 domain,tau 212-226,polyproline II,1.01,2024-02-28,61,15,76,True,none,holo

@@ -1,0 +1,8 @@
+stage,io,command,grade
+1 Protein and peptide input,"data/postcutoff/set_eval.tsv (TSV: pdb_id, chains, sequences)",scripts/07a_build_postcutoff_set.py --ids <file>,CV
+2 Data preprocessing,RCSB GraphQL + files.rcsb.org download; standard-AA filter,scripts/07b_select_postcutoff.py --src ... --out ...,CV
+3 Structure prediction,Boltz-2 YAML built in-loop; OOM auto-recovery by MSA truncation,scripts/07c_run_postcutoff.py --set <tsv> --work <dir>,CV
+4 Structure alignment,"receptor CA superposition, residues matched by sequence alignment",src/scoring.py::score_pair (called inside 07c),CV
+5 Structural evaluation,DockQ / iRMSD / LRMSD / Fnat,src/scoring.py  +  official DockQ via scripts/20_official_dockq.py,CV
+6 Confidence analysis,ipTM / pTM / pLDDT / interface pLDDT / PDE from confidence JSON,scripts/08a_confidence_analysis.py  +  scripts/22_confidence_recheck.py,CV
+7 Result generation,"filters F1/F2/F3, receptor-cluster medians, bootstrap + MWU",scripts/07d_compare.py,CV

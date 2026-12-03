@@ -1,0 +1,18 @@
+# md — P5. GROMACS + 분석.
+#
+# 분리 이유: gromacs 는 자체 MPI/CUDA 스택을 끌고 오고, mdanalysis 는 numpy ABI 에
+# 민감하다. **AmberTools 는 없다** — 따라서 gmx_MMPBSA 기반 MM-GBSA 재채점과
+# acpype/antechamber(GAFF2) 경로는 범위 밖이다. 리간드 힘장은 CHARMM36+CGenFF 또는
+# OpenFF 로 간다(P5 에서 결정하고 TOOL_MATRIX.md 에 근거를 남긴다).
+name: mdm2p53-md
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - gromacs>=2023
+  - mdanalysis
+  - numpy<2
+  - pandas
+  - scipy
+  - matplotlib
+  - pyyaml
+  - jsonschema>=4.18

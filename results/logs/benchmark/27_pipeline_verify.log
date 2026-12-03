@@ -1,0 +1,76 @@
+==============================================================================
+1. ENVIRONMENT ACTUALLY USED FOR THIS RE-EVALUATION
+==============================================================================
+  python   3.11.18  (/home/nudge/miniforge3/envs/boltz2/bin/python)
+  platform Linux-7.0.0-44-generic-x86_64-with-glibc2.39
+  numpy      1.26.4
+  pandas     3.0.6
+  scipy      1.13.1
+  biotite    1.6.0
+  DockQ      2.1.3
+  PLIP       3.0.1
+  PyMOL      2.5.0
+  gemmi      0.7.5
+
+==============================================================================
+2. REPRODUCIBILITY — re-run the in-house scorer on structures already on disk
+   (the repo's own src/scoring.py, same inputs, compare to committed CSV)
+==============================================================================
+pdb_id status  rerun_dockq  committed_dockq  rerun_lrmsd  committed_lrmsd  rerun_fnat  committed_fnat  dockq_delta  identical
+  36ou     ok       0.7535           0.7535       2.6319           2.6319      0.8649          0.8649    -0.000009       True
+  8vjp     ok       0.9187           0.9187       0.6657           0.6657      0.8750          0.8750     0.000023       True
+  7yaa     ok       0.2948           0.2948       9.5348           9.5348      0.3333          0.3333    -0.000046       True
+  24sq     ok       0.0432           0.0432      23.7999          23.7999      0.0000          0.0000    -0.000018       True
+  8ebk     ok       0.6119           0.6119       3.5409           3.5409      0.6316          0.6316     0.000005       True
+  9f6s     ok       0.8525           0.8525       2.6032           2.6032      1.0000          1.0000     0.000029       True
+  8bzc     ok       0.9468           0.9468       0.4513           0.4513      0.8621          0.8621     0.000013       True
+  8b2f     ok       0.9478           0.9478       1.1982           1.1982      1.0000          1.0000    -0.000041       True
+  9yb9     ok       0.9408           0.9408       1.1602           1.1602      0.9831          0.9831    -0.000013       True
+  8gck     ok       0.9358           0.9358       0.9933           0.9933      0.9667          0.9667    -0.000019       True
+  [PASS] every re-scored value matches the committed CSV at its stored precision (4 dp) (10/10)
+  [PASS] residual difference is below the CSV's stored precision (5e-05) (max |delta| = 4.55e-05; CSV holds 4 dp, so <=5e-05 is exact agreement)
+    -> in-memory recomputation is deterministic; the only difference is the 4-decimal rounding in the published CSV.
+
+  NEGATIVE CONTROL — the check must fail when it should
+    scoring 36ou's crystal against 8vjp's prediction -> DockQ nan
+  [PASS] mismatched pair is rejected (nan) or scores far from the committed value (nan = no residue correspondence found, which is the correct refusal)
+
+==============================================================================
+3. PIPELINE STAGE MAP — what is automated, with the real commands
+==============================================================================
+  [CV] 1 Protein and peptide input
+        in/out : data/postcutoff/set_eval.tsv (TSV: pdb_id, chains, sequences)
+        command: scripts/07a_build_postcutoff_set.py --ids <file>
+  [CV] 2 Data preprocessing
+        in/out : RCSB GraphQL + files.rcsb.org download; standard-AA filter
+        command: scripts/07b_select_postcutoff.py --src ... --out ...
+  [CV] 3 Structure prediction
+        in/out : Boltz-2 YAML built in-loop; OOM auto-recovery by MSA truncation
+        command: scripts/07c_run_postcutoff.py --set <tsv> --work <dir>
+  [CV] 4 Structure alignment
+        in/out : receptor CA superposition, residues matched by sequence alignment
+        command: src/scoring.py::score_pair (called inside 07c)
+  [CV] 5 Structural evaluation
+        in/out : DockQ / iRMSD / LRMSD / Fnat
+        command: src/scoring.py  +  official DockQ via scripts/20_official_dockq.py
+  [CV] 6 Confidence analysis
+        in/out : ipTM / pTM / pLDDT / interface pLDDT / PDE from confidence JSON
+        command: scripts/08a_confidence_analysis.py  +  scripts/22_confidence_recheck.py
+  [CV] 7 Result generation
+        in/out : filters F1/F2/F3, receptor-cluster medians, bootstrap + MWU
+        command: scripts/07d_compare.py
+
+==============================================================================
+4. OVERWRITE SAFETY
+==============================================================================
+  [PASS] 07c output path is hard-coded (known hazard, documented) -> re-running with a different --set WOULD overwrite the published CSV
+  [PASS] 07d input paths are hard-coded (known hazard, documented) 
+  [PASS] this package's own re-scoring script refuses to overwrite its output 
+
+  source repositories must be untouched by this work:
+  [PASS] peptide_pipeline git status is clean (0 changed files)
+  [PASS] mdm2p53 git status is clean (0 changed files)
+
+==============================================================================
+FAILURES: 0
+==============================================================================

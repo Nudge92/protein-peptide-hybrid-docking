@@ -1,0 +1,43 @@
+==============================================================================
+Reference hotspot centroids (mdm2p53 P1a, computed on 1YCR crystal)
+  PHE19: [  31.962  -23.324   -9.498]
+  TRP23: [  27.904  -20.943   -6.786]
+  LEU26: [  25.083  -23.150   -3.847]
+==============================================================================
+
+crystal peptide chain B: ETFSDLWKLLPEN  residues 17..29  (chain sizes {'A': 85, 'B': 13})
+hotspot crystal residue ids: {'PHE19': 19, 'TRP23': 23, 'LEU26': 26}
+
+==============================================================================
+Hotspot side-chain centroid vs crystal centroid  (pass = within 2.0 A)
+==============================================================================
+hotspot                       LEU26  PHE19  TRP23
+structure                                        
+01_crystal_1YCR                0.00   0.00   0.00
+02_crystal_4HFZ                0.85   0.43   0.72
+03_boltz2_best_dockq           0.79   0.25   0.49
+04_boltz2_highest_confidence   1.48   0.44   0.83
+05_boltz2_median_dockq         1.23   0.30   0.58
+06_haddock3_best_score         2.89  16.38   5.05
+07_haddock3_best_dockq         5.10  13.28   1.51
+08_template_baseline           0.89   0.52   0.75
+09_extended_baseline           5.29   4.28   7.43
+
+                   structure  n_mapped  n_pass_2A  n_assignment_correct  max_dist
+             01_crystal_1YCR         3          3                     3     0.001
+             02_crystal_4HFZ         3          3                     3     0.854
+        03_boltz2_best_dockq         3          3                     3     0.794
+04_boltz2_highest_confidence         3          3                     3     1.479
+      05_boltz2_median_dockq         3          3                     3     1.234
+      06_haddock3_best_score         3          0                     2    16.383
+      07_haddock3_best_dockq         3          1                     2    13.278
+        08_template_baseline         3          3                     3     0.886
+        09_extended_baseline         3          0                     2     7.431
+
+==============================================================================
+CONTROLS
+==============================================================================
+  positive control (crystal vs itself): 3/3 pass, max dist 0.001 A  -> PASS
+  negative control (extended baseline, DockQ 0.349): 0/3 pass -> PASS (it fails, as it must)
+
+  renumbering-invariance test (+1000 on every peptide residue id): PASS  -> the mapping is sequence-based, not number-based

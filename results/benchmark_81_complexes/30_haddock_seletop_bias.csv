@@ -1,0 +1,3 @@
+condition,n_rigid,n_selected,n_distinct_score,n_distinct_energy_vector,n_duplicate_score_rows,selected_dockq_median,notselected_dockq_median,selected_dockq_best,notselected_dockq_best,best_rigid_dockq,best_rigid_was_selected,n_tied_at_best_dockq,n_selected_from_best_tie,n_distinct_dockq_selected,n_distinct_dockq_all
+unbound_extended,200,20,21,21,179,0.283,0.302,0.3,0.348,0.348,False,33,0,2,4
+bound_from_1ycr,200,20,21,21,179,0.999,0.999,0.999,0.999,0.999,True,189,20,1,2

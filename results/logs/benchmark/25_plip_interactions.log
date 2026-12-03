@@ -1,0 +1,69 @@
+==============================================================================
+PLIP 3.0.1 typed interactions
+  crystal peptide  chain B: ETFSDLWKLLPEN  ids 17..29
+  crystal receptor chain A: 85 aa  ids 25..109
+  BOTH numberings are mapped to crystal numbering by sequence alignment.
+==============================================================================
+  01_crystal_1YCR                  chain B n_interactions  23  {'hydrophobic_interaction': 12, 'hydrogen_bond': 8, 'salt_bridge': 3}
+  02_crystal_4HFZ                  chain B n_interactions  17  {'hydrophobic_interaction': 11, 'hydrogen_bond': 4, 'salt_bridge': 2}
+  03_boltz2_best_dockq             chain B n_interactions  16  {'hydrophobic_interaction': 12, 'hydrogen_bond': 2, 'salt_bridge': 2}
+  04_boltz2_highest_confidence     chain B n_interactions  15  {'hydrophobic_interaction': 10, 'hydrogen_bond': 3, 'salt_bridge': 2}
+  05_boltz2_median_dockq           chain B n_interactions  17  {'hydrophobic_interaction': 11, 'hydrogen_bond': 4, 'salt_bridge': 2}
+  06_haddock3_best_score           chain B n_interactions   6  {'hydrophobic_interaction': 5, 'hydrogen_bond': 1}
+  07_haddock3_best_dockq           chain B n_interactions  12  {'hydrogen_bond': 7, 'hydrophobic_interaction': 4, 'pi_cation_interaction': 1}
+  08_template_baseline             chain B n_interactions  13  {'hydrophobic_interaction': 9, 'hydrogen_bond': 2, 'salt_bridge': 2}
+  09_extended_baseline             chain B n_interactions  11  {'hydrophobic_interaction': 7, 'hydrogen_bond': 3, 'pi_stack': 1}
+
+==============================================================================
+Counts by type
+==============================================================================
+type                          hydrogen_bond  hydrophobic_interaction  pi_cation_interaction  pi_stack  salt_bridge  TOTAL
+structure                                                                                                                
+01_crystal_1YCR                           8                       12                      0         0            3     23
+02_crystal_4HFZ                           4                       11                      0         0            2     17
+03_boltz2_best_dockq                      2                       12                      0         0            2     16
+04_boltz2_highest_confidence              3                       10                      0         0            2     15
+05_boltz2_median_dockq                    4                       11                      0         0            2     17
+06_haddock3_best_score                    1                        5                      0         0            0      6
+07_haddock3_best_dockq                    7                        4                      1         0            0     12
+08_template_baseline                      2                        9                      0         0            2     13
+09_extended_baseline                      3                        7                      0         0            0     10
+
+==============================================================================
+Reproduction of the crystal's interactions
+  key = (receptor residue number, peptide residue in CRYSTAL numbering, type)
+==============================================================================
+                   structure  n_crystal  n_predicted  n_recovered  recall  precision  hydrophobic_interaction_recall  hydrogen_bond_recall
+             01_crystal_1YCR         22           22           22   1.000      1.000                           1.000                 1.000
+             02_crystal_4HFZ         22           16           13   0.591      0.812                           0.667                 0.429
+        03_boltz2_best_dockq         22           12           11   0.500      0.917                           0.667                 0.143
+04_boltz2_highest_confidence         22           12            9   0.409      0.750                           0.500                 0.143
+      05_boltz2_median_dockq         22           15           11   0.500      0.733                           0.667                 0.143
+      06_haddock3_best_score         22            6            2   0.091      0.333                           0.167                 0.000
+      07_haddock3_best_dockq         22           11            3   0.136      0.273                           0.167                 0.143
+        08_template_baseline         22           11            9   0.409      0.818                           0.417                 0.286
+        09_extended_baseline         22           10            1   0.045      0.100                           0.083                 0.000
+
+CONTROLS
+  positive control (crystal vs itself) recall = 1.000 -> PASS
+  negative control (extended baseline) recall = 0.045 -> PASS (low, as it must be)
+
+==============================================================================
+Hotspot residues only (crystal p53 19 / 23 / 26)
+==============================================================================
+                              p53_19.0  p53_23.0  p53_26.0
+structure                                                 
+01_crystal_1YCR                      4         3         1
+02_crystal_4HFZ                      6         2         3
+03_boltz2_best_dockq                 6         3         1
+04_boltz2_highest_confidence         6         2         1
+05_boltz2_median_dockq               5         4         1
+06_haddock3_best_score               0         4         1
+07_haddock3_best_dockq               0         4         0
+08_template_baseline                 7         2         0
+09_extended_baseline                 1         3         0
+
+crystal partners of each hotspot (receptor residues):
+  p53 19: 61ILE 72GLN 75VAL 93VAL
+  p53 23: 57LEU 61ILE 93VAL
+  p53 26: 54LEU

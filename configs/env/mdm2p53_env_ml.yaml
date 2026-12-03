@@ -1,0 +1,24 @@
+# ml — P3/P4. torch + GNN/Transformer.
+#
+# 분리 이유: cuda 빌드가 numpy/typing-extensions 를 강하게 핀한다. 여기서만 numpy>=2 를
+# 허용하고, 다른 env 는 numpy<2 로 둔다. 8GB VRAM 이라 배치 크기는 config 로 통제한다.
+name: mdm2p53-ml
+channels: [conda-forge, pytorch, nvidia]
+dependencies:
+  - python=3.11
+  - pytorch>=2.2
+  - pytorch-cuda=12.1
+  - scikit-learn
+  - rdkit>=2024.03
+  - pandas
+  - numpy
+  - scipy
+  - matplotlib
+  - pyyaml
+  - jsonschema>=4.18
+  - pip
+  - pip:
+      - torch-geometric
+      - chemprop         # D-MPNN (P3 의 선택지 하나)
+      - transformers     # ChemBERTa (P4-a)
+      - optuna

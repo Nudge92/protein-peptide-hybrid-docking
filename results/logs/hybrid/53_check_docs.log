@@ -1,0 +1,72 @@
+0. comparator self-test (must say MISSING)
+  [MISSING] deliberate miss: '__string_that_cannot_exist__'
+   checker is live
+
+1. headline
+  [PASS] top-ranked mdm2p53 A_haddock3_final: '0.220'
+  [PASS] top-ranked mdm2p53 A_haddock3_rigid: '0.283'
+  [PASS] top-ranked mdm2p53 B_boltz2: '0.676'
+  [PASS] top-ranked mdm2p53 C_C1: '0.619'
+  [PASS] top-ranked mdm2p53 C_C2b: '0.810'
+  [PASS] top-ranked 36ou A_haddock3_final: '0.244'
+  [PASS] top-ranked 36ou A_haddock3_rigid: '0.257'
+  [PASS] top-ranked 36ou B_boltz2: '0.834'
+  [PASS] top-ranked 36ou C_C1: '0.827'
+  [PASS] top-ranked 36ou C_C2b: '0.810'
+  [PASS] top-ranked 8kdx A_haddock3_final: '0.180'
+  [PASS] top-ranked 8kdx A_haddock3_rigid: '0.244'
+  [PASS] top-ranked 8kdx B_boltz2: '0.176'
+  [PASS] top-ranked 8kdx C_C1: '0.680'
+  [PASS] top-ranked 8kdx C_C2b: '0.692'
+
+2. paired change
+  [PASS] delta 36ou C_C1: '-0.018'
+  [PASS] n_worsened 36ou C_C1: '13'
+  [PASS] delta 36ou C_C2b: '-0.029'
+  [PASS] n_worsened 36ou C_C2b: '14'
+  [PASS] delta 8kdx C_C1: '+0.000'
+  [PASS] n_worsened 8kdx C_C1: '1'
+  [PASS] delta 8kdx C_C2b: '-0.002'
+  [PASS] n_worsened 8kdx C_C2b: '2'
+  [PASS] delta mdm2p53 C_C1: '-0.024'
+  [PASS] n_worsened mdm2p53 C_C1: '14'
+  [PASS] delta mdm2p53 C_C2b: '-0.018'
+  [PASS] n_worsened mdm2p53 C_C2b: '12'
+
+3. selector quality
+  [PASS] rank_of_best mdm2p53 B_boltz2: '15'
+  [PASS] rank_of_best mdm2p53 C_C1: '2'
+  [PASS] rank_of_best mdm2p53 C_C2b: '1'
+  [PASS] rank_of_best 36ou B_boltz2: '4'
+  [PASS] rank_of_best 36ou C_C1: '1'
+  [PASS] rank_of_best 36ou C_C2b: '14'
+  [PASS] rank_of_best 8kdx B_boltz2: '13'
+  [PASS] rank_of_best 8kdx C_C1: '1'
+  [PASS] rank_of_best 8kdx C_C2b: '1'
+  [PASS] 8kdx ipTM selection loss: '0.474'
+
+4. runtime and memory
+  [PASS] max peak VRAM: '6142'
+  [PASS] total GPU seconds: '203'
+  [PASS] total models predicted: '30'
+
+5. interactions
+  [PASS] interaction recall mdm2p53 B_boltz2: '0.500'
+  [PASS] interaction recall mdm2p53 C1: '0.591'
+  [PASS] interaction recall mdm2p53 C2b: '0.682'
+  [PASS] interaction recall 36ou B_boltz2: '0.643'
+  [PASS] interaction recall 36ou C1: '0.643'
+  [PASS] interaction recall 36ou C2b: '0.643'
+  [PASS] interaction recall 8kdx B_boltz2: '0.625'
+  [PASS] interaction recall 8kdx C1: '0.125'
+  [PASS] interaction recall 8kdx C2b: '0.250'
+
+6. Method A stages
+  [PASS] distinct DockQ mdm2p53 rigidbody: '4'
+  [PASS] distinct DockQ 36ou rigidbody: '98'
+  [PASS] distinct DockQ 8kdx rigidbody: '86'
+
+7. files referenced by the docs exist
+  (checked)
+
+DOC CHECK FAILURES: 0

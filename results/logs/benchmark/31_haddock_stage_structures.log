@@ -1,0 +1,74 @@
+==============================================================================
+PER-METRIC CHANGE, one row per distinct outcome group
+==============================================================================
+
+--- bound_from_1ycr
+  group 1 (n=11 models, e.g. rigidbody_67.pdb)
+      metric           A1 rigid  A2 flexref   A3 emref    d(flex)     d(em)
+      DockQ               0.999       0.882      0.908     -0.117    +0.026   (higher better)
+      iRMSD               0.066       0.673      0.605     +0.607    -0.068   (lower better)
+      LRMSD               0.183       1.249      0.940     +1.066    -0.309   (lower better)
+      Fnat                1.000       0.833      0.875     -0.167    +0.042   (higher better)
+      HADDOCK score     -57.087    -201.494   -121.346   -144.407   +80.148   (lower better)
+  group 2 (n=9 models, e.g. rigidbody_107.pdb)
+      metric           A1 rigid  A2 flexref   A3 emref    d(flex)     d(em)
+      DockQ               0.999       0.445      0.465     -0.554    +0.020   (higher better)
+      iRMSD               0.066       2.076      2.042     +2.010    -0.034   (lower better)
+      LRMSD               0.183       5.302      5.156     +5.119    -0.146   (lower better)
+      Fnat                1.000       0.271      0.312     -0.729    +0.041   (higher better)
+      HADDOCK score     -56.963     -65.239    -35.288     -8.276   +29.951   (lower better)
+
+--- unbound_extended
+  group 1 (n=11 models, e.g. rigidbody_87.pdb)
+      metric           A1 rigid  A2 flexref   A3 emref    d(flex)     d(em)
+      DockQ               0.283       0.269      0.280     -0.014    +0.011   (higher better)
+      iRMSD               3.501       3.425      3.370     -0.076    -0.055   (lower better)
+      LRMSD               8.414       8.157      8.006     -0.257    -0.151   (lower better)
+      Fnat                0.188       0.125      0.146     -0.063    +0.021   (higher better)
+      HADDOCK score     -36.850     -58.828    -52.329    -21.978    +6.499   (lower better)
+  group 2 (n=9 models, e.g. rigidbody_58.pdb)
+      metric           A1 rigid  A2 flexref   A3 emref    d(flex)     d(em)
+      DockQ               0.300       0.221      0.220     -0.079    -0.001   (higher better)
+      iRMSD               3.598       4.046      4.063     +0.448    +0.017   (lower better)
+      LRMSD               8.462       9.634      9.661     +1.172    +0.027   (lower better)
+      Fnat                0.250       0.104      0.104     -0.146    +0.000   (higher better)
+      HADDOCK score     -31.757    -113.413    -63.624    -81.656   +49.789   (lower better)
+
+==============================================================================
+EXPORTING representative structures
+==============================================================================
+  bound_from_1ycr_group1_A1_rigid.pdb            <- rigidbody_67.pdb  DockQ 0.999
+  bound_from_1ycr_group1_A2_flexref.pdb          <- flexref_1.pdb  DockQ 0.882
+  bound_from_1ycr_group1_A3_emref.pdb            <- emref_1.pdb  DockQ 0.908
+  bound_from_1ycr_group2_A1_rigid.pdb            <- rigidbody_107.pdb  DockQ 0.999
+  bound_from_1ycr_group2_A2_flexref.pdb          <- flexref_12.pdb  DockQ 0.445
+  bound_from_1ycr_group2_A3_emref.pdb            <- emref_12.pdb  DockQ 0.465
+  unbound_extended_group1_A1_rigid.pdb           <- rigidbody_87.pdb  DockQ 0.283
+  unbound_extended_group1_A2_flexref.pdb         <- flexref_1.pdb  DockQ 0.269
+  unbound_extended_group1_A3_emref.pdb           <- emref_1.pdb  DockQ 0.280
+  unbound_extended_group2_A1_rigid.pdb           <- rigidbody_58.pdb  DockQ 0.300
+  unbound_extended_group2_A2_flexref.pdb         <- flexref_12.pdb  DockQ 0.221
+  unbound_extended_group2_A3_emref.pdb           <- emref_12.pdb  DockQ 0.220
+  reference_1YCR.pdb                             <- HADDOCK caprieval reference
+
+Aligning every exported structure onto the reference receptor (chain A only)
+                         structure  rmsd   n
+   bound_from_1ycr_group1_A1_rigid 0.001 705
+ bound_from_1ycr_group1_A2_flexref 0.700 676
+   bound_from_1ycr_group1_A3_emref 0.680 637
+   bound_from_1ycr_group2_A1_rigid 0.001 705
+ bound_from_1ycr_group2_A2_flexref 0.309 573
+   bound_from_1ycr_group2_A3_emref 0.555 626
+  unbound_extended_group1_A1_rigid 0.001 705
+unbound_extended_group1_A2_flexref 0.669 605
+  unbound_extended_group1_A3_emref 0.877 666
+  unbound_extended_group2_A1_rigid 0.001 705
+unbound_extended_group2_A2_flexref 0.413 680
+  unbound_extended_group2_A3_emref 0.519 647
+
+  ★ READ THIS AS A MEASUREMENT, NOT A FORMALITY:
+    A1 rigid-body  -> 0.001 A : the receptor is untouched, as rigid-body docking implies.
+    A2 flexref     -> 0.31-0.70 A : the RECEPTOR ITSELF moved. This is direct evidence
+      that nseg1 = -1 made interface receptor residues semi-flexible, not just the peptide.
+    A3 emref       -> 0.52-0.88 A : it keeps moving during energy minimisation.
+    (PyMOL `super` rejects outliers, so these are conservative lower bounds.)

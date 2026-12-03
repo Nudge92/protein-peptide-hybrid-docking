@@ -1,0 +1,1309 @@
+pdb_id,set,metric,confidence_value,scale,dockq,capri
+24sq,postcutoff,ipTM,0.6243422031402588,in-house,0.0432,incorrect
+24sq,postcutoff,ipTM,0.6243422031402588,official DockQ 2.1.3,0.061,incorrect
+24sq,postcutoff,ipTM,0.6243422031402588,official --capri_peptide,0.052,incorrect
+24sq,postcutoff,pTM,0.9301984310150146,in-house,0.0432,incorrect
+24sq,postcutoff,pTM,0.9301984310150146,official DockQ 2.1.3,0.061,incorrect
+24sq,postcutoff,pTM,0.9301984310150146,official --capri_peptide,0.052,incorrect
+24sq,postcutoff,interface pLDDT,0.821141242980957,in-house,0.0432,incorrect
+24sq,postcutoff,interface pLDDT,0.821141242980957,official DockQ 2.1.3,0.061,incorrect
+24sq,postcutoff,interface pLDDT,0.821141242980957,official --capri_peptide,0.052,incorrect
+24sq,postcutoff,complex pLDDT,0.88341224193573,in-house,0.0432,incorrect
+24sq,postcutoff,complex pLDDT,0.88341224193573,official DockQ 2.1.3,0.061,incorrect
+24sq,postcutoff,complex pLDDT,0.88341224193573,official --capri_peptide,0.052,incorrect
+24sq,postcutoff,interface PDE,3.905010938644409,in-house,0.0432,incorrect
+24sq,postcutoff,interface PDE,3.905010938644409,official DockQ 2.1.3,0.061,incorrect
+24sq,postcutoff,interface PDE,3.905010938644409,official --capri_peptide,0.052,incorrect
+24sq,postcutoff,confidence_score,0.8315982818603516,in-house,0.0432,incorrect
+24sq,postcutoff,confidence_score,0.8315982818603516,official DockQ 2.1.3,0.061,incorrect
+24sq,postcutoff,confidence_score,0.8315982818603516,official --capri_peptide,0.052,incorrect
+36ou,postcutoff,ipTM,0.9626798033714294,in-house,0.7535,medium
+36ou,postcutoff,ipTM,0.9626798033714294,official DockQ 2.1.3,0.831,high
+36ou,postcutoff,ipTM,0.9626798033714294,official --capri_peptide,0.731,medium
+36ou,postcutoff,pTM,0.97685569524765,in-house,0.7535,medium
+36ou,postcutoff,pTM,0.97685569524765,official DockQ 2.1.3,0.831,high
+36ou,postcutoff,pTM,0.97685569524765,official --capri_peptide,0.731,medium
+36ou,postcutoff,interface pLDDT,0.9419474601745604,in-house,0.7535,medium
+36ou,postcutoff,interface pLDDT,0.9419474601745604,official DockQ 2.1.3,0.831,high
+36ou,postcutoff,interface pLDDT,0.9419474601745604,official --capri_peptide,0.731,medium
+36ou,postcutoff,complex pLDDT,0.9354908466339112,in-house,0.7535,medium
+36ou,postcutoff,complex pLDDT,0.9354908466339112,official DockQ 2.1.3,0.831,high
+36ou,postcutoff,complex pLDDT,0.9354908466339112,official --capri_peptide,0.731,medium
+36ou,postcutoff,interface PDE,0.4046743214130401,in-house,0.7535,medium
+36ou,postcutoff,interface PDE,0.4046743214130401,official DockQ 2.1.3,0.831,high
+36ou,postcutoff,interface PDE,0.4046743214130401,official --capri_peptide,0.731,medium
+36ou,postcutoff,confidence_score,0.9409286379814148,in-house,0.7535,medium
+36ou,postcutoff,confidence_score,0.9409286379814148,official DockQ 2.1.3,0.831,high
+36ou,postcutoff,confidence_score,0.9409286379814148,official --capri_peptide,0.731,medium
+7r5i,postcutoff,ipTM,0.6833673119544983,in-house,0.0297,incorrect
+7r5i,postcutoff,ipTM,0.6833673119544983,official DockQ 2.1.3,0.031,incorrect
+7r5i,postcutoff,ipTM,0.6833673119544983,official --capri_peptide,0.03,incorrect
+7r5i,postcutoff,pTM,0.8769333362579346,in-house,0.0297,incorrect
+7r5i,postcutoff,pTM,0.8769333362579346,official DockQ 2.1.3,0.031,incorrect
+7r5i,postcutoff,pTM,0.8769333362579346,official --capri_peptide,0.03,incorrect
+7r5i,postcutoff,interface pLDDT,0.8090350031852722,in-house,0.0297,incorrect
+7r5i,postcutoff,interface pLDDT,0.8090350031852722,official DockQ 2.1.3,0.031,incorrect
+7r5i,postcutoff,interface pLDDT,0.8090350031852722,official --capri_peptide,0.03,incorrect
+7r5i,postcutoff,complex pLDDT,0.865218460559845,in-house,0.0297,incorrect
+7r5i,postcutoff,complex pLDDT,0.865218460559845,official DockQ 2.1.3,0.031,incorrect
+7r5i,postcutoff,complex pLDDT,0.865218460559845,official --capri_peptide,0.03,incorrect
+7r5i,postcutoff,interface PDE,3.607833623886109,in-house,0.0297,incorrect
+7r5i,postcutoff,interface PDE,3.607833623886109,official DockQ 2.1.3,0.031,incorrect
+7r5i,postcutoff,interface PDE,3.607833623886109,official --capri_peptide,0.03,incorrect
+7r5i,postcutoff,confidence_score,0.8288483023643494,in-house,0.0297,incorrect
+7r5i,postcutoff,confidence_score,0.8288483023643494,official DockQ 2.1.3,0.031,incorrect
+7r5i,postcutoff,confidence_score,0.8288483023643494,official --capri_peptide,0.03,incorrect
+7yaa,postcutoff,ipTM,0.8423974514007568,in-house,0.2948,acceptable
+7yaa,postcutoff,ipTM,0.8423974514007568,official DockQ 2.1.3,0.314,acceptable
+7yaa,postcutoff,ipTM,0.8423974514007568,official --capri_peptide,0.266,acceptable
+7yaa,postcutoff,pTM,0.8998600244522095,in-house,0.2948,acceptable
+7yaa,postcutoff,pTM,0.8998600244522095,official DockQ 2.1.3,0.314,acceptable
+7yaa,postcutoff,pTM,0.8998600244522095,official --capri_peptide,0.266,acceptable
+7yaa,postcutoff,interface pLDDT,0.9255898594856262,in-house,0.2948,acceptable
+7yaa,postcutoff,interface pLDDT,0.9255898594856262,official DockQ 2.1.3,0.314,acceptable
+7yaa,postcutoff,interface pLDDT,0.9255898594856262,official --capri_peptide,0.266,acceptable
+7yaa,postcutoff,complex pLDDT,0.9447346925735474,in-house,0.2948,acceptable
+7yaa,postcutoff,complex pLDDT,0.9447346925735474,official DockQ 2.1.3,0.314,acceptable
+7yaa,postcutoff,complex pLDDT,0.9447346925735474,official --capri_peptide,0.266,acceptable
+7yaa,postcutoff,interface PDE,1.368615746498108,in-house,0.2948,acceptable
+7yaa,postcutoff,interface PDE,1.368615746498108,official DockQ 2.1.3,0.314,acceptable
+7yaa,postcutoff,interface PDE,1.368615746498108,official --capri_peptide,0.266,acceptable
+7yaa,postcutoff,confidence_score,0.9242672324180604,in-house,0.2948,acceptable
+7yaa,postcutoff,confidence_score,0.9242672324180604,official DockQ 2.1.3,0.314,acceptable
+7yaa,postcutoff,confidence_score,0.9242672324180604,official --capri_peptide,0.266,acceptable
+7z8o,postcutoff,ipTM,0.6589215993881226,in-house,0.0119,incorrect
+7z8o,postcutoff,ipTM,0.6589215993881226,official DockQ 2.1.3,0.012,incorrect
+7z8o,postcutoff,ipTM,0.6589215993881226,official --capri_peptide,0.013,incorrect
+7z8o,postcutoff,pTM,0.9336679577827454,in-house,0.0119,incorrect
+7z8o,postcutoff,pTM,0.9336679577827454,official DockQ 2.1.3,0.012,incorrect
+7z8o,postcutoff,pTM,0.9336679577827454,official --capri_peptide,0.013,incorrect
+7z8o,postcutoff,interface pLDDT,0.7139516472816467,in-house,0.0119,incorrect
+7z8o,postcutoff,interface pLDDT,0.7139516472816467,official DockQ 2.1.3,0.012,incorrect
+7z8o,postcutoff,interface pLDDT,0.7139516472816467,official --capri_peptide,0.013,incorrect
+7z8o,postcutoff,complex pLDDT,0.8813655376434326,in-house,0.0119,incorrect
+7z8o,postcutoff,complex pLDDT,0.8813655376434326,official DockQ 2.1.3,0.012,incorrect
+7z8o,postcutoff,complex pLDDT,0.8813655376434326,official --capri_peptide,0.013,incorrect
+7z8o,postcutoff,interface PDE,3.42504358291626,in-house,0.0119,incorrect
+7z8o,postcutoff,interface PDE,3.42504358291626,official DockQ 2.1.3,0.012,incorrect
+7z8o,postcutoff,interface PDE,3.42504358291626,official --capri_peptide,0.013,incorrect
+7z8o,postcutoff,confidence_score,0.8368768095970154,in-house,0.0119,incorrect
+7z8o,postcutoff,confidence_score,0.8368768095970154,official DockQ 2.1.3,0.012,incorrect
+7z8o,postcutoff,confidence_score,0.8368768095970154,official --capri_peptide,0.013,incorrect
+8alx,postcutoff,ipTM,0.9679763913154602,in-house,0.1284,incorrect
+8alx,postcutoff,ipTM,0.9679763913154602,official DockQ 2.1.3,0.147,incorrect
+8alx,postcutoff,ipTM,0.9679763913154602,official --capri_peptide,0.134,incorrect
+8alx,postcutoff,pTM,0.967778503894806,in-house,0.1284,incorrect
+8alx,postcutoff,pTM,0.967778503894806,official DockQ 2.1.3,0.147,incorrect
+8alx,postcutoff,pTM,0.967778503894806,official --capri_peptide,0.134,incorrect
+8alx,postcutoff,interface pLDDT,0.8785229921340942,in-house,0.1284,incorrect
+8alx,postcutoff,interface pLDDT,0.8785229921340942,official DockQ 2.1.3,0.147,incorrect
+8alx,postcutoff,interface pLDDT,0.8785229921340942,official --capri_peptide,0.134,incorrect
+8alx,postcutoff,complex pLDDT,0.9261950850486756,in-house,0.1284,incorrect
+8alx,postcutoff,complex pLDDT,0.9261950850486756,official DockQ 2.1.3,0.147,incorrect
+8alx,postcutoff,complex pLDDT,0.9261950850486756,official --capri_peptide,0.134,incorrect
+8alx,postcutoff,interface PDE,0.3746052086353302,in-house,0.1284,incorrect
+8alx,postcutoff,interface PDE,0.3746052086353302,official DockQ 2.1.3,0.147,incorrect
+8alx,postcutoff,interface PDE,0.3746052086353302,official --capri_peptide,0.134,incorrect
+8alx,postcutoff,confidence_score,0.9345513582229614,in-house,0.1284,incorrect
+8alx,postcutoff,confidence_score,0.9345513582229614,official DockQ 2.1.3,0.147,incorrect
+8alx,postcutoff,confidence_score,0.9345513582229614,official --capri_peptide,0.134,incorrect
+8b2f,postcutoff,ipTM,0.8213960528373718,in-house,0.9478,high
+8b2f,postcutoff,ipTM,0.8213960528373718,official DockQ 2.1.3,0.961,high
+8b2f,postcutoff,ipTM,0.8213960528373718,official --capri_peptide,0.865,high
+8b2f,postcutoff,pTM,0.9629448056221008,in-house,0.9478,high
+8b2f,postcutoff,pTM,0.9629448056221008,official DockQ 2.1.3,0.961,high
+8b2f,postcutoff,pTM,0.9629448056221008,official --capri_peptide,0.865,high
+8b2f,postcutoff,interface pLDDT,0.9173331260681152,in-house,0.9478,high
+8b2f,postcutoff,interface pLDDT,0.9173331260681152,official DockQ 2.1.3,0.961,high
+8b2f,postcutoff,interface pLDDT,0.9173331260681152,official --capri_peptide,0.865,high
+8b2f,postcutoff,complex pLDDT,0.9177268147468568,in-house,0.9478,high
+8b2f,postcutoff,complex pLDDT,0.9177268147468568,official DockQ 2.1.3,0.961,high
+8b2f,postcutoff,complex pLDDT,0.9177268147468568,official --capri_peptide,0.865,high
+8b2f,postcutoff,interface PDE,1.2650848627090454,in-house,0.9478,high
+8b2f,postcutoff,interface PDE,1.2650848627090454,official DockQ 2.1.3,0.961,high
+8b2f,postcutoff,interface PDE,1.2650848627090454,official --capri_peptide,0.865,high
+8b2f,postcutoff,confidence_score,0.8984606862068176,in-house,0.9478,high
+8b2f,postcutoff,confidence_score,0.8984606862068176,official DockQ 2.1.3,0.961,high
+8b2f,postcutoff,confidence_score,0.8984606862068176,official --capri_peptide,0.865,high
+8bp4,postcutoff,ipTM,0.954547107219696,in-house,0.9637,high
+8bp4,postcutoff,ipTM,0.954547107219696,official DockQ 2.1.3,0.925,high
+8bp4,postcutoff,ipTM,0.954547107219696,official --capri_peptide,0.92,high
+8bp4,postcutoff,pTM,0.9653768539428712,in-house,0.9637,high
+8bp4,postcutoff,pTM,0.9653768539428712,official DockQ 2.1.3,0.925,high
+8bp4,postcutoff,pTM,0.9653768539428712,official --capri_peptide,0.92,high
+8bp4,postcutoff,interface pLDDT,0.9695374369621276,in-house,0.9637,high
+8bp4,postcutoff,interface pLDDT,0.9695374369621276,official DockQ 2.1.3,0.925,high
+8bp4,postcutoff,interface pLDDT,0.9695374369621276,official --capri_peptide,0.92,high
+8bp4,postcutoff,complex pLDDT,0.9586212038993835,in-house,0.9637,high
+8bp4,postcutoff,complex pLDDT,0.9586212038993835,official DockQ 2.1.3,0.925,high
+8bp4,postcutoff,complex pLDDT,0.9586212038993835,official --capri_peptide,0.92,high
+8bp4,postcutoff,interface PDE,0.3889569044113159,in-house,0.9637,high
+8bp4,postcutoff,interface PDE,0.3889569044113159,official DockQ 2.1.3,0.925,high
+8bp4,postcutoff,interface PDE,0.3889569044113159,official --capri_peptide,0.92,high
+8bp4,postcutoff,confidence_score,0.957806408405304,in-house,0.9637,high
+8bp4,postcutoff,confidence_score,0.957806408405304,official DockQ 2.1.3,0.925,high
+8bp4,postcutoff,confidence_score,0.957806408405304,official --capri_peptide,0.92,high
+8bzc,postcutoff,ipTM,0.9742577075958252,in-house,0.9468,high
+8bzc,postcutoff,ipTM,0.9742577075958252,official DockQ 2.1.3,0.958,high
+8bzc,postcutoff,ipTM,0.9742577075958252,official --capri_peptide,0.871,high
+8bzc,postcutoff,pTM,0.9583935141563416,in-house,0.9468,high
+8bzc,postcutoff,pTM,0.9583935141563416,official DockQ 2.1.3,0.958,high
+8bzc,postcutoff,pTM,0.9583935141563416,official --capri_peptide,0.871,high
+8bzc,postcutoff,interface pLDDT,0.9834017753601074,in-house,0.9468,high
+8bzc,postcutoff,interface pLDDT,0.9834017753601074,official DockQ 2.1.3,0.958,high
+8bzc,postcutoff,interface pLDDT,0.9834017753601074,official --capri_peptide,0.871,high
+8bzc,postcutoff,complex pLDDT,0.9823192954063416,in-house,0.9468,high
+8bzc,postcutoff,complex pLDDT,0.9823192954063416,official DockQ 2.1.3,0.958,high
+8bzc,postcutoff,complex pLDDT,0.9823192954063416,official --capri_peptide,0.871,high
+8bzc,postcutoff,interface PDE,0.6279167532920837,in-house,0.9468,high
+8bzc,postcutoff,interface PDE,0.6279167532920837,official DockQ 2.1.3,0.958,high
+8bzc,postcutoff,interface PDE,0.6279167532920837,official --capri_peptide,0.871,high
+8bzc,postcutoff,confidence_score,0.9807069897651672,in-house,0.9468,high
+8bzc,postcutoff,confidence_score,0.9807069897651672,official DockQ 2.1.3,0.958,high
+8bzc,postcutoff,confidence_score,0.9807069897651672,official --capri_peptide,0.871,high
+8ebk,postcutoff,ipTM,0.8340480923652649,in-house,0.6119,medium
+8ebk,postcutoff,ipTM,0.8340480923652649,official DockQ 2.1.3,0.627,medium
+8ebk,postcutoff,ipTM,0.8340480923652649,official --capri_peptide,0.488,acceptable
+8ebk,postcutoff,pTM,0.7702977061271667,in-house,0.6119,medium
+8ebk,postcutoff,pTM,0.7702977061271667,official DockQ 2.1.3,0.627,medium
+8ebk,postcutoff,pTM,0.7702977061271667,official --capri_peptide,0.488,acceptable
+8ebk,postcutoff,interface pLDDT,0.7182855606079102,in-house,0.6119,medium
+8ebk,postcutoff,interface pLDDT,0.7182855606079102,official DockQ 2.1.3,0.627,medium
+8ebk,postcutoff,interface pLDDT,0.7182855606079102,official --capri_peptide,0.488,acceptable
+8ebk,postcutoff,complex pLDDT,0.7469266057014465,in-house,0.6119,medium
+8ebk,postcutoff,complex pLDDT,0.7469266057014465,official DockQ 2.1.3,0.627,medium
+8ebk,postcutoff,complex pLDDT,0.7469266057014465,official --capri_peptide,0.488,acceptable
+8ebk,postcutoff,interface PDE,2.283357858657837,in-house,0.6119,medium
+8ebk,postcutoff,interface PDE,2.283357858657837,official DockQ 2.1.3,0.627,medium
+8ebk,postcutoff,interface PDE,2.283357858657837,official --capri_peptide,0.488,acceptable
+8ebk,postcutoff,confidence_score,0.7643508911132812,in-house,0.6119,medium
+8ebk,postcutoff,confidence_score,0.7643508911132812,official DockQ 2.1.3,0.627,medium
+8ebk,postcutoff,confidence_score,0.7643508911132812,official --capri_peptide,0.488,acceptable
+8gck,postcutoff,ipTM,0.9889830946922302,in-house,0.9358,high
+8gck,postcutoff,ipTM,0.9889830946922302,official DockQ 2.1.3,0.944,high
+8gck,postcutoff,ipTM,0.9889830946922302,official --capri_peptide,0.888,high
+8gck,postcutoff,pTM,0.9868934750556946,in-house,0.9358,high
+8gck,postcutoff,pTM,0.9868934750556946,official DockQ 2.1.3,0.944,high
+8gck,postcutoff,pTM,0.9868934750556946,official --capri_peptide,0.888,high
+8gck,postcutoff,interface pLDDT,0.9813113212585448,in-house,0.9358,high
+8gck,postcutoff,interface pLDDT,0.9813113212585448,official DockQ 2.1.3,0.944,high
+8gck,postcutoff,interface pLDDT,0.9813113212585448,official --capri_peptide,0.888,high
+8gck,postcutoff,complex pLDDT,0.9843819737434388,in-house,0.9358,high
+8gck,postcutoff,complex pLDDT,0.9843819737434388,official DockQ 2.1.3,0.944,high
+8gck,postcutoff,complex pLDDT,0.9843819737434388,official --capri_peptide,0.888,high
+8gck,postcutoff,interface PDE,0.287162184715271,in-house,0.9358,high
+8gck,postcutoff,interface PDE,0.287162184715271,official DockQ 2.1.3,0.944,high
+8gck,postcutoff,interface PDE,0.287162184715271,official --capri_peptide,0.888,high
+8gck,postcutoff,confidence_score,0.9853021502494812,in-house,0.9358,high
+8gck,postcutoff,confidence_score,0.9853021502494812,official DockQ 2.1.3,0.944,high
+8gck,postcutoff,confidence_score,0.9853021502494812,official --capri_peptide,0.888,high
+8ibp,postcutoff,ipTM,0.86616051197052,in-house,0.1351,incorrect
+8ibp,postcutoff,ipTM,0.86616051197052,official DockQ 2.1.3,0.137,incorrect
+8ibp,postcutoff,ipTM,0.86616051197052,official --capri_peptide,0.135,incorrect
+8ibp,postcutoff,pTM,0.9626344442367554,in-house,0.1351,incorrect
+8ibp,postcutoff,pTM,0.9626344442367554,official DockQ 2.1.3,0.137,incorrect
+8ibp,postcutoff,pTM,0.9626344442367554,official --capri_peptide,0.135,incorrect
+8ibp,postcutoff,interface pLDDT,0.9045604467391968,in-house,0.1351,incorrect
+8ibp,postcutoff,interface pLDDT,0.9045604467391968,official DockQ 2.1.3,0.137,incorrect
+8ibp,postcutoff,interface pLDDT,0.9045604467391968,official --capri_peptide,0.135,incorrect
+8ibp,postcutoff,complex pLDDT,0.9438403248786926,in-house,0.1351,incorrect
+8ibp,postcutoff,complex pLDDT,0.9438403248786926,official DockQ 2.1.3,0.137,incorrect
+8ibp,postcutoff,complex pLDDT,0.9438403248786926,official --capri_peptide,0.135,incorrect
+8ibp,postcutoff,interface PDE,1.4589104652404783,in-house,0.1351,incorrect
+8ibp,postcutoff,interface PDE,1.4589104652404783,official DockQ 2.1.3,0.137,incorrect
+8ibp,postcutoff,interface PDE,1.4589104652404783,official --capri_peptide,0.135,incorrect
+8ibp,postcutoff,confidence_score,0.9283043742179872,in-house,0.1351,incorrect
+8ibp,postcutoff,confidence_score,0.9283043742179872,official DockQ 2.1.3,0.137,incorrect
+8ibp,postcutoff,confidence_score,0.9283043742179872,official --capri_peptide,0.135,incorrect
+8jug,postcutoff,ipTM,0.8879632353782654,in-house,0.5754,medium
+8jug,postcutoff,ipTM,0.8879632353782654,official DockQ 2.1.3,0.745,medium
+8jug,postcutoff,ipTM,0.8879632353782654,official --capri_peptide,0.41,acceptable
+8jug,postcutoff,pTM,0.9783642888069152,in-house,0.5754,medium
+8jug,postcutoff,pTM,0.9783642888069152,official DockQ 2.1.3,0.745,medium
+8jug,postcutoff,pTM,0.9783642888069152,official --capri_peptide,0.41,acceptable
+8jug,postcutoff,interface pLDDT,0.8956392407417297,in-house,0.5754,medium
+8jug,postcutoff,interface pLDDT,0.8956392407417297,official DockQ 2.1.3,0.745,medium
+8jug,postcutoff,interface pLDDT,0.8956392407417297,official --capri_peptide,0.41,acceptable
+8jug,postcutoff,complex pLDDT,0.9366198778152466,in-house,0.5754,medium
+8jug,postcutoff,complex pLDDT,0.9366198778152466,official DockQ 2.1.3,0.745,medium
+8jug,postcutoff,complex pLDDT,0.9366198778152466,official --capri_peptide,0.41,acceptable
+8jug,postcutoff,interface PDE,1.1752663850784302,in-house,0.5754,medium
+8jug,postcutoff,interface PDE,1.1752663850784302,official DockQ 2.1.3,0.745,medium
+8jug,postcutoff,interface PDE,1.1752663850784302,official --capri_peptide,0.41,acceptable
+8jug,postcutoff,confidence_score,0.9268885850906372,in-house,0.5754,medium
+8jug,postcutoff,confidence_score,0.9268885850906372,official DockQ 2.1.3,0.745,medium
+8jug,postcutoff,confidence_score,0.9268885850906372,official --capri_peptide,0.41,acceptable
+8kdx,postcutoff,ipTM,0.8294655680656433,in-house,0.1782,incorrect
+8kdx,postcutoff,ipTM,0.8294655680656433,official DockQ 2.1.3,0.177,incorrect
+8kdx,postcutoff,ipTM,0.8294655680656433,official --capri_peptide,0.142,incorrect
+8kdx,postcutoff,pTM,0.932744801044464,in-house,0.1782,incorrect
+8kdx,postcutoff,pTM,0.932744801044464,official DockQ 2.1.3,0.177,incorrect
+8kdx,postcutoff,pTM,0.932744801044464,official --capri_peptide,0.142,incorrect
+8kdx,postcutoff,interface pLDDT,0.9082377552986144,in-house,0.1782,incorrect
+8kdx,postcutoff,interface pLDDT,0.9082377552986144,official DockQ 2.1.3,0.177,incorrect
+8kdx,postcutoff,interface pLDDT,0.9082377552986144,official --capri_peptide,0.142,incorrect
+8kdx,postcutoff,complex pLDDT,0.9008134603500366,in-house,0.1782,incorrect
+8kdx,postcutoff,complex pLDDT,0.9008134603500366,official DockQ 2.1.3,0.177,incorrect
+8kdx,postcutoff,complex pLDDT,0.9008134603500366,official --capri_peptide,0.142,incorrect
+8kdx,postcutoff,interface PDE,1.101043701171875,in-house,0.1782,incorrect
+8kdx,postcutoff,interface PDE,1.101043701171875,official DockQ 2.1.3,0.177,incorrect
+8kdx,postcutoff,interface PDE,1.101043701171875,official --capri_peptide,0.142,incorrect
+8kdx,postcutoff,confidence_score,0.886543869972229,in-house,0.1782,incorrect
+8kdx,postcutoff,confidence_score,0.886543869972229,official DockQ 2.1.3,0.177,incorrect
+8kdx,postcutoff,confidence_score,0.886543869972229,official --capri_peptide,0.142,incorrect
+8pef,postcutoff,ipTM,0.8952963948249817,in-house,0.5986,medium
+8pef,postcutoff,ipTM,0.8952963948249817,official DockQ 2.1.3,0.6,medium
+8pef,postcutoff,ipTM,0.8952963948249817,official --capri_peptide,0.57,medium
+8pef,postcutoff,pTM,0.9639605283737184,in-house,0.5986,medium
+8pef,postcutoff,pTM,0.9639605283737184,official DockQ 2.1.3,0.6,medium
+8pef,postcutoff,pTM,0.9639605283737184,official --capri_peptide,0.57,medium
+8pef,postcutoff,interface pLDDT,0.8676865100860596,in-house,0.5986,medium
+8pef,postcutoff,interface pLDDT,0.8676865100860596,official DockQ 2.1.3,0.6,medium
+8pef,postcutoff,interface pLDDT,0.8676865100860596,official --capri_peptide,0.57,medium
+8pef,postcutoff,complex pLDDT,0.9170695543289183,in-house,0.5986,medium
+8pef,postcutoff,complex pLDDT,0.9170695543289183,official DockQ 2.1.3,0.6,medium
+8pef,postcutoff,complex pLDDT,0.9170695543289183,official --capri_peptide,0.57,medium
+8pef,postcutoff,interface PDE,0.8016365766525269,in-house,0.5986,medium
+8pef,postcutoff,interface PDE,0.8016365766525269,official DockQ 2.1.3,0.6,medium
+8pef,postcutoff,interface PDE,0.8016365766525269,official --capri_peptide,0.57,medium
+8pef,postcutoff,confidence_score,0.912714958190918,in-house,0.5986,medium
+8pef,postcutoff,confidence_score,0.912714958190918,official DockQ 2.1.3,0.6,medium
+8pef,postcutoff,confidence_score,0.912714958190918,official --capri_peptide,0.57,medium
+8pfe,postcutoff,ipTM,0.8644638657569885,in-house,0.913,high
+8pfe,postcutoff,ipTM,0.8644638657569885,official DockQ 2.1.3,0.922,high
+8pfe,postcutoff,ipTM,0.8644638657569885,official --capri_peptide,0.925,high
+8pfe,postcutoff,pTM,0.9670209884643556,in-house,0.913,high
+8pfe,postcutoff,pTM,0.9670209884643556,official DockQ 2.1.3,0.922,high
+8pfe,postcutoff,pTM,0.9670209884643556,official --capri_peptide,0.925,high
+8pfe,postcutoff,interface pLDDT,0.9027321934700012,in-house,0.913,high
+8pfe,postcutoff,interface pLDDT,0.9027321934700012,official DockQ 2.1.3,0.922,high
+8pfe,postcutoff,interface pLDDT,0.9027321934700012,official --capri_peptide,0.925,high
+8pfe,postcutoff,complex pLDDT,0.894474983215332,in-house,0.913,high
+8pfe,postcutoff,complex pLDDT,0.894474983215332,official DockQ 2.1.3,0.922,high
+8pfe,postcutoff,complex pLDDT,0.894474983215332,official --capri_peptide,0.925,high
+8pfe,postcutoff,interface PDE,0.9663683772087096,in-house,0.913,high
+8pfe,postcutoff,interface PDE,0.9663683772087096,official DockQ 2.1.3,0.922,high
+8pfe,postcutoff,interface PDE,0.9663683772087096,official --capri_peptide,0.925,high
+8pfe,postcutoff,confidence_score,0.8884727358818054,in-house,0.913,high
+8pfe,postcutoff,confidence_score,0.8884727358818054,official DockQ 2.1.3,0.922,high
+8pfe,postcutoff,confidence_score,0.8884727358818054,official --capri_peptide,0.925,high
+8q64,postcutoff,ipTM,0.9154115915298462,in-house,0.7899,medium
+8q64,postcutoff,ipTM,0.9154115915298462,official DockQ 2.1.3,0.773,medium
+8q64,postcutoff,ipTM,0.9154115915298462,official --capri_peptide,0.728,medium
+8q64,postcutoff,pTM,0.9427019953727722,in-house,0.7899,medium
+8q64,postcutoff,pTM,0.9427019953727722,official DockQ 2.1.3,0.773,medium
+8q64,postcutoff,pTM,0.9427019953727722,official --capri_peptide,0.728,medium
+8q64,postcutoff,interface pLDDT,0.908075988292694,in-house,0.7899,medium
+8q64,postcutoff,interface pLDDT,0.908075988292694,official DockQ 2.1.3,0.773,medium
+8q64,postcutoff,interface pLDDT,0.908075988292694,official --capri_peptide,0.728,medium
+8q64,postcutoff,complex pLDDT,0.9205020666122437,in-house,0.7899,medium
+8q64,postcutoff,complex pLDDT,0.9205020666122437,official DockQ 2.1.3,0.773,medium
+8q64,postcutoff,complex pLDDT,0.9205020666122437,official --capri_peptide,0.728,medium
+8q64,postcutoff,interface PDE,1.0574593544006348,in-house,0.7899,medium
+8q64,postcutoff,interface PDE,1.0574593544006348,official DockQ 2.1.3,0.773,medium
+8q64,postcutoff,interface PDE,1.0574593544006348,official --capri_peptide,0.728,medium
+8q64,postcutoff,confidence_score,0.9194839596748352,in-house,0.7899,medium
+8q64,postcutoff,confidence_score,0.9194839596748352,official DockQ 2.1.3,0.773,medium
+8q64,postcutoff,confidence_score,0.9194839596748352,official --capri_peptide,0.728,medium
+8s6a,postcutoff,ipTM,0.941095530986786,in-house,0.211,incorrect
+8s6a,postcutoff,ipTM,0.941095530986786,official DockQ 2.1.3,0.23,acceptable
+8s6a,postcutoff,ipTM,0.941095530986786,official --capri_peptide,0.177,incorrect
+8s6a,postcutoff,pTM,0.9383472800254822,in-house,0.211,incorrect
+8s6a,postcutoff,pTM,0.9383472800254822,official DockQ 2.1.3,0.23,acceptable
+8s6a,postcutoff,pTM,0.9383472800254822,official --capri_peptide,0.177,incorrect
+8s6a,postcutoff,interface pLDDT,0.8760809302330017,in-house,0.211,incorrect
+8s6a,postcutoff,interface pLDDT,0.8760809302330017,official DockQ 2.1.3,0.23,acceptable
+8s6a,postcutoff,interface pLDDT,0.8760809302330017,official --capri_peptide,0.177,incorrect
+8s6a,postcutoff,complex pLDDT,0.8690569996833801,in-house,0.211,incorrect
+8s6a,postcutoff,complex pLDDT,0.8690569996833801,official DockQ 2.1.3,0.23,acceptable
+8s6a,postcutoff,complex pLDDT,0.8690569996833801,official --capri_peptide,0.177,incorrect
+8s6a,postcutoff,interface PDE,0.67671138048172,in-house,0.211,incorrect
+8s6a,postcutoff,interface PDE,0.67671138048172,official DockQ 2.1.3,0.23,acceptable
+8s6a,postcutoff,interface PDE,0.67671138048172,official --capri_peptide,0.177,incorrect
+8s6a,postcutoff,confidence_score,0.8834647536277771,in-house,0.211,incorrect
+8s6a,postcutoff,confidence_score,0.8834647536277771,official DockQ 2.1.3,0.23,acceptable
+8s6a,postcutoff,confidence_score,0.8834647536277771,official --capri_peptide,0.177,incorrect
+8sii,postcutoff,ipTM,0.9547379612922668,in-house,0.4763,acceptable
+8sii,postcutoff,ipTM,0.9547379612922668,official DockQ 2.1.3,0.519,medium
+8sii,postcutoff,ipTM,0.9547379612922668,official --capri_peptide,0.446,acceptable
+8sii,postcutoff,pTM,0.9576713442802428,in-house,0.4763,acceptable
+8sii,postcutoff,pTM,0.9576713442802428,official DockQ 2.1.3,0.519,medium
+8sii,postcutoff,pTM,0.9576713442802428,official --capri_peptide,0.446,acceptable
+8sii,postcutoff,interface pLDDT,0.9271094799041748,in-house,0.4763,acceptable
+8sii,postcutoff,interface pLDDT,0.9271094799041748,official DockQ 2.1.3,0.519,medium
+8sii,postcutoff,interface pLDDT,0.9271094799041748,official --capri_peptide,0.446,acceptable
+8sii,postcutoff,complex pLDDT,0.947721779346466,in-house,0.4763,acceptable
+8sii,postcutoff,complex pLDDT,0.947721779346466,official DockQ 2.1.3,0.519,medium
+8sii,postcutoff,complex pLDDT,0.947721779346466,official --capri_peptide,0.446,acceptable
+8sii,postcutoff,interface PDE,0.5019646883010864,in-house,0.4763,acceptable
+8sii,postcutoff,interface PDE,0.5019646883010864,official DockQ 2.1.3,0.519,medium
+8sii,postcutoff,interface PDE,0.5019646883010864,official --capri_peptide,0.446,acceptable
+8sii,postcutoff,confidence_score,0.9491249918937684,in-house,0.4763,acceptable
+8sii,postcutoff,confidence_score,0.9491249918937684,official DockQ 2.1.3,0.519,medium
+8sii,postcutoff,confidence_score,0.9491249918937684,official --capri_peptide,0.446,acceptable
+8sp6,postcutoff,ipTM,0.9476014375686646,in-house,0.8865,high
+8sp6,postcutoff,ipTM,0.9476014375686646,official DockQ 2.1.3,0.877,high
+8sp6,postcutoff,ipTM,0.9476014375686646,official --capri_peptide,0.892,high
+8sp6,postcutoff,pTM,0.9018514752388,in-house,0.8865,high
+8sp6,postcutoff,pTM,0.9018514752388,official DockQ 2.1.3,0.877,high
+8sp6,postcutoff,pTM,0.9018514752388,official --capri_peptide,0.892,high
+8sp6,postcutoff,interface pLDDT,0.8978981375694275,in-house,0.8865,high
+8sp6,postcutoff,interface pLDDT,0.8978981375694275,official DockQ 2.1.3,0.877,high
+8sp6,postcutoff,interface pLDDT,0.8978981375694275,official --capri_peptide,0.892,high
+8sp6,postcutoff,complex pLDDT,0.8907338976860046,in-house,0.8865,high
+8sp6,postcutoff,complex pLDDT,0.8907338976860046,official DockQ 2.1.3,0.877,high
+8sp6,postcutoff,complex pLDDT,0.8907338976860046,official --capri_peptide,0.892,high
+8sp6,postcutoff,interface PDE,0.7425715327262878,in-house,0.8865,high
+8sp6,postcutoff,interface PDE,0.7425715327262878,official DockQ 2.1.3,0.877,high
+8sp6,postcutoff,interface PDE,0.7425715327262878,official --capri_peptide,0.892,high
+8sp6,postcutoff,confidence_score,0.9021074175834656,in-house,0.8865,high
+8sp6,postcutoff,confidence_score,0.9021074175834656,official DockQ 2.1.3,0.877,high
+8sp6,postcutoff,confidence_score,0.9021074175834656,official --capri_peptide,0.892,high
+8t4r,postcutoff,ipTM,0.9169901013374328,in-house,0.3214,acceptable
+8t4r,postcutoff,ipTM,0.9169901013374328,official DockQ 2.1.3,0.367,acceptable
+8t4r,postcutoff,ipTM,0.9169901013374328,official --capri_peptide,0.295,acceptable
+8t4r,postcutoff,pTM,0.9410015344619752,in-house,0.3214,acceptable
+8t4r,postcutoff,pTM,0.9410015344619752,official DockQ 2.1.3,0.367,acceptable
+8t4r,postcutoff,pTM,0.9410015344619752,official --capri_peptide,0.295,acceptable
+8t4r,postcutoff,interface pLDDT,0.6657249331474304,in-house,0.3214,acceptable
+8t4r,postcutoff,interface pLDDT,0.6657249331474304,official DockQ 2.1.3,0.367,acceptable
+8t4r,postcutoff,interface pLDDT,0.6657249331474304,official --capri_peptide,0.295,acceptable
+8t4r,postcutoff,complex pLDDT,0.70465087890625,in-house,0.3214,acceptable
+8t4r,postcutoff,complex pLDDT,0.70465087890625,official DockQ 2.1.3,0.367,acceptable
+8t4r,postcutoff,complex pLDDT,0.70465087890625,official --capri_peptide,0.295,acceptable
+8t4r,postcutoff,interface PDE,0.5846093893051147,in-house,0.3214,acceptable
+8t4r,postcutoff,interface PDE,0.5846093893051147,official DockQ 2.1.3,0.367,acceptable
+8t4r,postcutoff,interface PDE,0.5846093893051147,official --capri_peptide,0.295,acceptable
+8t4r,postcutoff,confidence_score,0.7471187114715576,in-house,0.3214,acceptable
+8t4r,postcutoff,confidence_score,0.7471187114715576,official DockQ 2.1.3,0.367,acceptable
+8t4r,postcutoff,confidence_score,0.7471187114715576,official --capri_peptide,0.295,acceptable
+8vjp,postcutoff,ipTM,0.98834627866745,in-house,0.9187,high
+8vjp,postcutoff,ipTM,0.98834627866745,official DockQ 2.1.3,0.911,high
+8vjp,postcutoff,ipTM,0.98834627866745,official --capri_peptide,0.91,high
+8vjp,postcutoff,pTM,0.98110693693161,in-house,0.9187,high
+8vjp,postcutoff,pTM,0.98110693693161,official DockQ 2.1.3,0.911,high
+8vjp,postcutoff,pTM,0.98110693693161,official --capri_peptide,0.91,high
+8vjp,postcutoff,interface pLDDT,0.9783787727355956,in-house,0.9187,high
+8vjp,postcutoff,interface pLDDT,0.9783787727355956,official DockQ 2.1.3,0.911,high
+8vjp,postcutoff,interface pLDDT,0.9783787727355956,official --capri_peptide,0.91,high
+8vjp,postcutoff,complex pLDDT,0.9731788635253906,in-house,0.9187,high
+8vjp,postcutoff,complex pLDDT,0.9731788635253906,official DockQ 2.1.3,0.911,high
+8vjp,postcutoff,complex pLDDT,0.9731788635253906,official --capri_peptide,0.91,high
+8vjp,postcutoff,interface PDE,0.2971817851066589,in-house,0.9187,high
+8vjp,postcutoff,interface PDE,0.2971817851066589,official DockQ 2.1.3,0.911,high
+8vjp,postcutoff,interface PDE,0.2971817851066589,official --capri_peptide,0.91,high
+8vjp,postcutoff,confidence_score,0.9762123227119446,in-house,0.9187,high
+8vjp,postcutoff,confidence_score,0.9762123227119446,official DockQ 2.1.3,0.911,high
+8vjp,postcutoff,confidence_score,0.9762123227119446,official --capri_peptide,0.91,high
+9eik,postcutoff,ipTM,0.9737399220466614,in-house,0.9007,high
+9eik,postcutoff,ipTM,0.9737399220466614,official DockQ 2.1.3,0.907,high
+9eik,postcutoff,ipTM,0.9737399220466614,official --capri_peptide,0.878,high
+9eik,postcutoff,pTM,0.9769850969314576,in-house,0.9007,high
+9eik,postcutoff,pTM,0.9769850969314576,official DockQ 2.1.3,0.907,high
+9eik,postcutoff,pTM,0.9769850969314576,official --capri_peptide,0.878,high
+9eik,postcutoff,interface pLDDT,0.9637536406517028,in-house,0.9007,high
+9eik,postcutoff,interface pLDDT,0.9637536406517028,official DockQ 2.1.3,0.907,high
+9eik,postcutoff,interface pLDDT,0.9637536406517028,official --capri_peptide,0.878,high
+9eik,postcutoff,complex pLDDT,0.9595293402671814,in-house,0.9007,high
+9eik,postcutoff,complex pLDDT,0.9595293402671814,official DockQ 2.1.3,0.907,high
+9eik,postcutoff,complex pLDDT,0.9595293402671814,official --capri_peptide,0.878,high
+9eik,postcutoff,interface PDE,0.3702378869056701,in-house,0.9007,high
+9eik,postcutoff,interface PDE,0.3702378869056701,official DockQ 2.1.3,0.907,high
+9eik,postcutoff,interface PDE,0.3702378869056701,official --capri_peptide,0.878,high
+9eik,postcutoff,confidence_score,0.9623714685440063,in-house,0.9007,high
+9eik,postcutoff,confidence_score,0.9623714685440063,official DockQ 2.1.3,0.907,high
+9eik,postcutoff,confidence_score,0.9623714685440063,official --capri_peptide,0.878,high
+9f6s,postcutoff,ipTM,0.9589133858680724,in-house,0.8525,high
+9f6s,postcutoff,ipTM,0.9589133858680724,official DockQ 2.1.3,0.878,high
+9f6s,postcutoff,ipTM,0.9589133858680724,official --capri_peptide,0.83,high
+9f6s,postcutoff,pTM,0.970909059047699,in-house,0.8525,high
+9f6s,postcutoff,pTM,0.970909059047699,official DockQ 2.1.3,0.878,high
+9f6s,postcutoff,pTM,0.970909059047699,official --capri_peptide,0.83,high
+9f6s,postcutoff,interface pLDDT,0.9570956826210022,in-house,0.8525,high
+9f6s,postcutoff,interface pLDDT,0.9570956826210022,official DockQ 2.1.3,0.878,high
+9f6s,postcutoff,interface pLDDT,0.9570956826210022,official --capri_peptide,0.83,high
+9f6s,postcutoff,complex pLDDT,0.9558693766593932,in-house,0.8525,high
+9f6s,postcutoff,complex pLDDT,0.9558693766593932,official DockQ 2.1.3,0.878,high
+9f6s,postcutoff,complex pLDDT,0.9558693766593932,official --capri_peptide,0.83,high
+9f6s,postcutoff,interface PDE,0.3833049237728119,in-house,0.8525,high
+9f6s,postcutoff,interface PDE,0.3833049237728119,official DockQ 2.1.3,0.878,high
+9f6s,postcutoff,interface PDE,0.3833049237728119,official --capri_peptide,0.83,high
+9f6s,postcutoff,confidence_score,0.956478238105774,in-house,0.8525,high
+9f6s,postcutoff,confidence_score,0.956478238105774,official DockQ 2.1.3,0.878,high
+9f6s,postcutoff,confidence_score,0.956478238105774,official --capri_peptide,0.83,high
+9grf,postcutoff,ipTM,0.8589494228363037,in-house,0.2337,acceptable
+9grf,postcutoff,ipTM,0.8589494228363037,official DockQ 2.1.3,0.236,acceptable
+9grf,postcutoff,pTM,0.9602728486061096,in-house,0.2337,acceptable
+9grf,postcutoff,pTM,0.9602728486061096,official DockQ 2.1.3,0.236,acceptable
+9grf,postcutoff,interface pLDDT,0.8063592910766602,in-house,0.2337,acceptable
+9grf,postcutoff,interface pLDDT,0.8063592910766602,official DockQ 2.1.3,0.236,acceptable
+9grf,postcutoff,complex pLDDT,0.8677985072135925,in-house,0.2337,acceptable
+9grf,postcutoff,complex pLDDT,0.8677985072135925,official DockQ 2.1.3,0.236,acceptable
+9grf,postcutoff,interface PDE,1.3251341581344604,in-house,0.2337,acceptable
+9grf,postcutoff,interface PDE,1.3251341581344604,official DockQ 2.1.3,0.236,acceptable
+9grf,postcutoff,confidence_score,0.8660287261009216,in-house,0.2337,acceptable
+9grf,postcutoff,confidence_score,0.8660287261009216,official DockQ 2.1.3,0.236,acceptable
+9hfv,postcutoff,ipTM,0.9323561787605286,in-house,0.2585,acceptable
+9hfv,postcutoff,ipTM,0.9323561787605286,official DockQ 2.1.3,0.285,acceptable
+9hfv,postcutoff,ipTM,0.9323561787605286,official --capri_peptide,0.257,acceptable
+9hfv,postcutoff,pTM,0.9660053849220276,in-house,0.2585,acceptable
+9hfv,postcutoff,pTM,0.9660053849220276,official DockQ 2.1.3,0.285,acceptable
+9hfv,postcutoff,pTM,0.9660053849220276,official --capri_peptide,0.257,acceptable
+9hfv,postcutoff,interface pLDDT,0.869799792766571,in-house,0.2585,acceptable
+9hfv,postcutoff,interface pLDDT,0.869799792766571,official DockQ 2.1.3,0.285,acceptable
+9hfv,postcutoff,interface pLDDT,0.869799792766571,official --capri_peptide,0.257,acceptable
+9hfv,postcutoff,complex pLDDT,0.892076849937439,in-house,0.2585,acceptable
+9hfv,postcutoff,complex pLDDT,0.892076849937439,official DockQ 2.1.3,0.285,acceptable
+9hfv,postcutoff,complex pLDDT,0.892076849937439,official --capri_peptide,0.257,acceptable
+9hfv,postcutoff,interface PDE,0.6006399393081665,in-house,0.2585,acceptable
+9hfv,postcutoff,interface PDE,0.6006399393081665,official DockQ 2.1.3,0.285,acceptable
+9hfv,postcutoff,interface PDE,0.6006399393081665,official --capri_peptide,0.257,acceptable
+9hfv,postcutoff,confidence_score,0.9001327753067017,in-house,0.2585,acceptable
+9hfv,postcutoff,confidence_score,0.9001327753067017,official DockQ 2.1.3,0.285,acceptable
+9hfv,postcutoff,confidence_score,0.9001327753067017,official --capri_peptide,0.257,acceptable
+9mux,postcutoff,ipTM,0.9233291149139404,in-house,0.8781,high
+9mux,postcutoff,ipTM,0.9233291149139404,official DockQ 2.1.3,0.896,high
+9mux,postcutoff,ipTM,0.9233291149139404,official --capri_peptide,0.85,high
+9mux,postcutoff,pTM,0.967732548713684,in-house,0.8781,high
+9mux,postcutoff,pTM,0.967732548713684,official DockQ 2.1.3,0.896,high
+9mux,postcutoff,pTM,0.967732548713684,official --capri_peptide,0.85,high
+9mux,postcutoff,interface pLDDT,0.914475917816162,in-house,0.8781,high
+9mux,postcutoff,interface pLDDT,0.914475917816162,official DockQ 2.1.3,0.896,high
+9mux,postcutoff,interface pLDDT,0.914475917816162,official --capri_peptide,0.85,high
+9mux,postcutoff,complex pLDDT,0.9330109357833862,in-house,0.8781,high
+9mux,postcutoff,complex pLDDT,0.9330109357833862,official DockQ 2.1.3,0.896,high
+9mux,postcutoff,complex pLDDT,0.9330109357833862,official --capri_peptide,0.85,high
+9mux,postcutoff,interface PDE,0.5543980002403259,in-house,0.8781,high
+9mux,postcutoff,interface PDE,0.5543980002403259,official DockQ 2.1.3,0.896,high
+9mux,postcutoff,interface PDE,0.5543980002403259,official --capri_peptide,0.85,high
+9mux,postcutoff,confidence_score,0.931074559688568,in-house,0.8781,high
+9mux,postcutoff,confidence_score,0.931074559688568,official DockQ 2.1.3,0.896,high
+9mux,postcutoff,confidence_score,0.931074559688568,official --capri_peptide,0.85,high
+9mxd,postcutoff,ipTM,0.9436688423156738,in-house,0.8195,high
+9mxd,postcutoff,ipTM,0.9436688423156738,official DockQ 2.1.3,0.814,high
+9mxd,postcutoff,ipTM,0.9436688423156738,official --capri_peptide,0.78,medium
+9mxd,postcutoff,pTM,0.9145248532295228,in-house,0.8195,high
+9mxd,postcutoff,pTM,0.9145248532295228,official DockQ 2.1.3,0.814,high
+9mxd,postcutoff,pTM,0.9145248532295228,official --capri_peptide,0.78,medium
+9mxd,postcutoff,interface pLDDT,0.8939165472984314,in-house,0.8195,high
+9mxd,postcutoff,interface pLDDT,0.8939165472984314,official DockQ 2.1.3,0.814,high
+9mxd,postcutoff,interface pLDDT,0.8939165472984314,official --capri_peptide,0.78,medium
+9mxd,postcutoff,complex pLDDT,0.9047472476959229,in-house,0.8195,high
+9mxd,postcutoff,complex pLDDT,0.9047472476959229,official DockQ 2.1.3,0.814,high
+9mxd,postcutoff,complex pLDDT,0.9047472476959229,official --capri_peptide,0.78,medium
+9mxd,postcutoff,interface PDE,0.9798244833946228,in-house,0.8195,high
+9mxd,postcutoff,interface PDE,0.9798244833946228,official DockQ 2.1.3,0.814,high
+9mxd,postcutoff,interface PDE,0.9798244833946228,official --capri_peptide,0.78,medium
+9mxd,postcutoff,confidence_score,0.912531554698944,in-house,0.8195,high
+9mxd,postcutoff,confidence_score,0.912531554698944,official DockQ 2.1.3,0.814,high
+9mxd,postcutoff,confidence_score,0.912531554698944,official --capri_peptide,0.78,medium
+9syn,postcutoff,ipTM,0.9779135584831238,in-house,0.883,high
+9syn,postcutoff,ipTM,0.9779135584831238,official DockQ 2.1.3,0.914,high
+9syn,postcutoff,ipTM,0.9779135584831238,official --capri_peptide,0.865,high
+9syn,postcutoff,pTM,0.9676676988601683,in-house,0.883,high
+9syn,postcutoff,pTM,0.9676676988601683,official DockQ 2.1.3,0.914,high
+9syn,postcutoff,pTM,0.9676676988601683,official --capri_peptide,0.865,high
+9syn,postcutoff,interface pLDDT,0.9614607095718384,in-house,0.883,high
+9syn,postcutoff,interface pLDDT,0.9614607095718384,official DockQ 2.1.3,0.914,high
+9syn,postcutoff,interface pLDDT,0.9614607095718384,official --capri_peptide,0.865,high
+9syn,postcutoff,complex pLDDT,0.9445045590400696,in-house,0.883,high
+9syn,postcutoff,complex pLDDT,0.9445045590400696,official DockQ 2.1.3,0.914,high
+9syn,postcutoff,complex pLDDT,0.9445045590400696,official --capri_peptide,0.865,high
+9syn,postcutoff,interface PDE,0.3813633024692535,in-house,0.883,high
+9syn,postcutoff,interface PDE,0.3813633024692535,official DockQ 2.1.3,0.914,high
+9syn,postcutoff,interface PDE,0.3813633024692535,official --capri_peptide,0.865,high
+9syn,postcutoff,confidence_score,0.9511863589286804,in-house,0.883,high
+9syn,postcutoff,confidence_score,0.9511863589286804,official DockQ 2.1.3,0.914,high
+9syn,postcutoff,confidence_score,0.9511863589286804,official --capri_peptide,0.865,high
+9yb9,postcutoff,ipTM,0.9851891398429872,in-house,0.9408,high
+9yb9,postcutoff,ipTM,0.9851891398429872,official DockQ 2.1.3,0.938,high
+9yb9,postcutoff,ipTM,0.9851891398429872,official --capri_peptide,0.876,high
+9yb9,postcutoff,pTM,0.9423412084579468,in-house,0.9408,high
+9yb9,postcutoff,pTM,0.9423412084579468,official DockQ 2.1.3,0.938,high
+9yb9,postcutoff,pTM,0.9423412084579468,official --capri_peptide,0.876,high
+9yb9,postcutoff,interface pLDDT,0.97207909822464,in-house,0.9408,high
+9yb9,postcutoff,interface pLDDT,0.97207909822464,official DockQ 2.1.3,0.938,high
+9yb9,postcutoff,interface pLDDT,0.97207909822464,official --capri_peptide,0.876,high
+9yb9,postcutoff,complex pLDDT,0.9598380327224731,in-house,0.9408,high
+9yb9,postcutoff,complex pLDDT,0.9598380327224731,official DockQ 2.1.3,0.938,high
+9yb9,postcutoff,complex pLDDT,0.9598380327224731,official --capri_peptide,0.876,high
+9yb9,postcutoff,interface PDE,0.3598278164863586,in-house,0.9408,high
+9yb9,postcutoff,interface PDE,0.3598278164863586,official DockQ 2.1.3,0.938,high
+9yb9,postcutoff,interface PDE,0.3598278164863586,official --capri_peptide,0.876,high
+9yb9,postcutoff,confidence_score,0.964908242225647,in-house,0.9408,high
+9yb9,postcutoff,confidence_score,0.964908242225647,official DockQ 2.1.3,0.938,high
+9yb9,postcutoff,confidence_score,0.964908242225647,official --capri_peptide,0.876,high
+1b6j,set49,ipTM,0.5141407251358032,in-house,0.5295,medium
+1b6j,set49,ipTM,0.5141407251358032,official DockQ 2.1.3,0.577,medium
+1b6j,set49,ipTM,0.5141407251358032,official --capri_peptide,0.53,medium
+1b6j,set49,pTM,0.917924702167511,in-house,0.5295,medium
+1b6j,set49,pTM,0.917924702167511,official DockQ 2.1.3,0.577,medium
+1b6j,set49,pTM,0.917924702167511,official --capri_peptide,0.53,medium
+1b6j,set49,interface pLDDT,0.9299192428588868,in-house,0.5295,medium
+1b6j,set49,interface pLDDT,0.9299192428588868,official DockQ 2.1.3,0.577,medium
+1b6j,set49,interface pLDDT,0.9299192428588868,official --capri_peptide,0.53,medium
+1b6j,set49,complex pLDDT,0.960921347141266,in-house,0.5295,medium
+1b6j,set49,complex pLDDT,0.960921347141266,official DockQ 2.1.3,0.577,medium
+1b6j,set49,complex pLDDT,0.960921347141266,official --capri_peptide,0.53,medium
+1b6j,set49,interface PDE,5.418458461761475,in-house,0.5295,medium
+1b6j,set49,interface PDE,5.418458461761475,official DockQ 2.1.3,0.577,medium
+1b6j,set49,interface PDE,5.418458461761475,official --capri_peptide,0.53,medium
+1b6j,set49,confidence_score,0.8715652823448181,in-house,0.5295,medium
+1b6j,set49,confidence_score,0.8715652823448181,official DockQ 2.1.3,0.577,medium
+1b6j,set49,confidence_score,0.8715652823448181,official --capri_peptide,0.53,medium
+1bhf,set49,ipTM,0.9489567279815674,in-house,0.3087,acceptable
+1bhf,set49,ipTM,0.9489567279815674,official DockQ 2.1.3,0.348,acceptable
+1bhf,set49,ipTM,0.9489567279815674,official --capri_peptide,0.322,acceptable
+1bhf,set49,pTM,0.9799270629882812,in-house,0.3087,acceptable
+1bhf,set49,pTM,0.9799270629882812,official DockQ 2.1.3,0.348,acceptable
+1bhf,set49,pTM,0.9799270629882812,official --capri_peptide,0.322,acceptable
+1bhf,set49,interface pLDDT,0.8779414296150208,in-house,0.3087,acceptable
+1bhf,set49,interface pLDDT,0.8779414296150208,official DockQ 2.1.3,0.348,acceptable
+1bhf,set49,interface pLDDT,0.8779414296150208,official --capri_peptide,0.322,acceptable
+1bhf,set49,complex pLDDT,0.9231030344963074,in-house,0.3087,acceptable
+1bhf,set49,complex pLDDT,0.9231030344963074,official DockQ 2.1.3,0.348,acceptable
+1bhf,set49,complex pLDDT,0.9231030344963074,official --capri_peptide,0.322,acceptable
+1bhf,set49,interface PDE,0.6059430837631226,in-house,0.3087,acceptable
+1bhf,set49,interface PDE,0.6059430837631226,official DockQ 2.1.3,0.348,acceptable
+1bhf,set49,interface PDE,0.6059430837631226,official --capri_peptide,0.322,acceptable
+1bhf,set49,confidence_score,0.9282737970352172,in-house,0.3087,acceptable
+1bhf,set49,confidence_score,0.9282737970352172,official DockQ 2.1.3,0.348,acceptable
+1bhf,set49,confidence_score,0.9282737970352172,official --capri_peptide,0.322,acceptable
+1elr,set49,ipTM,0.991867184638977,in-house,0.9965,high
+1elr,set49,ipTM,0.991867184638977,official DockQ 2.1.3,0.992,high
+1elr,set49,ipTM,0.991867184638977,official --capri_peptide,0.988,high
+1elr,set49,pTM,0.9870575070381165,in-house,0.9965,high
+1elr,set49,pTM,0.9870575070381165,official DockQ 2.1.3,0.992,high
+1elr,set49,pTM,0.9870575070381165,official --capri_peptide,0.988,high
+1elr,set49,interface pLDDT,0.987555205821991,in-house,0.9965,high
+1elr,set49,interface pLDDT,0.987555205821991,official DockQ 2.1.3,0.992,high
+1elr,set49,interface pLDDT,0.987555205821991,official --capri_peptide,0.988,high
+1elr,set49,complex pLDDT,0.9867908358573914,in-house,0.9965,high
+1elr,set49,complex pLDDT,0.9867908358573914,official DockQ 2.1.3,0.992,high
+1elr,set49,complex pLDDT,0.9867908358573914,official --capri_peptide,0.988,high
+1elr,set49,interface PDE,0.2953593730926513,in-house,0.9965,high
+1elr,set49,interface PDE,0.2953593730926513,official DockQ 2.1.3,0.992,high
+1elr,set49,interface PDE,0.2953593730926513,official --capri_peptide,0.988,high
+1elr,set49,confidence_score,0.9878061413764954,in-house,0.9965,high
+1elr,set49,confidence_score,0.9878061413764954,official DockQ 2.1.3,0.992,high
+1elr,set49,confidence_score,0.9878061413764954,official --capri_peptide,0.988,high
+1fiv,set49,ipTM,0.7921631932258606,in-house,0.0669,incorrect
+1fiv,set49,ipTM,0.7921631932258606,official DockQ 2.1.3,0.106,incorrect
+1fiv,set49,ipTM,0.7921631932258606,official --capri_peptide,0.081,incorrect
+1fiv,set49,pTM,0.9578778147697448,in-house,0.0669,incorrect
+1fiv,set49,pTM,0.9578778147697448,official DockQ 2.1.3,0.106,incorrect
+1fiv,set49,pTM,0.9578778147697448,official --capri_peptide,0.081,incorrect
+1fiv,set49,interface pLDDT,0.8920189738273621,in-house,0.0669,incorrect
+1fiv,set49,interface pLDDT,0.8920189738273621,official DockQ 2.1.3,0.106,incorrect
+1fiv,set49,interface pLDDT,0.8920189738273621,official --capri_peptide,0.081,incorrect
+1fiv,set49,complex pLDDT,0.942326843738556,in-house,0.0669,incorrect
+1fiv,set49,complex pLDDT,0.942326843738556,official DockQ 2.1.3,0.106,incorrect
+1fiv,set49,complex pLDDT,0.942326843738556,official --capri_peptide,0.081,incorrect
+1fiv,set49,interface PDE,2.4334821701049805,in-house,0.0669,incorrect
+1fiv,set49,interface PDE,2.4334821701049805,official DockQ 2.1.3,0.106,incorrect
+1fiv,set49,interface PDE,2.4334821701049805,official --capri_peptide,0.081,incorrect
+1fiv,set49,confidence_score,0.9122940897941588,in-house,0.0669,incorrect
+1fiv,set49,confidence_score,0.9122940897941588,official DockQ 2.1.3,0.106,incorrect
+1fiv,set49,confidence_score,0.9122940897941588,official --capri_peptide,0.081,incorrect
+1jq8,set49,ipTM,0.9369873404502868,in-house,0.9629,high
+1jq8,set49,ipTM,0.9369873404502868,official DockQ 2.1.3,0.956,high
+1jq8,set49,ipTM,0.9369873404502868,official --capri_peptide,0.961,high
+1jq8,set49,pTM,0.9681202173233032,in-house,0.9629,high
+1jq8,set49,pTM,0.9681202173233032,official DockQ 2.1.3,0.956,high
+1jq8,set49,pTM,0.9681202173233032,official --capri_peptide,0.961,high
+1jq8,set49,interface pLDDT,0.9643000364303588,in-house,0.9629,high
+1jq8,set49,interface pLDDT,0.9643000364303588,official DockQ 2.1.3,0.956,high
+1jq8,set49,interface pLDDT,0.9643000364303588,official --capri_peptide,0.961,high
+1jq8,set49,complex pLDDT,0.9704023003578186,in-house,0.9629,high
+1jq8,set49,complex pLDDT,0.9704023003578186,official DockQ 2.1.3,0.956,high
+1jq8,set49,complex pLDDT,0.9704023003578186,official --capri_peptide,0.961,high
+1jq8,set49,interface PDE,0.6989480257034302,in-house,0.9629,high
+1jq8,set49,interface PDE,0.6989480257034302,official DockQ 2.1.3,0.956,high
+1jq8,set49,interface PDE,0.6989480257034302,official --capri_peptide,0.961,high
+1jq8,set49,confidence_score,0.9637193083763124,in-house,0.9629,high
+1jq8,set49,confidence_score,0.9637193083763124,official DockQ 2.1.3,0.956,high
+1jq8,set49,confidence_score,0.9637193083763124,official --capri_peptide,0.961,high
+1nh0,set49,ipTM,0.5552799701690674,in-house,0.8666,high
+1nh0,set49,ipTM,0.5552799701690674,official DockQ 2.1.3,0.881,high
+1nh0,set49,ipTM,0.5552799701690674,official --capri_peptide,0.886,high
+1nh0,set49,pTM,0.912228226661682,in-house,0.8666,high
+1nh0,set49,pTM,0.912228226661682,official DockQ 2.1.3,0.881,high
+1nh0,set49,pTM,0.912228226661682,official --capri_peptide,0.886,high
+1nh0,set49,interface pLDDT,0.9318414330482484,in-house,0.8666,high
+1nh0,set49,interface pLDDT,0.9318414330482484,official DockQ 2.1.3,0.881,high
+1nh0,set49,interface pLDDT,0.9318414330482484,official --capri_peptide,0.886,high
+1nh0,set49,complex pLDDT,0.9615918397903442,in-house,0.8666,high
+1nh0,set49,complex pLDDT,0.9615918397903442,official DockQ 2.1.3,0.881,high
+1nh0,set49,complex pLDDT,0.9615918397903442,official --capri_peptide,0.886,high
+1nh0,set49,interface PDE,5.168093681335449,in-house,0.8666,high
+1nh0,set49,interface PDE,5.168093681335449,official DockQ 2.1.3,0.881,high
+1nh0,set49,interface PDE,5.168093681335449,official --capri_peptide,0.886,high
+1nh0,set49,confidence_score,0.8803295493125916,in-house,0.8666,high
+1nh0,set49,confidence_score,0.8803295493125916,official DockQ 2.1.3,0.881,high
+1nh0,set49,confidence_score,0.8803295493125916,official --capri_peptide,0.886,high
+2pv1,set49,ipTM,0.9823099970817566,in-house,0.9748,high
+2pv1,set49,ipTM,0.9823099970817566,official DockQ 2.1.3,0.969,high
+2pv1,set49,ipTM,0.9823099970817566,official --capri_peptide,0.966,high
+2pv1,set49,pTM,0.9855480790138244,in-house,0.9748,high
+2pv1,set49,pTM,0.9855480790138244,official DockQ 2.1.3,0.969,high
+2pv1,set49,pTM,0.9855480790138244,official --capri_peptide,0.966,high
+2pv1,set49,interface pLDDT,0.9875071048736572,in-house,0.9748,high
+2pv1,set49,interface pLDDT,0.9875071048736572,official DockQ 2.1.3,0.969,high
+2pv1,set49,interface pLDDT,0.9875071048736572,official --capri_peptide,0.966,high
+2pv1,set49,complex pLDDT,0.987137258052826,in-house,0.9748,high
+2pv1,set49,complex pLDDT,0.987137258052826,official DockQ 2.1.3,0.969,high
+2pv1,set49,complex pLDDT,0.987137258052826,official --capri_peptide,0.966,high
+2pv1,set49,interface PDE,0.2883428037166595,in-house,0.9748,high
+2pv1,set49,interface PDE,0.2883428037166595,official DockQ 2.1.3,0.969,high
+2pv1,set49,interface PDE,0.2883428037166595,official --capri_peptide,0.966,high
+2pv1,set49,confidence_score,0.9861718416213988,in-house,0.9748,high
+2pv1,set49,confidence_score,0.9861718416213988,official DockQ 2.1.3,0.969,high
+2pv1,set49,confidence_score,0.9861718416213988,official --capri_peptide,0.966,high
+2qbw,set49,ipTM,0.9083297252655028,in-house,0.6136,medium
+2qbw,set49,ipTM,0.9083297252655028,official DockQ 2.1.3,0.614,medium
+2qbw,set49,ipTM,0.9083297252655028,official --capri_peptide,0.576,medium
+2qbw,set49,pTM,0.7211573123931885,in-house,0.6136,medium
+2qbw,set49,pTM,0.7211573123931885,official DockQ 2.1.3,0.614,medium
+2qbw,set49,pTM,0.7211573123931885,official --capri_peptide,0.576,medium
+2qbw,set49,interface pLDDT,0.9072108268737792,in-house,0.6136,medium
+2qbw,set49,interface pLDDT,0.9072108268737792,official DockQ 2.1.3,0.614,medium
+2qbw,set49,interface pLDDT,0.9072108268737792,official --capri_peptide,0.576,medium
+2qbw,set49,complex pLDDT,0.9366009831428528,in-house,0.6136,medium
+2qbw,set49,complex pLDDT,0.9366009831428528,official DockQ 2.1.3,0.614,medium
+2qbw,set49,complex pLDDT,0.9366009831428528,official --capri_peptide,0.576,medium
+2qbw,set49,interface PDE,1.7889022827148438,in-house,0.6136,medium
+2qbw,set49,interface PDE,1.7889022827148438,official DockQ 2.1.3,0.614,medium
+2qbw,set49,interface PDE,1.7889022827148438,official --capri_peptide,0.576,medium
+2qbw,set49,confidence_score,0.9309467673301696,in-house,0.6136,medium
+2qbw,set49,confidence_score,0.9309467673301696,official DockQ 2.1.3,0.614,medium
+2qbw,set49,confidence_score,0.9309467673301696,official --capri_peptide,0.576,medium
+2v88,set49,ipTM,0.956253468990326,in-house,0.8835,high
+2v88,set49,ipTM,0.956253468990326,official DockQ 2.1.3,0.895,high
+2v88,set49,ipTM,0.956253468990326,official --capri_peptide,0.907,high
+2v88,set49,pTM,0.9338900446891784,in-house,0.8835,high
+2v88,set49,pTM,0.9338900446891784,official DockQ 2.1.3,0.895,high
+2v88,set49,pTM,0.9338900446891784,official --capri_peptide,0.907,high
+2v88,set49,interface pLDDT,0.9562833309173584,in-house,0.8835,high
+2v88,set49,interface pLDDT,0.9562833309173584,official DockQ 2.1.3,0.895,high
+2v88,set49,interface pLDDT,0.9562833309173584,official --capri_peptide,0.907,high
+2v88,set49,complex pLDDT,0.9440056681632996,in-house,0.8835,high
+2v88,set49,complex pLDDT,0.9440056681632996,official DockQ 2.1.3,0.895,high
+2v88,set49,complex pLDDT,0.9440056681632996,official --capri_peptide,0.907,high
+2v88,set49,interface PDE,0.4332477450370788,in-house,0.8835,high
+2v88,set49,interface PDE,0.4332477450370788,official DockQ 2.1.3,0.895,high
+2v88,set49,interface PDE,0.4332477450370788,official --capri_peptide,0.907,high
+2v88,set49,confidence_score,0.946455180644989,in-house,0.8835,high
+2v88,set49,confidence_score,0.946455180644989,official DockQ 2.1.3,0.895,high
+2v88,set49,confidence_score,0.946455180644989,official --capri_peptide,0.907,high
+2vpe,set49,ipTM,0.9332865476608276,in-house,0.9062,high
+2vpe,set49,ipTM,0.9332865476608276,official DockQ 2.1.3,0.853,high
+2vpe,set49,ipTM,0.9332865476608276,official --capri_peptide,0.86,high
+2vpe,set49,pTM,0.9534372687339784,in-house,0.9062,high
+2vpe,set49,pTM,0.9534372687339784,official DockQ 2.1.3,0.853,high
+2vpe,set49,pTM,0.9534372687339784,official --capri_peptide,0.86,high
+2vpe,set49,interface pLDDT,0.9556446075439452,in-house,0.9062,high
+2vpe,set49,interface pLDDT,0.9556446075439452,official DockQ 2.1.3,0.853,high
+2vpe,set49,interface pLDDT,0.9556446075439452,official --capri_peptide,0.86,high
+2vpe,set49,complex pLDDT,0.9545486569404602,in-house,0.9062,high
+2vpe,set49,complex pLDDT,0.9545486569404602,official DockQ 2.1.3,0.853,high
+2vpe,set49,complex pLDDT,0.9545486569404602,official --capri_peptide,0.86,high
+2vpe,set49,interface PDE,0.4348047077655792,in-house,0.9062,high
+2vpe,set49,interface PDE,0.4348047077655792,official DockQ 2.1.3,0.853,high
+2vpe,set49,interface PDE,0.4348047077655792,official --capri_peptide,0.86,high
+2vpe,set49,confidence_score,0.9502962231636048,in-house,0.9062,high
+2vpe,set49,confidence_score,0.9502962231636048,official DockQ 2.1.3,0.853,high
+2vpe,set49,confidence_score,0.9502962231636048,official --capri_peptide,0.86,high
+3ery,set49,ipTM,0.9722629189491272,in-house,0.97,high
+3ery,set49,ipTM,0.9722629189491272,official DockQ 2.1.3,0.97,high
+3ery,set49,ipTM,0.9722629189491272,official --capri_peptide,0.942,high
+3ery,set49,pTM,0.966795802116394,in-house,0.97,high
+3ery,set49,pTM,0.966795802116394,official DockQ 2.1.3,0.97,high
+3ery,set49,pTM,0.966795802116394,official --capri_peptide,0.942,high
+3ery,set49,interface pLDDT,0.9820157289505004,in-house,0.97,high
+3ery,set49,interface pLDDT,0.9820157289505004,official DockQ 2.1.3,0.97,high
+3ery,set49,interface pLDDT,0.9820157289505004,official --capri_peptide,0.942,high
+3ery,set49,complex pLDDT,0.978875994682312,in-house,0.97,high
+3ery,set49,complex pLDDT,0.978875994682312,official DockQ 2.1.3,0.97,high
+3ery,set49,complex pLDDT,0.978875994682312,official --capri_peptide,0.942,high
+3ery,set49,interface PDE,0.3690946698188782,in-house,0.97,high
+3ery,set49,interface PDE,0.3690946698188782,official DockQ 2.1.3,0.97,high
+3ery,set49,interface PDE,0.3690946698188782,official --capri_peptide,0.942,high
+3ery,set49,confidence_score,0.977553367614746,in-house,0.97,high
+3ery,set49,confidence_score,0.977553367614746,official DockQ 2.1.3,0.97,high
+3ery,set49,confidence_score,0.977553367614746,official --capri_peptide,0.942,high
+3fvh,set49,ipTM,0.9683424830436708,in-house,0.8134,high
+3fvh,set49,ipTM,0.9683424830436708,official DockQ 2.1.3,0.892,high
+3fvh,set49,ipTM,0.9683424830436708,official --capri_peptide,0.833,high
+3fvh,set49,pTM,0.9762079119682312,in-house,0.8134,high
+3fvh,set49,pTM,0.9762079119682312,official DockQ 2.1.3,0.892,high
+3fvh,set49,pTM,0.9762079119682312,official --capri_peptide,0.833,high
+3fvh,set49,interface pLDDT,0.9260741472244264,in-house,0.8134,high
+3fvh,set49,interface pLDDT,0.9260741472244264,official DockQ 2.1.3,0.892,high
+3fvh,set49,interface pLDDT,0.9260741472244264,official --capri_peptide,0.833,high
+3fvh,set49,complex pLDDT,0.9278897643089294,in-house,0.8134,high
+3fvh,set49,complex pLDDT,0.9278897643089294,official DockQ 2.1.3,0.892,high
+3fvh,set49,complex pLDDT,0.9278897643089294,official --capri_peptide,0.833,high
+3fvh,set49,interface PDE,0.6277446150779724,in-house,0.8134,high
+3fvh,set49,interface PDE,0.6277446150779724,official DockQ 2.1.3,0.892,high
+3fvh,set49,interface PDE,0.6277446150779724,official --capri_peptide,0.833,high
+3fvh,set49,confidence_score,0.9359803199768066,in-house,0.8134,high
+3fvh,set49,confidence_score,0.9359803199768066,official DockQ 2.1.3,0.892,high
+3fvh,set49,confidence_score,0.9359803199768066,official --capri_peptide,0.833,high
+3fwv,set49,ipTM,0.989315927028656,in-house,0.991,high
+3fwv,set49,ipTM,0.989315927028656,official DockQ 2.1.3,0.988,high
+3fwv,set49,ipTM,0.989315927028656,official --capri_peptide,0.962,high
+3fwv,set49,pTM,0.982471764087677,in-house,0.991,high
+3fwv,set49,pTM,0.982471764087677,official DockQ 2.1.3,0.988,high
+3fwv,set49,pTM,0.982471764087677,official --capri_peptide,0.962,high
+3fwv,set49,interface pLDDT,0.9868602752685548,in-house,0.991,high
+3fwv,set49,interface pLDDT,0.9868602752685548,official DockQ 2.1.3,0.988,high
+3fwv,set49,interface pLDDT,0.9868602752685548,official --capri_peptide,0.962,high
+3fwv,set49,complex pLDDT,0.9874260425567628,in-house,0.991,high
+3fwv,set49,complex pLDDT,0.9874260425567628,official DockQ 2.1.3,0.988,high
+3fwv,set49,complex pLDDT,0.9874260425567628,official --capri_peptide,0.962,high
+3fwv,set49,interface PDE,0.3029082417488098,in-house,0.991,high
+3fwv,set49,interface PDE,0.3029082417488098,official DockQ 2.1.3,0.988,high
+3fwv,set49,interface PDE,0.3029082417488098,official --capri_peptide,0.962,high
+3fwv,set49,confidence_score,0.9878040552139282,in-house,0.991,high
+3fwv,set49,confidence_score,0.9878040552139282,official DockQ 2.1.3,0.988,high
+3fwv,set49,confidence_score,0.9878040552139282,official --capri_peptide,0.962,high
+3s8o,set49,ipTM,0.983056664466858,in-house,0.9502,high
+3s8o,set49,ipTM,0.983056664466858,official DockQ 2.1.3,0.933,high
+3s8o,set49,ipTM,0.983056664466858,official --capri_peptide,0.966,high
+3s8o,set49,pTM,0.9635378122329712,in-house,0.9502,high
+3s8o,set49,pTM,0.9635378122329712,official DockQ 2.1.3,0.933,high
+3s8o,set49,pTM,0.9635378122329712,official --capri_peptide,0.966,high
+3s8o,set49,interface pLDDT,0.925527811050415,in-house,0.9502,high
+3s8o,set49,interface pLDDT,0.925527811050415,official DockQ 2.1.3,0.933,high
+3s8o,set49,interface pLDDT,0.925527811050415,official --capri_peptide,0.966,high
+3s8o,set49,complex pLDDT,0.898142397403717,in-house,0.9502,high
+3s8o,set49,complex pLDDT,0.898142397403717,official DockQ 2.1.3,0.933,high
+3s8o,set49,complex pLDDT,0.898142397403717,official --capri_peptide,0.966,high
+3s8o,set49,interface PDE,0.4228871166706085,in-house,0.9502,high
+3s8o,set49,interface PDE,0.4228871166706085,official DockQ 2.1.3,0.933,high
+3s8o,set49,interface PDE,0.4228871166706085,official --capri_peptide,0.966,high
+3s8o,set49,confidence_score,0.91512531042099,in-house,0.9502,high
+3s8o,set49,confidence_score,0.91512531042099,official DockQ 2.1.3,0.933,high
+3s8o,set49,confidence_score,0.91512531042099,official --capri_peptide,0.966,high
+3upv,set49,ipTM,0.9749361872673036,in-house,0.9699,high
+3upv,set49,ipTM,0.9749361872673036,official DockQ 2.1.3,0.969,high
+3upv,set49,ipTM,0.9749361872673036,official --capri_peptide,0.992,high
+3upv,set49,pTM,0.984020471572876,in-house,0.9699,high
+3upv,set49,pTM,0.984020471572876,official DockQ 2.1.3,0.969,high
+3upv,set49,pTM,0.984020471572876,official --capri_peptide,0.992,high
+3upv,set49,interface pLDDT,0.986527144908905,in-house,0.9699,high
+3upv,set49,interface pLDDT,0.986527144908905,official DockQ 2.1.3,0.969,high
+3upv,set49,interface pLDDT,0.986527144908905,official --capri_peptide,0.992,high
+3upv,set49,complex pLDDT,0.9885917901992798,in-house,0.9699,high
+3upv,set49,complex pLDDT,0.9885917901992798,official DockQ 2.1.3,0.969,high
+3upv,set49,complex pLDDT,0.9885917901992798,official --capri_peptide,0.992,high
+3upv,set49,interface PDE,0.3733102977275848,in-house,0.9699,high
+3upv,set49,interface PDE,0.3733102977275848,official DockQ 2.1.3,0.969,high
+3upv,set49,interface PDE,0.3733102977275848,official --capri_peptide,0.992,high
+3upv,set49,confidence_score,0.9858606457710266,in-house,0.9699,high
+3upv,set49,confidence_score,0.9858606457710266,official DockQ 2.1.3,0.969,high
+3upv,set49,confidence_score,0.9858606457710266,official --capri_peptide,0.992,high
+4b3b,set49,ipTM,0.9908700585365297,in-house,0.9513,high
+4b3b,set49,ipTM,0.9908700585365297,official DockQ 2.1.3,0.951,high
+4b3b,set49,ipTM,0.9908700585365297,official --capri_peptide,0.932,high
+4b3b,set49,pTM,0.9875713586807252,in-house,0.9513,high
+4b3b,set49,pTM,0.9875713586807252,official DockQ 2.1.3,0.951,high
+4b3b,set49,pTM,0.9875713586807252,official --capri_peptide,0.932,high
+4b3b,set49,interface pLDDT,0.9588420391082764,in-house,0.9513,high
+4b3b,set49,interface pLDDT,0.9588420391082764,official DockQ 2.1.3,0.951,high
+4b3b,set49,interface pLDDT,0.9588420391082764,official --capri_peptide,0.932,high
+4b3b,set49,complex pLDDT,0.948667287826538,in-house,0.9513,high
+4b3b,set49,complex pLDDT,0.948667287826538,official DockQ 2.1.3,0.951,high
+4b3b,set49,complex pLDDT,0.948667287826538,official --capri_peptide,0.932,high
+4b3b,set49,interface PDE,0.3467554152011871,in-house,0.9513,high
+4b3b,set49,interface PDE,0.3467554152011871,official DockQ 2.1.3,0.951,high
+4b3b,set49,interface PDE,0.3467554152011871,official --capri_peptide,0.932,high
+4b3b,set49,confidence_score,0.9571078419685364,in-house,0.9513,high
+4b3b,set49,confidence_score,0.9571078419685364,official DockQ 2.1.3,0.951,high
+4b3b,set49,confidence_score,0.9571078419685364,official --capri_peptide,0.932,high
+4e67,set49,ipTM,0.9629123210906982,in-house,0.7206,medium
+4e67,set49,ipTM,0.9629123210906982,official DockQ 2.1.3,0.845,high
+4e67,set49,ipTM,0.9629123210906982,official --capri_peptide,0.835,high
+4e67,set49,pTM,0.9777616262435912,in-house,0.7206,medium
+4e67,set49,pTM,0.9777616262435912,official DockQ 2.1.3,0.845,high
+4e67,set49,pTM,0.9777616262435912,official --capri_peptide,0.835,high
+4e67,set49,interface pLDDT,0.8976449370384216,in-house,0.7206,medium
+4e67,set49,interface pLDDT,0.8976449370384216,official DockQ 2.1.3,0.845,high
+4e67,set49,interface pLDDT,0.8976449370384216,official --capri_peptide,0.835,high
+4e67,set49,complex pLDDT,0.948663294315338,in-house,0.7206,medium
+4e67,set49,complex pLDDT,0.948663294315338,official DockQ 2.1.3,0.845,high
+4e67,set49,complex pLDDT,0.948663294315338,official --capri_peptide,0.835,high
+4e67,set49,interface PDE,0.631160318851471,in-house,0.7206,medium
+4e67,set49,interface PDE,0.631160318851471,official DockQ 2.1.3,0.845,high
+4e67,set49,interface PDE,0.631160318851471,official --capri_peptide,0.835,high
+4e67,set49,confidence_score,0.9515131115913392,in-house,0.7206,medium
+4e67,set49,confidence_score,0.9515131115913392,official DockQ 2.1.3,0.845,high
+4e67,set49,confidence_score,0.9515131115913392,official --capri_peptide,0.835,high
+4ezx,set49,ipTM,0.9588856101036072,in-house,0.8734,high
+4ezx,set49,ipTM,0.9588856101036072,official DockQ 2.1.3,0.844,high
+4ezx,set49,ipTM,0.9588856101036072,official --capri_peptide,0.802,high
+4ezx,set49,pTM,0.9542975425720216,in-house,0.8734,high
+4ezx,set49,pTM,0.9542975425720216,official DockQ 2.1.3,0.844,high
+4ezx,set49,pTM,0.9542975425720216,official --capri_peptide,0.802,high
+4ezx,set49,interface pLDDT,0.9737226963043212,in-house,0.8734,high
+4ezx,set49,interface pLDDT,0.9737226963043212,official DockQ 2.1.3,0.844,high
+4ezx,set49,interface pLDDT,0.9737226963043212,official --capri_peptide,0.802,high
+4ezx,set49,complex pLDDT,0.9782061576843262,in-house,0.8734,high
+4ezx,set49,complex pLDDT,0.9782061576843262,official DockQ 2.1.3,0.844,high
+4ezx,set49,complex pLDDT,0.9782061576843262,official --capri_peptide,0.802,high
+4ezx,set49,interface PDE,0.5781748294830322,in-house,0.8734,high
+4ezx,set49,interface PDE,0.5781748294830322,official DockQ 2.1.3,0.844,high
+4ezx,set49,interface PDE,0.5781748294830322,official --capri_peptide,0.802,high
+4ezx,set49,confidence_score,0.9743420481681824,in-house,0.8734,high
+4ezx,set49,confidence_score,0.9743420481681824,official DockQ 2.1.3,0.844,high
+4ezx,set49,confidence_score,0.9743420481681824,official --capri_peptide,0.802,high
+4h75,set49,ipTM,0.9108479022979736,in-house,0.8107,high
+4h75,set49,ipTM,0.9108479022979736,official DockQ 2.1.3,0.795,medium
+4h75,set49,ipTM,0.9108479022979736,official --capri_peptide,0.773,medium
+4h75,set49,pTM,0.9096096158027648,in-house,0.8107,high
+4h75,set49,pTM,0.9096096158027648,official DockQ 2.1.3,0.795,medium
+4h75,set49,pTM,0.9096096158027648,official --capri_peptide,0.773,medium
+4h75,set49,interface pLDDT,0.8989391326904297,in-house,0.8107,high
+4h75,set49,interface pLDDT,0.8989391326904297,official DockQ 2.1.3,0.795,medium
+4h75,set49,interface pLDDT,0.8989391326904297,official --capri_peptide,0.773,medium
+4h75,set49,complex pLDDT,0.8737187385559082,in-house,0.8107,high
+4h75,set49,complex pLDDT,0.8737187385559082,official DockQ 2.1.3,0.795,medium
+4h75,set49,complex pLDDT,0.8737187385559082,official --capri_peptide,0.773,medium
+4h75,set49,interface PDE,1.3180277347564695,in-house,0.8107,high
+4h75,set49,interface PDE,1.3180277347564695,official DockQ 2.1.3,0.795,medium
+4h75,set49,interface PDE,1.3180277347564695,official --capri_peptide,0.773,medium
+4h75,set49,confidence_score,0.8811445236206055,in-house,0.8107,high
+4h75,set49,confidence_score,0.8811445236206055,official DockQ 2.1.3,0.795,medium
+4h75,set49,confidence_score,0.8811445236206055,official --capri_peptide,0.773,medium
+4mn3,set49,ipTM,0.975515604019165,in-house,0.9837,high
+4mn3,set49,ipTM,0.975515604019165,official DockQ 2.1.3,0.948,high
+4mn3,set49,ipTM,0.975515604019165,official --capri_peptide,0.965,high
+4mn3,set49,pTM,0.9643684029579164,in-house,0.9837,high
+4mn3,set49,pTM,0.9643684029579164,official DockQ 2.1.3,0.948,high
+4mn3,set49,pTM,0.9643684029579164,official --capri_peptide,0.965,high
+4mn3,set49,interface pLDDT,0.9611053466796876,in-house,0.9837,high
+4mn3,set49,interface pLDDT,0.9611053466796876,official DockQ 2.1.3,0.948,high
+4mn3,set49,interface pLDDT,0.9611053466796876,official --capri_peptide,0.965,high
+4mn3,set49,complex pLDDT,0.9692971110343932,in-house,0.9837,high
+4mn3,set49,complex pLDDT,0.9692971110343932,official DockQ 2.1.3,0.948,high
+4mn3,set49,complex pLDDT,0.9692971110343932,official --capri_peptide,0.965,high
+4mn3,set49,interface PDE,0.3198063373565674,in-house,0.9837,high
+4mn3,set49,interface PDE,0.3198063373565674,official DockQ 2.1.3,0.948,high
+4mn3,set49,interface PDE,0.3198063373565674,official --capri_peptide,0.965,high
+4mn3,set49,confidence_score,0.9705408215522766,in-house,0.9837,high
+4mn3,set49,confidence_score,0.9705408215522766,official DockQ 2.1.3,0.948,high
+4mn3,set49,confidence_score,0.9705408215522766,official --capri_peptide,0.965,high
+4o6w,set49,ipTM,0.8107956051826477,in-house,0.1053,incorrect
+4o6w,set49,ipTM,0.8107956051826477,official DockQ 2.1.3,0.093,incorrect
+4o6w,set49,ipTM,0.8107956051826477,official --capri_peptide,0.074,incorrect
+4o6w,set49,pTM,0.977732002735138,in-house,0.1053,incorrect
+4o6w,set49,pTM,0.977732002735138,official DockQ 2.1.3,0.093,incorrect
+4o6w,set49,pTM,0.977732002735138,official --capri_peptide,0.074,incorrect
+4o6w,set49,interface pLDDT,0.8983065485954285,in-house,0.1053,incorrect
+4o6w,set49,interface pLDDT,0.8983065485954285,official DockQ 2.1.3,0.093,incorrect
+4o6w,set49,interface pLDDT,0.8983065485954285,official --capri_peptide,0.074,incorrect
+4o6w,set49,complex pLDDT,0.9248881340026855,in-house,0.1053,incorrect
+4o6w,set49,complex pLDDT,0.9248881340026855,official DockQ 2.1.3,0.093,incorrect
+4o6w,set49,complex pLDDT,0.9248881340026855,official --capri_peptide,0.074,incorrect
+4o6w,set49,interface PDE,2.377864122390747,in-house,0.1053,incorrect
+4o6w,set49,interface PDE,2.377864122390747,official DockQ 2.1.3,0.093,incorrect
+4o6w,set49,interface PDE,2.377864122390747,official --capri_peptide,0.074,incorrect
+4o6w,set49,confidence_score,0.9020696878433228,in-house,0.1053,incorrect
+4o6w,set49,confidence_score,0.9020696878433228,official DockQ 2.1.3,0.093,incorrect
+4o6w,set49,confidence_score,0.9020696878433228,official --capri_peptide,0.074,incorrect
+4o9w,set49,ipTM,0.9527767300605774,in-house,0.3572,acceptable
+4o9w,set49,ipTM,0.9527767300605774,official DockQ 2.1.3,0.42,acceptable
+4o9w,set49,ipTM,0.9527767300605774,official --capri_peptide,0.346,acceptable
+4o9w,set49,pTM,0.9805031418800354,in-house,0.3572,acceptable
+4o9w,set49,pTM,0.9805031418800354,official DockQ 2.1.3,0.42,acceptable
+4o9w,set49,pTM,0.9805031418800354,official --capri_peptide,0.346,acceptable
+4o9w,set49,interface pLDDT,0.9134519696235656,in-house,0.3572,acceptable
+4o9w,set49,interface pLDDT,0.9134519696235656,official DockQ 2.1.3,0.42,acceptable
+4o9w,set49,interface pLDDT,0.9134519696235656,official --capri_peptide,0.346,acceptable
+4o9w,set49,complex pLDDT,0.9641939997673036,in-house,0.3572,acceptable
+4o9w,set49,complex pLDDT,0.9641939997673036,official DockQ 2.1.3,0.42,acceptable
+4o9w,set49,complex pLDDT,0.9641939997673036,official --capri_peptide,0.346,acceptable
+4o9w,set49,interface PDE,0.6755673885345459,in-house,0.3572,acceptable
+4o9w,set49,interface PDE,0.6755673885345459,official DockQ 2.1.3,0.42,acceptable
+4o9w,set49,interface PDE,0.6755673885345459,official --capri_peptide,0.346,acceptable
+4o9w,set49,confidence_score,0.9619105458259584,in-house,0.3572,acceptable
+4o9w,set49,confidence_score,0.9619105458259584,official DockQ 2.1.3,0.42,acceptable
+4o9w,set49,confidence_score,0.9619105458259584,official --capri_peptide,0.346,acceptable
+4sga,set49,ipTM,0.9891036748886108,in-house,0.9588,high
+4sga,set49,ipTM,0.9891036748886108,official DockQ 2.1.3,0.97,high
+4sga,set49,ipTM,0.9891036748886108,official --capri_peptide,0.975,high
+4sga,set49,pTM,0.9886617064476012,in-house,0.9588,high
+4sga,set49,pTM,0.9886617064476012,official DockQ 2.1.3,0.97,high
+4sga,set49,pTM,0.9886617064476012,official --capri_peptide,0.975,high
+4sga,set49,interface pLDDT,0.987966537475586,in-house,0.9588,high
+4sga,set49,interface pLDDT,0.987966537475586,official DockQ 2.1.3,0.97,high
+4sga,set49,interface pLDDT,0.987966537475586,official --capri_peptide,0.975,high
+4sga,set49,complex pLDDT,0.9891314506530762,in-house,0.9588,high
+4sga,set49,complex pLDDT,0.9891314506530762,official DockQ 2.1.3,0.97,high
+4sga,set49,complex pLDDT,0.9891314506530762,official --capri_peptide,0.975,high
+4sga,set49,interface PDE,0.3352480828762054,in-house,0.9588,high
+4sga,set49,interface PDE,0.3352480828762054,official DockQ 2.1.3,0.97,high
+4sga,set49,interface PDE,0.3352480828762054,official --capri_peptide,0.975,high
+4sga,set49,confidence_score,0.989125907421112,in-house,0.9588,high
+4sga,set49,confidence_score,0.989125907421112,official DockQ 2.1.3,0.97,high
+4sga,set49,confidence_score,0.989125907421112,official --capri_peptide,0.975,high
+4tt2,set49,ipTM,0.9040194153785706,in-house,0.3518,acceptable
+4tt2,set49,ipTM,0.9040194153785706,official DockQ 2.1.3,0.43,acceptable
+4tt2,set49,ipTM,0.9040194153785706,official --capri_peptide,0.38,acceptable
+4tt2,set49,pTM,0.982738733291626,in-house,0.3518,acceptable
+4tt2,set49,pTM,0.982738733291626,official DockQ 2.1.3,0.43,acceptable
+4tt2,set49,pTM,0.982738733291626,official --capri_peptide,0.38,acceptable
+4tt2,set49,interface pLDDT,0.961195170879364,in-house,0.3518,acceptable
+4tt2,set49,interface pLDDT,0.961195170879364,official DockQ 2.1.3,0.43,acceptable
+4tt2,set49,interface pLDDT,0.961195170879364,official --capri_peptide,0.38,acceptable
+4tt2,set49,complex pLDDT,0.9812464714050292,in-house,0.3518,acceptable
+4tt2,set49,complex pLDDT,0.9812464714050292,official DockQ 2.1.3,0.43,acceptable
+4tt2,set49,complex pLDDT,0.9812464714050292,official --capri_peptide,0.38,acceptable
+4tt2,set49,interface PDE,0.8044270873069763,in-house,0.3518,acceptable
+4tt2,set49,interface PDE,0.8044270873069763,official DockQ 2.1.3,0.43,acceptable
+4tt2,set49,interface PDE,0.8044270873069763,official --capri_peptide,0.38,acceptable
+4tt2,set49,confidence_score,0.9658010601997375,in-house,0.3518,acceptable
+4tt2,set49,confidence_score,0.9658010601997375,official DockQ 2.1.3,0.43,acceptable
+4tt2,set49,confidence_score,0.9658010601997375,official --capri_peptide,0.38,acceptable
+4x3k,set49,ipTM,0.9811013340950012,in-house,0.7666,medium
+4x3k,set49,ipTM,0.9811013340950012,official DockQ 2.1.3,0.753,medium
+4x3k,set49,ipTM,0.9811013340950012,official --capri_peptide,0.823,high
+4x3k,set49,pTM,0.9653849005699158,in-house,0.7666,medium
+4x3k,set49,pTM,0.9653849005699158,official DockQ 2.1.3,0.753,medium
+4x3k,set49,pTM,0.9653849005699158,official --capri_peptide,0.823,high
+4x3k,set49,interface pLDDT,0.955225944519043,in-house,0.7666,medium
+4x3k,set49,interface pLDDT,0.955225944519043,official DockQ 2.1.3,0.753,medium
+4x3k,set49,interface pLDDT,0.955225944519043,official --capri_peptide,0.823,high
+4x3k,set49,complex pLDDT,0.9574580788612366,in-house,0.7666,medium
+4x3k,set49,complex pLDDT,0.9574580788612366,official DockQ 2.1.3,0.753,medium
+4x3k,set49,complex pLDDT,0.9574580788612366,official --capri_peptide,0.823,high
+4x3k,set49,interface PDE,0.291184663772583,in-house,0.7666,medium
+4x3k,set49,interface PDE,0.291184663772583,official DockQ 2.1.3,0.753,medium
+4x3k,set49,interface PDE,0.291184663772583,official --capri_peptide,0.823,high
+4x3k,set49,confidence_score,0.9621867537498474,in-house,0.7666,medium
+4x3k,set49,confidence_score,0.9621867537498474,official DockQ 2.1.3,0.753,medium
+4x3k,set49,confidence_score,0.9621867537498474,official --capri_peptide,0.823,high
+4ynl,set49,ipTM,0.7993308305740356,in-house,0.9422,high
+4ynl,set49,ipTM,0.7993308305740356,official DockQ 2.1.3,0.903,high
+4ynl,set49,ipTM,0.7993308305740356,official --capri_peptide,0.936,high
+4ynl,set49,pTM,0.901594579219818,in-house,0.9422,high
+4ynl,set49,pTM,0.901594579219818,official DockQ 2.1.3,0.903,high
+4ynl,set49,pTM,0.901594579219818,official --capri_peptide,0.936,high
+4ynl,set49,interface pLDDT,0.92878395318985,in-house,0.9422,high
+4ynl,set49,interface pLDDT,0.92878395318985,official DockQ 2.1.3,0.903,high
+4ynl,set49,interface pLDDT,0.92878395318985,official --capri_peptide,0.936,high
+4ynl,set49,complex pLDDT,0.9532530307769777,in-house,0.9422,high
+4ynl,set49,complex pLDDT,0.9532530307769777,official DockQ 2.1.3,0.903,high
+4ynl,set49,complex pLDDT,0.9532530307769777,official --capri_peptide,0.936,high
+4ynl,set49,interface PDE,2.91806697845459,in-house,0.9422,high
+4ynl,set49,interface PDE,2.91806697845459,official DockQ 2.1.3,0.903,high
+4ynl,set49,interface PDE,2.91806697845459,official --capri_peptide,0.936,high
+4ynl,set49,confidence_score,0.922468602657318,in-house,0.9422,high
+4ynl,set49,confidence_score,0.922468602657318,official DockQ 2.1.3,0.903,high
+4ynl,set49,confidence_score,0.922468602657318,official --capri_peptide,0.936,high
+5a2i,set49,ipTM,0.9865432977676392,in-house,0.9603,high
+5a2i,set49,ipTM,0.9865432977676392,official DockQ 2.1.3,0.976,high
+5a2i,set49,ipTM,0.9865432977676392,official --capri_peptide,0.97,high
+5a2i,set49,pTM,0.9812421798706056,in-house,0.9603,high
+5a2i,set49,pTM,0.9812421798706056,official DockQ 2.1.3,0.976,high
+5a2i,set49,pTM,0.9812421798706056,official --capri_peptide,0.97,high
+5a2i,set49,interface pLDDT,0.9696712493896484,in-house,0.9603,high
+5a2i,set49,interface pLDDT,0.9696712493896484,official DockQ 2.1.3,0.976,high
+5a2i,set49,interface pLDDT,0.9696712493896484,official --capri_peptide,0.97,high
+5a2i,set49,complex pLDDT,0.9666001200675964,in-house,0.9603,high
+5a2i,set49,complex pLDDT,0.9666001200675964,official DockQ 2.1.3,0.976,high
+5a2i,set49,complex pLDDT,0.9666001200675964,official --capri_peptide,0.97,high
+5a2i,set49,interface PDE,0.3860551714897156,in-house,0.9603,high
+5a2i,set49,interface PDE,0.3860551714897156,official DockQ 2.1.3,0.976,high
+5a2i,set49,interface PDE,0.3860551714897156,official --capri_peptide,0.97,high
+5a2i,set49,confidence_score,0.9705888032913208,in-house,0.9603,high
+5a2i,set49,confidence_score,0.9705888032913208,official DockQ 2.1.3,0.976,high
+5a2i,set49,confidence_score,0.9705888032913208,official --capri_peptide,0.97,high
+5e8f,set49,ipTM,0.9708325266838074,in-house,0.9525,high
+5e8f,set49,ipTM,0.9708325266838074,official DockQ 2.1.3,0.967,high
+5e8f,set49,ipTM,0.9708325266838074,official --capri_peptide,0.931,high
+5e8f,set49,pTM,0.9734188914299012,in-house,0.9525,high
+5e8f,set49,pTM,0.9734188914299012,official DockQ 2.1.3,0.967,high
+5e8f,set49,pTM,0.9734188914299012,official --capri_peptide,0.931,high
+5e8f,set49,interface pLDDT,0.980776846408844,in-house,0.9525,high
+5e8f,set49,interface pLDDT,0.980776846408844,official DockQ 2.1.3,0.967,high
+5e8f,set49,interface pLDDT,0.980776846408844,official --capri_peptide,0.931,high
+5e8f,set49,complex pLDDT,0.9845899939537048,in-house,0.9525,high
+5e8f,set49,complex pLDDT,0.9845899939537048,official DockQ 2.1.3,0.967,high
+5e8f,set49,complex pLDDT,0.9845899939537048,official --capri_peptide,0.931,high
+5e8f,set49,interface PDE,0.438498705625534,in-house,0.9525,high
+5e8f,set49,interface PDE,0.438498705625534,official DockQ 2.1.3,0.967,high
+5e8f,set49,interface PDE,0.438498705625534,official --capri_peptide,0.931,high
+5e8f,set49,confidence_score,0.9818385243415833,in-house,0.9525,high
+5e8f,set49,confidence_score,0.9818385243415833,official DockQ 2.1.3,0.967,high
+5e8f,set49,confidence_score,0.9818385243415833,official --capri_peptide,0.931,high
+5epl,set49,ipTM,0.938191294670105,in-house,0.4444,acceptable
+5epl,set49,ipTM,0.938191294670105,official DockQ 2.1.3,0.522,medium
+5epl,set49,ipTM,0.938191294670105,official --capri_peptide,0.447,acceptable
+5epl,set49,pTM,0.9570230841636658,in-house,0.4444,acceptable
+5epl,set49,pTM,0.9570230841636658,official DockQ 2.1.3,0.522,medium
+5epl,set49,pTM,0.9570230841636658,official --capri_peptide,0.447,acceptable
+5epl,set49,interface pLDDT,0.9317464828491212,in-house,0.4444,acceptable
+5epl,set49,interface pLDDT,0.9317464828491212,official DockQ 2.1.3,0.522,medium
+5epl,set49,interface pLDDT,0.9317464828491212,official --capri_peptide,0.447,acceptable
+5epl,set49,complex pLDDT,0.955565869808197,in-house,0.4444,acceptable
+5epl,set49,complex pLDDT,0.955565869808197,official DockQ 2.1.3,0.522,medium
+5epl,set49,complex pLDDT,0.955565869808197,official --capri_peptide,0.447,acceptable
+5epl,set49,interface PDE,0.5725163221359253,in-house,0.4444,acceptable
+5epl,set49,interface PDE,0.5725163221359253,official DockQ 2.1.3,0.522,medium
+5epl,set49,interface PDE,0.5725163221359253,official --capri_peptide,0.447,acceptable
+5epl,set49,confidence_score,0.9520909190177916,in-house,0.4444,acceptable
+5epl,set49,confidence_score,0.9520909190177916,official DockQ 2.1.3,0.522,medium
+5epl,set49,confidence_score,0.9520909190177916,official --capri_peptide,0.447,acceptable
+5fot,set49,ipTM,0.990220308303833,in-house,0.9437,high
+5fot,set49,ipTM,0.990220308303833,official DockQ 2.1.3,0.957,high
+5fot,set49,ipTM,0.990220308303833,official --capri_peptide,0.943,high
+5fot,set49,pTM,0.9888575077056884,in-house,0.9437,high
+5fot,set49,pTM,0.9888575077056884,official DockQ 2.1.3,0.957,high
+5fot,set49,pTM,0.9888575077056884,official --capri_peptide,0.943,high
+5fot,set49,interface pLDDT,0.9615310430526732,in-house,0.9437,high
+5fot,set49,interface pLDDT,0.9615310430526732,official DockQ 2.1.3,0.957,high
+5fot,set49,interface pLDDT,0.9615310430526732,official --capri_peptide,0.943,high
+5fot,set49,complex pLDDT,0.954025387763977,in-house,0.9437,high
+5fot,set49,complex pLDDT,0.954025387763977,official DockQ 2.1.3,0.957,high
+5fot,set49,complex pLDDT,0.954025387763977,official --capri_peptide,0.943,high
+5fot,set49,interface PDE,0.3590276539325714,in-house,0.9437,high
+5fot,set49,interface PDE,0.3590276539325714,official DockQ 2.1.3,0.957,high
+5fot,set49,interface PDE,0.3590276539325714,official --capri_peptide,0.943,high
+5fot,set49,confidence_score,0.961264431476593,in-house,0.9437,high
+5fot,set49,confidence_score,0.961264431476593,official DockQ 2.1.3,0.957,high
+5fot,set49,confidence_score,0.961264431476593,official --capri_peptide,0.943,high
+5fou,set49,ipTM,0.9929420351982116,in-house,0.9782,high
+5fou,set49,ipTM,0.9929420351982116,official DockQ 2.1.3,0.978,high
+5fou,set49,ipTM,0.9929420351982116,official --capri_peptide,0.93,high
+5fou,set49,pTM,0.9888160824775696,in-house,0.9782,high
+5fou,set49,pTM,0.9888160824775696,official DockQ 2.1.3,0.978,high
+5fou,set49,pTM,0.9888160824775696,official --capri_peptide,0.93,high
+5fou,set49,interface pLDDT,0.9602148532867432,in-house,0.9782,high
+5fou,set49,interface pLDDT,0.9602148532867432,official DockQ 2.1.3,0.978,high
+5fou,set49,interface pLDDT,0.9602148532867432,official --capri_peptide,0.93,high
+5fou,set49,complex pLDDT,0.9460951089859008,in-house,0.9782,high
+5fou,set49,complex pLDDT,0.9460951089859008,official DockQ 2.1.3,0.978,high
+5fou,set49,complex pLDDT,0.9460951089859008,official --capri_peptide,0.93,high
+5fou,set49,interface PDE,0.3149763941764831,in-house,0.9782,high
+5fou,set49,interface PDE,0.3149763941764831,official DockQ 2.1.3,0.978,high
+5fou,set49,interface PDE,0.3149763941764831,official --capri_peptide,0.93,high
+5fou,set49,confidence_score,0.955464482307434,in-house,0.9782,high
+5fou,set49,confidence_score,0.955464482307434,official DockQ 2.1.3,0.978,high
+5fou,set49,confidence_score,0.955464482307434,official --capri_peptide,0.93,high
+5fov,set49,ipTM,0.9780136346817015,in-house,0.9404,high
+5fov,set49,ipTM,0.9780136346817015,official DockQ 2.1.3,0.958,high
+5fov,set49,ipTM,0.9780136346817015,official --capri_peptide,0.917,high
+5fov,set49,pTM,0.9877392649650574,in-house,0.9404,high
+5fov,set49,pTM,0.9877392649650574,official DockQ 2.1.3,0.958,high
+5fov,set49,pTM,0.9877392649650574,official --capri_peptide,0.917,high
+5fov,set49,interface pLDDT,0.9617948532104492,in-house,0.9404,high
+5fov,set49,interface pLDDT,0.9617948532104492,official DockQ 2.1.3,0.958,high
+5fov,set49,interface pLDDT,0.9617948532104492,official --capri_peptide,0.917,high
+5fov,set49,complex pLDDT,0.9530420899391174,in-house,0.9404,high
+5fov,set49,complex pLDDT,0.9530420899391174,official DockQ 2.1.3,0.958,high
+5fov,set49,complex pLDDT,0.9530420899391174,official --capri_peptide,0.917,high
+5fov,set49,interface PDE,0.4735994040966034,in-house,0.9404,high
+5fov,set49,interface PDE,0.4735994040966034,official DockQ 2.1.3,0.958,high
+5fov,set49,interface PDE,0.4735994040966034,official --capri_peptide,0.917,high
+5fov,set49,confidence_score,0.9580364227294922,in-house,0.9404,high
+5fov,set49,confidence_score,0.9580364227294922,official DockQ 2.1.3,0.958,high
+5fov,set49,confidence_score,0.9580364227294922,official --capri_peptide,0.917,high
+5fox,set49,ipTM,0.9922897815704346,in-house,0.9904,high
+5fox,set49,ipTM,0.9922897815704346,official DockQ 2.1.3,0.99,high
+5fox,set49,ipTM,0.9922897815704346,official --capri_peptide,0.931,high
+5fox,set49,pTM,0.9889736175537108,in-house,0.9904,high
+5fox,set49,pTM,0.9889736175537108,official DockQ 2.1.3,0.99,high
+5fox,set49,pTM,0.9889736175537108,official --capri_peptide,0.931,high
+5fox,set49,interface pLDDT,0.9551894068717957,in-house,0.9904,high
+5fox,set49,interface pLDDT,0.9551894068717957,official DockQ 2.1.3,0.99,high
+5fox,set49,interface pLDDT,0.9551894068717957,official --capri_peptide,0.931,high
+5fox,set49,complex pLDDT,0.9422959089279176,in-house,0.9904,high
+5fox,set49,complex pLDDT,0.9422959089279176,official DockQ 2.1.3,0.99,high
+5fox,set49,complex pLDDT,0.9422959089279176,official --capri_peptide,0.931,high
+5fox,set49,interface PDE,0.3255676627159118,in-house,0.9904,high
+5fox,set49,interface PDE,0.3255676627159118,official DockQ 2.1.3,0.99,high
+5fox,set49,interface PDE,0.3255676627159118,official --capri_peptide,0.931,high
+5fox,set49,confidence_score,0.9522947669029236,in-house,0.9904,high
+5fox,set49,confidence_score,0.9522947669029236,official DockQ 2.1.3,0.99,high
+5fox,set49,confidence_score,0.9522947669029236,official --capri_peptide,0.931,high
+5fpk,set49,ipTM,0.9898000359535216,in-house,0.9611,high
+5fpk,set49,ipTM,0.9898000359535216,official DockQ 2.1.3,0.96,high
+5fpk,set49,ipTM,0.9898000359535216,official --capri_peptide,0.925,high
+5fpk,set49,pTM,0.9820622205734252,in-house,0.9611,high
+5fpk,set49,pTM,0.9820622205734252,official DockQ 2.1.3,0.96,high
+5fpk,set49,pTM,0.9820622205734252,official --capri_peptide,0.925,high
+5fpk,set49,interface pLDDT,0.9585750699043274,in-house,0.9611,high
+5fpk,set49,interface pLDDT,0.9585750699043274,official DockQ 2.1.3,0.96,high
+5fpk,set49,interface pLDDT,0.9585750699043274,official --capri_peptide,0.925,high
+5fpk,set49,complex pLDDT,0.9439077973365784,in-house,0.9611,high
+5fpk,set49,complex pLDDT,0.9439077973365784,official DockQ 2.1.3,0.96,high
+5fpk,set49,complex pLDDT,0.9439077973365784,official --capri_peptide,0.925,high
+5fpk,set49,interface PDE,0.3762256205081939,in-house,0.9611,high
+5fpk,set49,interface PDE,0.3762256205081939,official DockQ 2.1.3,0.96,high
+5fpk,set49,interface PDE,0.3762256205081939,official --capri_peptide,0.925,high
+5fpk,set49,confidence_score,0.9530863165855408,in-house,0.9611,high
+5fpk,set49,confidence_score,0.9530863165855408,official DockQ 2.1.3,0.96,high
+5fpk,set49,confidence_score,0.9530863165855408,official --capri_peptide,0.925,high
+5lso,set49,ipTM,0.9820553064346312,in-house,0.9004,high
+5lso,set49,ipTM,0.9820553064346312,official DockQ 2.1.3,0.913,high
+5lso,set49,ipTM,0.9820553064346312,official --capri_peptide,0.859,high
+5lso,set49,pTM,0.985421359539032,in-house,0.9004,high
+5lso,set49,pTM,0.985421359539032,official DockQ 2.1.3,0.913,high
+5lso,set49,pTM,0.985421359539032,official --capri_peptide,0.859,high
+5lso,set49,interface pLDDT,0.9794641137123108,in-house,0.9004,high
+5lso,set49,interface pLDDT,0.9794641137123108,official DockQ 2.1.3,0.913,high
+5lso,set49,interface pLDDT,0.9794641137123108,official --capri_peptide,0.859,high
+5lso,set49,complex pLDDT,0.979598879814148,in-house,0.9004,high
+5lso,set49,complex pLDDT,0.979598879814148,official DockQ 2.1.3,0.913,high
+5lso,set49,complex pLDDT,0.979598879814148,official --capri_peptide,0.859,high
+5lso,set49,interface PDE,0.2937944829463959,in-house,0.9004,high
+5lso,set49,interface PDE,0.2937944829463959,official DockQ 2.1.3,0.913,high
+5lso,set49,interface PDE,0.2937944829463959,official --capri_peptide,0.859,high
+5lso,set49,confidence_score,0.9800901412963868,in-house,0.9004,high
+5lso,set49,confidence_score,0.9800901412963868,official DockQ 2.1.3,0.913,high
+5lso,set49,confidence_score,0.9800901412963868,official --capri_peptide,0.859,high
+5ovc,set49,ipTM,0.9906059503555298,in-house,0.9958,high
+5ovc,set49,ipTM,0.9906059503555298,official DockQ 2.1.3,0.987,high
+5ovc,set49,ipTM,0.9906059503555298,official --capri_peptide,0.995,high
+5ovc,set49,pTM,0.976597011089325,in-house,0.9958,high
+5ovc,set49,pTM,0.976597011089325,official DockQ 2.1.3,0.987,high
+5ovc,set49,pTM,0.976597011089325,official --capri_peptide,0.995,high
+5ovc,set49,interface pLDDT,0.988048017024994,in-house,0.9958,high
+5ovc,set49,interface pLDDT,0.988048017024994,official DockQ 2.1.3,0.987,high
+5ovc,set49,interface pLDDT,0.988048017024994,official --capri_peptide,0.995,high
+5ovc,set49,complex pLDDT,0.9863430261611938,in-house,0.9958,high
+5ovc,set49,complex pLDDT,0.9863430261611938,official DockQ 2.1.3,0.987,high
+5ovc,set49,complex pLDDT,0.9863430261611938,official --capri_peptide,0.995,high
+5ovc,set49,interface PDE,0.2829746007919311,in-house,0.9958,high
+5ovc,set49,interface PDE,0.2829746007919311,official DockQ 2.1.3,0.987,high
+5ovc,set49,interface PDE,0.2829746007919311,official --capri_peptide,0.995,high
+5ovc,set49,confidence_score,0.987195611000061,in-house,0.9958,high
+5ovc,set49,confidence_score,0.987195611000061,official DockQ 2.1.3,0.987,high
+5ovc,set49,confidence_score,0.987195611000061,official --capri_peptide,0.995,high
+5ovp,set49,ipTM,0.9803947806358336,in-house,0.956,high
+5ovp,set49,ipTM,0.9803947806358336,official DockQ 2.1.3,0.949,high
+5ovp,set49,ipTM,0.9803947806358336,official --capri_peptide,0.947,high
+5ovp,set49,pTM,0.971221089363098,in-house,0.956,high
+5ovp,set49,pTM,0.971221089363098,official DockQ 2.1.3,0.949,high
+5ovp,set49,pTM,0.971221089363098,official --capri_peptide,0.947,high
+5ovp,set49,interface pLDDT,0.9744118452072144,in-house,0.956,high
+5ovp,set49,interface pLDDT,0.9744118452072144,official DockQ 2.1.3,0.949,high
+5ovp,set49,interface pLDDT,0.9744118452072144,official --capri_peptide,0.947,high
+5ovp,set49,complex pLDDT,0.9711652398109436,in-house,0.956,high
+5ovp,set49,complex pLDDT,0.9711652398109436,official DockQ 2.1.3,0.949,high
+5ovp,set49,complex pLDDT,0.9711652398109436,official --capri_peptide,0.947,high
+5ovp,set49,interface PDE,0.366328090429306,in-house,0.956,high
+5ovp,set49,interface PDE,0.366328090429306,official DockQ 2.1.3,0.949,high
+5ovp,set49,interface PDE,0.366328090429306,official --capri_peptide,0.947,high
+5ovp,set49,confidence_score,0.9730111360549928,in-house,0.956,high
+5ovp,set49,confidence_score,0.9730111360549928,official DockQ 2.1.3,0.949,high
+5ovp,set49,confidence_score,0.9730111360549928,official --capri_peptide,0.947,high
+5ovv,set49,ipTM,0.9877718687057496,in-house,0.9826,high
+5ovv,set49,ipTM,0.9877718687057496,official DockQ 2.1.3,0.975,high
+5ovv,set49,ipTM,0.9877718687057496,official --capri_peptide,0.949,high
+5ovv,set49,pTM,0.927177369594574,in-house,0.9826,high
+5ovv,set49,pTM,0.927177369594574,official DockQ 2.1.3,0.975,high
+5ovv,set49,pTM,0.927177369594574,official --capri_peptide,0.949,high
+5ovv,set49,interface pLDDT,0.9268412590026855,in-house,0.9826,high
+5ovv,set49,interface pLDDT,0.9268412590026855,official DockQ 2.1.3,0.975,high
+5ovv,set49,interface pLDDT,0.9268412590026855,official --capri_peptide,0.949,high
+5ovv,set49,complex pLDDT,0.8627493381500244,in-house,0.9826,high
+5ovv,set49,complex pLDDT,0.8627493381500244,official DockQ 2.1.3,0.975,high
+5ovv,set49,complex pLDDT,0.8627493381500244,official --capri_peptide,0.949,high
+5ovv,set49,interface PDE,0.3898556530475616,in-house,0.9826,high
+5ovv,set49,interface PDE,0.3898556530475616,official DockQ 2.1.3,0.975,high
+5ovv,set49,interface PDE,0.3898556530475616,official --capri_peptide,0.949,high
+5ovv,set49,confidence_score,0.8877539038658142,in-house,0.9826,high
+5ovv,set49,confidence_score,0.8877539038658142,official DockQ 2.1.3,0.975,high
+5ovv,set49,confidence_score,0.8877539038658142,official --capri_peptide,0.949,high
+5yyf,set49,ipTM,0.906042218208313,in-house,0.725,medium
+5yyf,set49,ipTM,0.906042218208313,official DockQ 2.1.3,0.798,medium
+5yyf,set49,ipTM,0.906042218208313,official --capri_peptide,0.661,medium
+5yyf,set49,pTM,0.9619405269622804,in-house,0.725,medium
+5yyf,set49,pTM,0.9619405269622804,official DockQ 2.1.3,0.798,medium
+5yyf,set49,pTM,0.9619405269622804,official --capri_peptide,0.661,medium
+5yyf,set49,interface pLDDT,0.9438177347183228,in-house,0.725,medium
+5yyf,set49,interface pLDDT,0.9438177347183228,official DockQ 2.1.3,0.798,medium
+5yyf,set49,interface pLDDT,0.9438177347183228,official --capri_peptide,0.661,medium
+5yyf,set49,complex pLDDT,0.9682736396789552,in-house,0.725,medium
+5yyf,set49,complex pLDDT,0.9682736396789552,official DockQ 2.1.3,0.798,medium
+5yyf,set49,complex pLDDT,0.9682736396789552,official --capri_peptide,0.661,medium
+5yyf,set49,interface PDE,0.8870779275894165,in-house,0.725,medium
+5yyf,set49,interface PDE,0.8870779275894165,official DockQ 2.1.3,0.798,medium
+5yyf,set49,interface PDE,0.8870779275894165,official --capri_peptide,0.661,medium
+5yyf,set49,confidence_score,0.9558273553848268,in-house,0.725,medium
+5yyf,set49,confidence_score,0.9558273553848268,official DockQ 2.1.3,0.798,medium
+5yyf,set49,confidence_score,0.9558273553848268,official --capri_peptide,0.661,medium
+6evn,set49,ipTM,0.967377781867981,in-house,0.9889,high
+6evn,set49,ipTM,0.967377781867981,official DockQ 2.1.3,0.98,high
+6evn,set49,ipTM,0.967377781867981,official --capri_peptide,0.984,high
+6evn,set49,pTM,0.9761048555374146,in-house,0.9889,high
+6evn,set49,pTM,0.9761048555374146,official DockQ 2.1.3,0.98,high
+6evn,set49,pTM,0.9761048555374146,official --capri_peptide,0.984,high
+6evn,set49,interface pLDDT,0.9807499051094056,in-house,0.9889,high
+6evn,set49,interface pLDDT,0.9807499051094056,official DockQ 2.1.3,0.98,high
+6evn,set49,interface pLDDT,0.9807499051094056,official --capri_peptide,0.984,high
+6evn,set49,complex pLDDT,0.9774037003517152,in-house,0.9889,high
+6evn,set49,complex pLDDT,0.9774037003517152,official DockQ 2.1.3,0.98,high
+6evn,set49,complex pLDDT,0.9774037003517152,official --capri_peptide,0.984,high
+6evn,set49,interface PDE,0.3346724510192871,in-house,0.9889,high
+6evn,set49,interface PDE,0.3346724510192871,official DockQ 2.1.3,0.98,high
+6evn,set49,interface PDE,0.3346724510192871,official --capri_peptide,0.984,high
+6evn,set49,confidence_score,0.9753985404968262,in-house,0.9889,high
+6evn,set49,confidence_score,0.9753985404968262,official DockQ 2.1.3,0.98,high
+6evn,set49,confidence_score,0.9753985404968262,official --capri_peptide,0.984,high
+6exj,set49,ipTM,0.985779881477356,in-house,0.9555,high
+6exj,set49,ipTM,0.985779881477356,official DockQ 2.1.3,0.947,high
+6exj,set49,ipTM,0.985779881477356,official --capri_peptide,0.932,high
+6exj,set49,pTM,0.9691234230995178,in-house,0.9555,high
+6exj,set49,pTM,0.9691234230995178,official DockQ 2.1.3,0.947,high
+6exj,set49,pTM,0.9691234230995178,official --capri_peptide,0.932,high
+6exj,set49,interface pLDDT,0.9809957146644592,in-house,0.9555,high
+6exj,set49,interface pLDDT,0.9809957146644592,official DockQ 2.1.3,0.947,high
+6exj,set49,interface pLDDT,0.9809957146644592,official --capri_peptide,0.932,high
+6exj,set49,complex pLDDT,0.98244446516037,in-house,0.9555,high
+6exj,set49,complex pLDDT,0.98244446516037,official DockQ 2.1.3,0.947,high
+6exj,set49,complex pLDDT,0.98244446516037,official --capri_peptide,0.932,high
+6exj,set49,interface PDE,0.3325709700584411,in-house,0.9555,high
+6exj,set49,interface PDE,0.3325709700584411,official DockQ 2.1.3,0.947,high
+6exj,set49,interface PDE,0.3325709700584411,official --capri_peptide,0.932,high
+6exj,set49,confidence_score,0.983111560344696,in-house,0.9555,high
+6exj,set49,confidence_score,0.983111560344696,official DockQ 2.1.3,0.947,high
+6exj,set49,confidence_score,0.983111560344696,official --capri_peptide,0.932,high
+6nsv,set49,ipTM,0.9883439540863036,in-house,0.9914,high
+6nsv,set49,ipTM,0.9883439540863036,official DockQ 2.1.3,0.991,high
+6nsv,set49,ipTM,0.9883439540863036,official --capri_peptide,0.962,high
+6nsv,set49,pTM,0.9857061505317688,in-house,0.9914,high
+6nsv,set49,pTM,0.9857061505317688,official DockQ 2.1.3,0.991,high
+6nsv,set49,pTM,0.9857061505317688,official --capri_peptide,0.962,high
+6nsv,set49,interface pLDDT,0.9784213304519652,in-house,0.9914,high
+6nsv,set49,interface pLDDT,0.9784213304519652,official DockQ 2.1.3,0.991,high
+6nsv,set49,interface pLDDT,0.9784213304519652,official --capri_peptide,0.962,high
+6nsv,set49,complex pLDDT,0.9835546612739564,in-house,0.9914,high
+6nsv,set49,complex pLDDT,0.9835546612739564,official DockQ 2.1.3,0.991,high
+6nsv,set49,complex pLDDT,0.9835546612739564,official --capri_peptide,0.962,high
+6nsv,set49,interface PDE,0.296558678150177,in-house,0.9914,high
+6nsv,set49,interface PDE,0.296558678150177,official DockQ 2.1.3,0.991,high
+6nsv,set49,interface PDE,0.296558678150177,official --capri_peptide,0.962,high
+6nsv,set49,confidence_score,0.9845125079154968,in-house,0.9914,high
+6nsv,set49,confidence_score,0.9845125079154968,official DockQ 2.1.3,0.991,high
+6nsv,set49,confidence_score,0.9845125079154968,official --capri_peptide,0.962,high
+6q3q,set49,ipTM,0.968332827091217,in-house,0.9635,high
+6q3q,set49,ipTM,0.968332827091217,official DockQ 2.1.3,0.97,high
+6q3q,set49,ipTM,0.968332827091217,official --capri_peptide,0.959,high
+6q3q,set49,pTM,0.9835399985313416,in-house,0.9635,high
+6q3q,set49,pTM,0.9835399985313416,official DockQ 2.1.3,0.97,high
+6q3q,set49,pTM,0.9835399985313416,official --capri_peptide,0.959,high
+6q3q,set49,interface pLDDT,0.9805155396461488,in-house,0.9635,high
+6q3q,set49,interface pLDDT,0.9805155396461488,official DockQ 2.1.3,0.97,high
+6q3q,set49,interface pLDDT,0.9805155396461488,official --capri_peptide,0.959,high
+6q3q,set49,complex pLDDT,0.9846453070640564,in-house,0.9635,high
+6q3q,set49,complex pLDDT,0.9846453070640564,official DockQ 2.1.3,0.97,high
+6q3q,set49,complex pLDDT,0.9846453070640564,official --capri_peptide,0.959,high
+6q3q,set49,interface PDE,0.3567477166652679,in-house,0.9635,high
+6q3q,set49,interface PDE,0.3567477166652679,official DockQ 2.1.3,0.97,high
+6q3q,set49,interface PDE,0.3567477166652679,official --capri_peptide,0.959,high
+6q3q,set49,confidence_score,0.9813828468322754,in-house,0.9635,high
+6q3q,set49,confidence_score,0.9813828468322754,official DockQ 2.1.3,0.97,high
+6q3q,set49,confidence_score,0.9813828468322754,official --capri_peptide,0.959,high

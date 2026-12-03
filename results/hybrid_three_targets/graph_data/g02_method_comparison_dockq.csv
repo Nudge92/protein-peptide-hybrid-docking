@@ -1,0 +1,856 @@
+target,method,stage,model_id,seed,information_given,dockq,capri
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_87,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_88,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_89,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_90,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_91,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_92,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_93,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_94,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_95,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_96,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_97,,binding site GIVEN,0.283,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_58,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_59,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_60,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_61,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_62,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_63,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_64,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_65,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_66,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_198,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_199,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_200,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_118,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_119,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_120,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_121,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_122,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_123,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_124,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_125,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_126,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_98,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_99,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_100,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_101,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_102,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_103,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_104,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_105,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_106,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_38,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_39,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_40,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_41,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_42,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_43,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_44,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_45,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_46,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_1,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_2,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_3,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_4,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_5,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_6,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_187,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_188,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_189,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_190,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_191,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_192,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_193,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_194,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_195,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_196,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_197,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_7,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_8,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_9,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_10,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_11,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_12,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_13,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_14,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_15,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_16,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_17,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_167,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_168,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_169,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_170,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_171,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_172,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_173,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_174,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_175,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_176,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_177,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_138,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_139,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_140,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_141,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_142,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_143,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_144,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_145,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_146,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_127,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_128,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_129,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_130,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_131,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_132,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_133,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_134,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_135,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_136,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_137,,binding site GIVEN,0.3,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_78,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_79,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_80,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_81,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_82,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_83,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_84,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_85,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_86,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_178,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_179,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_180,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_181,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_182,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_183,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_184,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_185,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_186,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_47,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_48,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_49,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_50,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_51,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_52,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_53,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_54,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_55,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_56,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_57,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_18,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_19,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_20,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_21,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_22,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_23,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_24,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_25,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_26,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_107,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_108,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_109,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_110,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_111,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_112,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_113,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_114,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_115,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_116,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_117,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_158,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_159,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_160,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_161,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_162,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_163,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_164,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_165,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_166,,binding site GIVEN,0.302,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_67,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_68,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_69,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_70,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_71,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_72,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_73,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_74,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_75,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_76,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_77,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_27,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_28,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_29,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_30,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_31,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_32,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_33,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_34,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_35,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_36,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_37,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_147,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_148,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_149,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_150,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_151,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_152,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_153,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_154,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_155,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_156,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,1_rigidbody,rigidbody_157,,binding site GIVEN,0.348,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_12,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_13,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_14,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_15,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_16,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_17,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_18,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_19,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_20,,binding site GIVEN,0.221,incorrect
+mdm2p53,A_physics_haddock3,4_flexref,flexref_1,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_2,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_3,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_4,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_5,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_6,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_7,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_8,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_9,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_10,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,4_flexref,flexref_11,,binding site GIVEN,0.269,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_12,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_13,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_14,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_15,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_16,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_17,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_18,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_19,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_20,,binding site GIVEN,0.22,incorrect
+mdm2p53,A_physics_haddock3,6_emref,emref_1,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_2,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_3,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_4,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_5,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_6,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_7,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_8,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_9,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_10,,binding site GIVEN,0.28,acceptable
+mdm2p53,A_physics_haddock3,6_emref,emref_11,,binding site GIVEN,0.28,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_66,,binding site GIVEN,0.257,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_190,,binding site GIVEN,0.244,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_99,,binding site GIVEN,0.259,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_84,,binding site GIVEN,0.215,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_122,,binding site GIVEN,0.28,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_128,,binding site GIVEN,0.259,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_92,,binding site GIVEN,0.281,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_162,,binding site GIVEN,0.289,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_159,,binding site GIVEN,0.288,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_191,,binding site GIVEN,0.182,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_141,,binding site GIVEN,0.259,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_106,,binding site GIVEN,0.29,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_157,,binding site GIVEN,0.259,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_126,,binding site GIVEN,0.259,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_78,,binding site GIVEN,0.26,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_172,,binding site GIVEN,0.26,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_6,,binding site GIVEN,0.236,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_188,,binding site GIVEN,0.239,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_55,,binding site GIVEN,0.262,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_12,,binding site GIVEN,0.284,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_53,,binding site GIVEN,0.261,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_164,,binding site GIVEN,0.294,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_65,,binding site GIVEN,0.246,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_10,,binding site GIVEN,0.283,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_105,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_109,,binding site GIVEN,0.26,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_39,,binding site GIVEN,0.26,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_71,,binding site GIVEN,0.276,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_79,,binding site GIVEN,0.235,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_120,,binding site GIVEN,0.224,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_97,,binding site GIVEN,0.201,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_130,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_11,,binding site GIVEN,0.281,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_47,,binding site GIVEN,0.247,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_110,,binding site GIVEN,0.208,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_143,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_193,,binding site GIVEN,0.205,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_50,,binding site GIVEN,0.261,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_24,,binding site GIVEN,0.274,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_152,,binding site GIVEN,0.278,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_136,,binding site GIVEN,0.306,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_185,,binding site GIVEN,0.262,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_52,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_1,,binding site GIVEN,0.276,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_76,,binding site GIVEN,0.216,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_174,,binding site GIVEN,0.278,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_16,,binding site GIVEN,0.32,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_18,,binding site GIVEN,0.326,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_60,,binding site GIVEN,0.273,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_67,,binding site GIVEN,0.276,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_34,,binding site GIVEN,0.21,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_30,,binding site GIVEN,0.329,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_168,,binding site GIVEN,0.327,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_69,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_26,,binding site GIVEN,0.269,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_57,,binding site GIVEN,0.272,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_119,,binding site GIVEN,0.276,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_61,,binding site GIVEN,0.321,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_45,,binding site GIVEN,0.32,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_20,,binding site GIVEN,0.276,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_177,,binding site GIVEN,0.319,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_88,,binding site GIVEN,0.286,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_74,,binding site GIVEN,0.319,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_146,,binding site GIVEN,0.327,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_125,,binding site GIVEN,0.244,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_179,,binding site GIVEN,0.316,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_194,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_23,,binding site GIVEN,0.289,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_167,,binding site GIVEN,0.286,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_91,,binding site GIVEN,0.204,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_181,,binding site GIVEN,0.372,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_176,,binding site GIVEN,0.328,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_68,,binding site GIVEN,0.241,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_31,,binding site GIVEN,0.328,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_182,,binding site GIVEN,0.25,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_42,,binding site GIVEN,0.326,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_107,,binding site GIVEN,0.282,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_35,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_86,,binding site GIVEN,0.202,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_32,,binding site GIVEN,0.202,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_22,,binding site GIVEN,0.328,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_171,,binding site GIVEN,0.286,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_9,,binding site GIVEN,0.401,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_198,,binding site GIVEN,0.204,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_98,,binding site GIVEN,0.326,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_153,,binding site GIVEN,0.321,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_138,,binding site GIVEN,0.202,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_19,,binding site GIVEN,0.281,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_137,,binding site GIVEN,0.328,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_140,,binding site GIVEN,0.275,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_37,,binding site GIVEN,0.262,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_51,,binding site GIVEN,0.287,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_94,,binding site GIVEN,0.255,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_142,,binding site GIVEN,0.274,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_89,,binding site GIVEN,0.28,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_64,,binding site GIVEN,0.211,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_73,,binding site GIVEN,0.182,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_175,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_87,,binding site GIVEN,0.328,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_113,,binding site GIVEN,0.239,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_118,,binding site GIVEN,0.276,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_5,,binding site GIVEN,0.263,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_63,,binding site GIVEN,0.256,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_112,,binding site GIVEN,0.257,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_29,,binding site GIVEN,0.319,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_199,,binding site GIVEN,0.304,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_17,,binding site GIVEN,0.365,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_33,,binding site GIVEN,0.367,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_82,,binding site GIVEN,0.21,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_100,,binding site GIVEN,0.282,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_121,,binding site GIVEN,0.288,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_72,,binding site GIVEN,0.203,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_170,,binding site GIVEN,0.307,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_173,,binding site GIVEN,0.328,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_196,,binding site GIVEN,0.286,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_103,,binding site GIVEN,0.202,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_139,,binding site GIVEN,0.286,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_149,,binding site GIVEN,0.285,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_36,,binding site GIVEN,0.228,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_21,,binding site GIVEN,0.211,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_108,,binding site GIVEN,0.207,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_155,,binding site GIVEN,0.286,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_70,,binding site GIVEN,0.298,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_46,,binding site GIVEN,0.32,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_62,,binding site GIVEN,0.258,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_75,,binding site GIVEN,0.363,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_169,,binding site GIVEN,0.332,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_115,,binding site GIVEN,0.297,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_186,,binding site GIVEN,0.284,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_25,,binding site GIVEN,0.207,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_123,,binding site GIVEN,0.26,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_96,,binding site GIVEN,0.287,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_83,,binding site GIVEN,0.334,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_93,,binding site GIVEN,0.293,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_7,,binding site GIVEN,0.339,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_102,,binding site GIVEN,0.298,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_95,,binding site GIVEN,0.275,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_13,,binding site GIVEN,0.247,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_178,,binding site GIVEN,0.29,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_197,,binding site GIVEN,0.212,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_101,,binding site GIVEN,0.31,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_192,,binding site GIVEN,0.351,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_187,,binding site GIVEN,0.283,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_38,,binding site GIVEN,0.207,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_58,,binding site GIVEN,0.295,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_161,,binding site GIVEN,0.255,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_3,,binding site GIVEN,0.178,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_180,,binding site GIVEN,0.294,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_134,,binding site GIVEN,0.287,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_184,,binding site GIVEN,0.213,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_111,,binding site GIVEN,0.285,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_144,,binding site GIVEN,0.253,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_131,,binding site GIVEN,0.214,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_116,,binding site GIVEN,0.336,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_165,,binding site GIVEN,0.284,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_104,,binding site GIVEN,0.285,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_14,,binding site GIVEN,0.299,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_80,,binding site GIVEN,0.294,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_48,,binding site GIVEN,0.323,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_147,,binding site GIVEN,0.287,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_154,,binding site GIVEN,0.296,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_59,,binding site GIVEN,0.296,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_124,,binding site GIVEN,0.311,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_151,,binding site GIVEN,0.3,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_117,,binding site GIVEN,0.298,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_28,,binding site GIVEN,0.288,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_43,,binding site GIVEN,0.287,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_77,,binding site GIVEN,0.333,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_183,,binding site GIVEN,0.202,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_145,,binding site GIVEN,0.306,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_189,,binding site GIVEN,0.302,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_166,,binding site GIVEN,0.302,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_85,,binding site GIVEN,0.32,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_132,,binding site GIVEN,0.319,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_160,,binding site GIVEN,0.216,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_90,,binding site GIVEN,0.203,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_163,,binding site GIVEN,0.284,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_200,,binding site GIVEN,0.248,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_195,,binding site GIVEN,0.299,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_49,,binding site GIVEN,0.303,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_40,,binding site GIVEN,0.215,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_54,,binding site GIVEN,0.212,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_114,,binding site GIVEN,0.22,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_158,,binding site GIVEN,0.212,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_8,,binding site GIVEN,0.201,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_133,,binding site GIVEN,0.315,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_2,,binding site GIVEN,0.319,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_127,,binding site GIVEN,0.212,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_148,,binding site GIVEN,0.308,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_41,,binding site GIVEN,0.299,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_4,,binding site GIVEN,0.291,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_156,,binding site GIVEN,0.292,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_27,,binding site GIVEN,0.31,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_15,,binding site GIVEN,0.309,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_129,,binding site GIVEN,0.203,incorrect
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_135,,binding site GIVEN,0.302,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_56,,binding site GIVEN,0.332,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_44,,binding site GIVEN,0.315,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_150,,binding site GIVEN,0.304,acceptable
+36ou,A_physics_haddock3,1_rigidbody,rigidbody_81,,binding site GIVEN,0.126,incorrect
+36ou,A_physics_haddock3,4_flexref,flexref_12,,binding site GIVEN,0.287,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_20,,binding site GIVEN,0.296,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_5,,binding site GIVEN,0.29,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_9,,binding site GIVEN,0.242,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_8,,binding site GIVEN,0.226,incorrect
+36ou,A_physics_haddock3,4_flexref,flexref_11,,binding site GIVEN,0.263,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_6,,binding site GIVEN,0.294,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_14,,binding site GIVEN,0.295,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_10,,binding site GIVEN,0.196,incorrect
+36ou,A_physics_haddock3,4_flexref,flexref_17,,binding site GIVEN,0.272,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_4,,binding site GIVEN,0.181,incorrect
+36ou,A_physics_haddock3,4_flexref,flexref_1,,binding site GIVEN,0.254,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_13,,binding site GIVEN,0.28,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_16,,binding site GIVEN,0.294,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_15,,binding site GIVEN,0.266,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_3,,binding site GIVEN,0.274,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_2,,binding site GIVEN,0.232,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_19,,binding site GIVEN,0.257,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_7,,binding site GIVEN,0.285,acceptable
+36ou,A_physics_haddock3,4_flexref,flexref_18,,binding site GIVEN,0.233,acceptable
+36ou,A_physics_haddock3,6_emref,emref_9,,binding site GIVEN,0.244,acceptable
+36ou,A_physics_haddock3,6_emref,emref_20,,binding site GIVEN,0.288,acceptable
+36ou,A_physics_haddock3,6_emref,emref_4,,binding site GIVEN,0.185,incorrect
+36ou,A_physics_haddock3,6_emref,emref_12,,binding site GIVEN,0.279,acceptable
+36ou,A_physics_haddock3,6_emref,emref_5,,binding site GIVEN,0.29,acceptable
+36ou,A_physics_haddock3,6_emref,emref_8,,binding site GIVEN,0.225,incorrect
+36ou,A_physics_haddock3,6_emref,emref_6,,binding site GIVEN,0.293,acceptable
+36ou,A_physics_haddock3,6_emref,emref_14,,binding site GIVEN,0.295,acceptable
+36ou,A_physics_haddock3,6_emref,emref_10,,binding site GIVEN,0.215,incorrect
+36ou,A_physics_haddock3,6_emref,emref_1,,binding site GIVEN,0.262,acceptable
+36ou,A_physics_haddock3,6_emref,emref_11,,binding site GIVEN,0.262,acceptable
+36ou,A_physics_haddock3,6_emref,emref_3,,binding site GIVEN,0.284,acceptable
+36ou,A_physics_haddock3,6_emref,emref_2,,binding site GIVEN,0.25,acceptable
+36ou,A_physics_haddock3,6_emref,emref_13,,binding site GIVEN,0.271,acceptable
+36ou,A_physics_haddock3,6_emref,emref_17,,binding site GIVEN,0.28,acceptable
+36ou,A_physics_haddock3,6_emref,emref_15,,binding site GIVEN,0.275,acceptable
+36ou,A_physics_haddock3,6_emref,emref_16,,binding site GIVEN,0.295,acceptable
+36ou,A_physics_haddock3,6_emref,emref_18,,binding site GIVEN,0.232,acceptable
+36ou,A_physics_haddock3,6_emref,emref_19,,binding site GIVEN,0.264,acceptable
+36ou,A_physics_haddock3,6_emref,emref_7,,binding site GIVEN,0.279,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_37,,binding site GIVEN,0.244,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_21,,binding site GIVEN,0.17,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_158,,binding site GIVEN,0.344,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_7,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_3,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_81,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_19,,binding site GIVEN,0.17,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_106,,binding site GIVEN,0.147,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_119,,binding site GIVEN,0.242,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_83,,binding site GIVEN,0.18,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_146,,binding site GIVEN,0.184,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_67,,binding site GIVEN,0.146,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_49,,binding site GIVEN,0.153,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_162,,binding site GIVEN,0.169,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_126,,binding site GIVEN,0.158,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_131,,binding site GIVEN,0.185,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_100,,binding site GIVEN,0.156,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_186,,binding site GIVEN,0.155,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_113,,binding site GIVEN,0.255,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_112,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_188,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_173,,binding site GIVEN,0.169,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_128,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_95,,binding site GIVEN,0.18,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_78,,binding site GIVEN,0.174,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_141,,binding site GIVEN,0.157,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_115,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_6,,binding site GIVEN,0.169,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_4,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_82,,binding site GIVEN,0.18,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_194,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_23,,binding site GIVEN,0.255,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_65,,binding site GIVEN,0.257,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_5,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_50,,binding site GIVEN,0.177,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_189,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_151,,binding site GIVEN,0.152,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_110,,binding site GIVEN,0.257,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_127,,binding site GIVEN,0.257,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_13,,binding site GIVEN,0.125,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_44,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_79,,binding site GIVEN,0.257,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_96,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_171,,binding site GIVEN,0.17,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_193,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_116,,binding site GIVEN,0.253,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_17,,binding site GIVEN,0.139,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_155,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_103,,binding site GIVEN,0.266,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_41,,binding site GIVEN,0.174,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_9,,binding site GIVEN,0.132,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_120,,binding site GIVEN,0.136,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_177,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_117,,binding site GIVEN,0.237,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_18,,binding site GIVEN,0.264,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_80,,binding site GIVEN,0.17,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_133,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_114,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_45,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_139,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_25,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_57,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_59,,binding site GIVEN,0.163,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_102,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_90,,binding site GIVEN,0.158,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_77,,binding site GIVEN,0.167,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_43,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_138,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_134,,binding site GIVEN,0.163,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_2,,binding site GIVEN,0.166,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_38,,binding site GIVEN,0.201,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_123,,binding site GIVEN,0.118,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_196,,binding site GIVEN,0.104,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_99,,binding site GIVEN,0.24,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_166,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_60,,binding site GIVEN,0.152,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_72,,binding site GIVEN,0.153,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_191,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_195,,binding site GIVEN,0.171,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_136,,binding site GIVEN,0.241,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_40,,binding site GIVEN,0.242,acceptable
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_152,,binding site GIVEN,0.173,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_153,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_27,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_170,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_135,,binding site GIVEN,0.154,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_165,,binding site GIVEN,0.182,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_46,,binding site GIVEN,0.154,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_91,,binding site GIVEN,0.119,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_105,,binding site GIVEN,0.165,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_148,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_174,,binding site GIVEN,0.163,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_33,,binding site GIVEN,0.092,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_159,,binding site GIVEN,0.167,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_97,,binding site GIVEN,0.175,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_28,,binding site GIVEN,0.117,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_48,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_11,,binding site GIVEN,0.163,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_157,,binding site GIVEN,0.162,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_200,,binding site GIVEN,0.17,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_52,,binding site GIVEN,0.117,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_187,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_35,,binding site GIVEN,0.092,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_140,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_111,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_154,,binding site GIVEN,0.159,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_14,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_156,,binding site GIVEN,0.165,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_169,,binding site GIVEN,0.116,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_142,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_36,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_181,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_53,,binding site GIVEN,0.077,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_197,,binding site GIVEN,0.132,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_107,,binding site GIVEN,0.084,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_104,,binding site GIVEN,0.165,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_73,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_56,,binding site GIVEN,0.09,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_12,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_172,,binding site GIVEN,0.091,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_125,,binding site GIVEN,0.092,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_150,,binding site GIVEN,0.091,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_74,,binding site GIVEN,0.123,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_118,,binding site GIVEN,0.091,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_20,,binding site GIVEN,0.091,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_58,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_164,,binding site GIVEN,0.131,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_124,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_34,,binding site GIVEN,0.119,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_87,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_29,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_192,,binding site GIVEN,0.125,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_190,,binding site GIVEN,0.146,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_42,,binding site GIVEN,0.127,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_63,,binding site GIVEN,0.148,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_39,,binding site GIVEN,0.147,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_93,,binding site GIVEN,0.145,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_88,,binding site GIVEN,0.119,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_185,,binding site GIVEN,0.126,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_183,,binding site GIVEN,0.122,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_147,,binding site GIVEN,0.093,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_101,,binding site GIVEN,0.147,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_160,,binding site GIVEN,0.122,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_178,,binding site GIVEN,0.082,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_22,,binding site GIVEN,0.147,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_75,,binding site GIVEN,0.13,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_8,,binding site GIVEN,0.138,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_76,,binding site GIVEN,0.148,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_15,,binding site GIVEN,0.146,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_47,,binding site GIVEN,0.12,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_175,,binding site GIVEN,0.181,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_176,,binding site GIVEN,0.146,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_168,,binding site GIVEN,0.146,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_51,,binding site GIVEN,0.118,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_69,,binding site GIVEN,0.092,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_10,,binding site GIVEN,0.148,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_92,,binding site GIVEN,0.05,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_163,,binding site GIVEN,0.161,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_130,,binding site GIVEN,0.101,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_122,,binding site GIVEN,0.14,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_184,,binding site GIVEN,0.146,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_85,,binding site GIVEN,0.14,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_24,,binding site GIVEN,0.136,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_129,,binding site GIVEN,0.13,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_98,,binding site GIVEN,0.147,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_109,,binding site GIVEN,0.102,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_199,,binding site GIVEN,0.117,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_94,,binding site GIVEN,0.11,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_144,,binding site GIVEN,0.135,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_145,,binding site GIVEN,0.124,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_121,,binding site GIVEN,0.134,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_182,,binding site GIVEN,0.127,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_55,,binding site GIVEN,0.091,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_68,,binding site GIVEN,0.188,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_84,,binding site GIVEN,0.162,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_1,,binding site GIVEN,0.085,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_161,,binding site GIVEN,0.134,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_86,,binding site GIVEN,0.137,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_143,,binding site GIVEN,0.097,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_179,,binding site GIVEN,0.137,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_132,,binding site GIVEN,0.085,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_54,,binding site GIVEN,0.135,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_66,,binding site GIVEN,0.085,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_61,,binding site GIVEN,0.162,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_180,,binding site GIVEN,0.097,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_26,,binding site GIVEN,0.085,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_149,,binding site GIVEN,0.137,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_70,,binding site GIVEN,0.101,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_71,,binding site GIVEN,0.132,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_198,,binding site GIVEN,0.132,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_32,,binding site GIVEN,0.111,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_16,,binding site GIVEN,0.115,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_89,,binding site GIVEN,0.084,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_167,,binding site GIVEN,0.124,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_108,,binding site GIVEN,0.133,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_64,,binding site GIVEN,0.085,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_137,,binding site GIVEN,0.156,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_31,,binding site GIVEN,0.1,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_62,,binding site GIVEN,0.077,incorrect
+8kdx,A_physics_haddock3,1_rigidbody,rigidbody_30,,binding site GIVEN,0.095,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_2,,binding site GIVEN,0.16,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_4,,binding site GIVEN,0.17,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_16,,binding site GIVEN,0.187,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_9,,binding site GIVEN,0.278,acceptable
+8kdx,A_physics_haddock3,4_flexref,flexref_15,,binding site GIVEN,0.139,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_19,,binding site GIVEN,0.211,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_6,,binding site GIVEN,0.166,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_3,,binding site GIVEN,0.281,acceptable
+8kdx,A_physics_haddock3,4_flexref,flexref_18,,binding site GIVEN,0.167,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_11,,binding site GIVEN,0.128,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_17,,binding site GIVEN,0.224,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_7,,binding site GIVEN,0.172,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_10,,binding site GIVEN,0.104,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_8,,binding site GIVEN,0.136,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_20,,binding site GIVEN,0.18,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_13,,binding site GIVEN,0.156,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_12,,binding site GIVEN,0.135,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_14,,binding site GIVEN,0.153,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_1,,binding site GIVEN,0.169,incorrect
+8kdx,A_physics_haddock3,4_flexref,flexref_5,,binding site GIVEN,0.206,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_2,,binding site GIVEN,0.18,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_9,,binding site GIVEN,0.299,acceptable
+8kdx,A_physics_haddock3,6_emref,emref_4,,binding site GIVEN,0.187,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_15,,binding site GIVEN,0.139,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_16,,binding site GIVEN,0.191,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_19,,binding site GIVEN,0.232,acceptable
+8kdx,A_physics_haddock3,6_emref,emref_7,,binding site GIVEN,0.175,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_20,,binding site GIVEN,0.179,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_6,,binding site GIVEN,0.164,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_10,,binding site GIVEN,0.105,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_3,,binding site GIVEN,0.275,acceptable
+8kdx,A_physics_haddock3,6_emref,emref_5,,binding site GIVEN,0.205,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_18,,binding site GIVEN,0.168,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_1,,binding site GIVEN,0.191,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_14,,binding site GIVEN,0.149,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_8,,binding site GIVEN,0.135,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_13,,binding site GIVEN,0.176,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_12,,binding site GIVEN,0.134,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_17,,binding site GIVEN,0.222,incorrect
+8kdx,A_physics_haddock3,6_emref,emref_11,,binding site GIVEN,0.129,incorrect
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_0.cif,20261128,sequences only,0.836,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_1.cif,20261128,sequences only,0.839,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_2.cif,20261128,sequences only,0.835,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_3.cif,20261128,sequences only,0.833,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_4.cif,20261128,sequences only,0.835,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_0.cif,20261129,sequences only,0.834,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_1.cif,20261129,sequences only,0.828,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_2.cif,20261129,sequences only,0.833,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_3.cif,20261129,sequences only,0.821,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_4.cif,20261129,sequences only,0.844,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_0.cif,20261130,sequences only,0.839,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_1.cif,20261130,sequences only,0.832,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_2.cif,20261130,sequences only,0.834,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_3.cif,20261130,sequences only,0.832,high
+36ou,B_ml_cofolding_boltz2,prediction,36ou_model_4.cif,20261130,sequences only,0.828,high
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_0.cif,20261128,sequences only,0.177,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_1.cif,20261128,sequences only,0.179,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_2.cif,20261128,sequences only,0.178,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_3.cif,20261128,sequences only,0.175,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_4.cif,20261128,sequences only,0.65,medium
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_0.cif,20261129,sequences only,0.176,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_1.cif,20261129,sequences only,0.177,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_2.cif,20261129,sequences only,0.176,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_3.cif,20261129,sequences only,0.177,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_4.cif,20261129,sequences only,0.621,medium
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_0.cif,20261130,sequences only,0.176,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_1.cif,20261130,sequences only,0.176,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_2.cif,20261130,sequences only,0.177,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_3.cif,20261130,sequences only,0.177,incorrect
+8kdx,B_ml_cofolding_boltz2,prediction,8kdx_model_4.cif,20261130,sequences only,0.516,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_0,20261128,sequences only,0.618,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_1,20261128,sequences only,0.676,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_2,20261128,sequences only,0.669,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_3,20261128,sequences only,0.636,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_4,20261128,sequences only,0.658,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_0,20261129,sequences only,0.698,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_1,20261129,sequences only,0.655,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_2,20261129,sequences only,0.672,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_3,20261129,sequences only,0.7,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_4,20261129,sequences only,0.698,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_0,20261130,sequences only,0.702,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_1,20261130,sequences only,0.688,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_2,20261130,sequences only,0.66,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_3,20261130,sequences only,0.659,medium
+mdm2p53,B_ml_cofolding_boltz2,prediction,mdm2_p53_model_4,20261130,sequences only,0.835,high
+36ou,C_hybrid_C1,C1,36ou_seed20261128_36ou_model_0,,inherits Boltz-2 pose; no restraints,0.818,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261128_36ou_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.8,high
+36ou,C_hybrid_C1,C1,36ou_seed20261128_36ou_model_1,,inherits Boltz-2 pose; no restraints,0.813,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261128_36ou_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.844,high
+36ou,C_hybrid_C1,C1,36ou_seed20261128_36ou_model_2,,inherits Boltz-2 pose; no restraints,0.816,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261128_36ou_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.807,high
+36ou,C_hybrid_C1,C1,36ou_seed20261128_36ou_model_3,,inherits Boltz-2 pose; no restraints,0.813,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261128_36ou_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.798,medium
+36ou,C_hybrid_C1,C1,36ou_seed20261128_36ou_model_4,,inherits Boltz-2 pose; no restraints,0.811,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261128_36ou_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.803,high
+36ou,C_hybrid_C1,C1,36ou_seed20261129_36ou_model_0,,inherits Boltz-2 pose; no restraints,0.807,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261129_36ou_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.809,high
+36ou,C_hybrid_C1,C1,36ou_seed20261129_36ou_model_1,,inherits Boltz-2 pose; no restraints,0.812,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261129_36ou_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.807,high
+36ou,C_hybrid_C1,C1,36ou_seed20261129_36ou_model_2,,inherits Boltz-2 pose; no restraints,0.827,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261129_36ou_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.817,high
+36ou,C_hybrid_C1,C1,36ou_seed20261129_36ou_model_3,,inherits Boltz-2 pose; no restraints,0.817,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261129_36ou_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.792,medium
+36ou,C_hybrid_C1,C1,36ou_seed20261129_36ou_model_4,,inherits Boltz-2 pose; no restraints,0.818,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261129_36ou_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.812,high
+36ou,C_hybrid_C1,C1,36ou_seed20261130_36ou_model_0,,inherits Boltz-2 pose; no restraints,0.807,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261130_36ou_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.778,medium
+36ou,C_hybrid_C1,C1,36ou_seed20261130_36ou_model_1,,inherits Boltz-2 pose; no restraints,0.816,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261130_36ou_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.792,medium
+36ou,C_hybrid_C1,C1,36ou_seed20261130_36ou_model_2,,inherits Boltz-2 pose; no restraints,0.818,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261130_36ou_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.81,high
+36ou,C_hybrid_C1,C1,36ou_seed20261130_36ou_model_3,,inherits Boltz-2 pose; no restraints,0.814,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261130_36ou_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.799,medium
+36ou,C_hybrid_C1,C1,36ou_seed20261130_36ou_model_4,,inherits Boltz-2 pose; no restraints,0.814,high
+36ou,C_hybrid_C2b,C2b,36ou_seed20261130_36ou_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.812,high
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_0,,inherits Boltz-2 pose; no restraints,0.177,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.175,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_1,,inherits Boltz-2 pose; no restraints,0.179,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.196,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_2,,inherits Boltz-2 pose; no restraints,0.178,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.176,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_3,,inherits Boltz-2 pose; no restraints,0.175,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.193,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_4,,inherits Boltz-2 pose; no restraints,0.68,medium
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.692,medium
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_0,,inherits Boltz-2 pose; no restraints,0.176,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.176,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_1,,inherits Boltz-2 pose; no restraints,0.176,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.174,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_2,,inherits Boltz-2 pose; no restraints,0.177,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.193,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_3,,inherits Boltz-2 pose; no restraints,0.176,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.175,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_4,,inherits Boltz-2 pose; no restraints,0.602,medium
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.613,medium
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_0,,inherits Boltz-2 pose; no restraints,0.177,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.174,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_1,,inherits Boltz-2 pose; no restraints,0.175,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.174,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_2,,inherits Boltz-2 pose; no restraints,0.177,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.137,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_3,,inherits Boltz-2 pose; no restraints,0.177,incorrect
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.176,incorrect
+8kdx,C_hybrid_C1,C1,8kdx_boltz_results_8kdx_8kdx_model_4,,inherits Boltz-2 pose; no restraints,0.51,medium
+8kdx,C_hybrid_C2b,C2b,8kdx_boltz_results_8kdx_8kdx_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.498,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_0,,inherits Boltz-2 pose; no restraints,0.625,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.624,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_1,,inherits Boltz-2 pose; no restraints,0.657,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.649,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_2,,inherits Boltz-2 pose; no restraints,0.645,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.633,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_3,,inherits Boltz-2 pose; no restraints,0.619,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.618,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_4,,inherits Boltz-2 pose; no restraints,0.609,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.612,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_0,,inherits Boltz-2 pose; no restraints,0.654,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.653,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_1,,inherits Boltz-2 pose; no restraints,0.631,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.626,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_2,,inherits Boltz-2 pose; no restraints,0.636,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.656,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_3,,inherits Boltz-2 pose; no restraints,0.678,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.71,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_4,,inherits Boltz-2 pose; no restraints,0.678,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.683,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_0,,inherits Boltz-2 pose; no restraints,0.675,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_0,,inherits Boltz-2 pose; restraints from the prediction,0.691,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_1,,inherits Boltz-2 pose; no restraints,0.659,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_1,,inherits Boltz-2 pose; restraints from the prediction,0.649,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_2,,inherits Boltz-2 pose; no restraints,0.634,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_2,,inherits Boltz-2 pose; restraints from the prediction,0.648,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_3,,inherits Boltz-2 pose; no restraints,0.624,medium
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_3,,inherits Boltz-2 pose; restraints from the prediction,0.661,medium
+mdm2p53,C_hybrid_C1,C1,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_4,,inherits Boltz-2 pose; no restraints,0.824,high
+mdm2p53,C_hybrid_C2b,C2b,mdm2p53_boltz_results_mdm2_p53_mdm2_p53_model_4,,inherits Boltz-2 pose; restraints from the prediction,0.81,high

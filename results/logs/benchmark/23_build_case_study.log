@@ -1,0 +1,29 @@
+==============================================================================
+MDM2-p53 case study: collecting 9 structures (8 requested + 4HFZ reference)
+==============================================================================
+  ok  01_crystal_1YCR                  <- native_1YCR_AB.pdb
+  ok  02_crystal_4HFZ                  <- native_4HFZ_AB.pdb
+  ok  03_boltz2_best_dockq             <- mdm2_p53_model_4.cif
+  ok  04_boltz2_highest_confidence     <- mdm2_p53_model_1.cif
+  ok  05_boltz2_median_dockq           <- mdm2_p53_model_2.cif
+  ok  06_haddock3_best_score           <- rigidbody_87.pdb.gz
+  ok  07_haddock3_best_dockq           <- rigidbody_157.pdb.gz
+  ok  08_template_baseline             <- baseline_template_4HFZ_on_1YCR.pdb
+  ok  09_extended_baseline             <- baseline_extended_1YCR.pdb
+
+Aligning every structure onto the 1YCR receptor frame (chain A only)
+PyMOL `super` is sequence-independent; the transform is applied to the whole object
+                         key  rmsd  n_atoms      note  cycles  raw_rmsd
+             01_crystal_1YCR 0.000       85 reference     NaN       NaN
+             02_crystal_4HFZ 0.559      557       NaN     5.0     1.211
+        03_boltz2_best_dockq 0.455      551       NaN     5.0     1.190
+04_boltz2_highest_confidence 0.589      561       NaN     5.0     1.251
+      05_boltz2_median_dockq 0.593      566       NaN     5.0     1.270
+      06_haddock3_best_score 0.001      705       NaN     1.0     0.001
+      07_haddock3_best_dockq 0.001      705       NaN     1.0     0.001
+        08_template_baseline 0.000      705       NaN     0.0     0.000
+        09_extended_baseline 0.000      705       NaN     0.0     0.000
+
+NOTE: PyMOL `super` does sequence-independent structural alignment with outlier
+rejection, so these RMSDs are NOT the receptor-superposition RMSD that DockQ
+reports.  They are here only to show the objects share one frame.

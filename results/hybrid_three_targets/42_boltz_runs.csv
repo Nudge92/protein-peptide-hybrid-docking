@@ -1,0 +1,7 @@
+target,seed,n_models,wall_s,peak_vram_mib,returncode,oom,out_dir,models
+36ou,20261128,5,38.5,6142,0,False,work/boltz/36ou_seed20261128/out,36ou_model_0.cif 36ou_model_1.cif 36ou_model_2.cif 36ou_model_3.cif 36ou_model_4.cif
+36ou,20261129,5,37.7,6142,0,False,work/boltz/36ou_seed20261129/out,36ou_model_0.cif 36ou_model_1.cif 36ou_model_2.cif 36ou_model_3.cif 36ou_model_4.cif
+36ou,20261130,5,36.7,6142,0,False,work/boltz/36ou_seed20261130/out,36ou_model_0.cif 36ou_model_1.cif 36ou_model_2.cif 36ou_model_3.cif 36ou_model_4.cif
+8kdx,20261128,5,30.1,4532,0,False,work/boltz/8kdx_seed20261128/out,8kdx_model_0.cif 8kdx_model_1.cif 8kdx_model_2.cif 8kdx_model_3.cif 8kdx_model_4.cif
+8kdx,20261129,5,30.2,4532,0,False,work/boltz/8kdx_seed20261129/out,8kdx_model_0.cif 8kdx_model_1.cif 8kdx_model_2.cif 8kdx_model_3.cif 8kdx_model_4.cif
+8kdx,20261130,5,30.2,4532,0,False,work/boltz/8kdx_seed20261130/out,8kdx_model_0.cif 8kdx_model_1.cif 8kdx_model_2.cif 8kdx_model_3.cif 8kdx_model_4.cif

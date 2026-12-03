@@ -1,0 +1,20 @@
+# core — 척추(P0)와 리포트. 가볍고, 모든 스테이지가 공유하는 화학 배관만 들어간다.
+#
+# 왜 분리하나: 무거운 스테이지(torch, 공폴딩, GROMACS)가 각각 호환되지 않는
+# CUDA/numpy 빌드를 핀한다. 한 env 에 몰면 둘 중 하나가 조용히 깨지고, 그게
+# "도킹 결과가 어제와 다르다"로 나타난다. numpy<2 를 여기서만 핀하는 이유도 같다
+# (rdkit 2023~2024 빌드와 openbabel 파이썬 바인딩이 numpy 2 에서 흔들린다).
+name: mdm2p53-core
+channels: [conda-forge, bioconda]   # snakemake-minimal 은 bioconda 에 있다
+dependencies:
+  - python=3.11
+  - snakemake-minimal>=8
+  - rdkit>=2024.03
+  - openbabel>=3.1
+  - gemmi>=0.6
+  - pandas
+  - numpy<2
+  - pyyaml
+  - jsonschema>=4.18     # draft 2020-12
+  - pytest
+  - scipy

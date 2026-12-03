@@ -1,0 +1,10 @@
+# Extracted from DockQ 2.1.3 constants.py (envs/mdm2p53-core)
+# These are the thresholds the re-evaluation relies on.
+
+FNAT_THRESHOLD: float = 5.0
+FNAT_THRESHOLD_PEPTIDE: float = 4.0
+INTERFACE_THRESHOLD: float = 10.0
+INTERFACE_THRESHOLD_PEPTIDE: float = 8.0
+CLASH_THRESHOLD: float = 2.0
+BOND_TOLERANCE: float = 0.4
+BACKBONE_ATOMS = ("CA","C","N","O","P","OP1","OP2","O2'","O3'","O4'","O5'","C1'","C2'","C3'","C4'","C5'")

@@ -1,0 +1,15 @@
+# Analysis and figures only — this is NOT the prediction environment.
+# Boltz-2, HADDOCK3/CNS and DockQ are installed separately; see README section 9
+# and configs/env/.
+#
+# Verified with Python 3.8.18 (the env that carries a working PyMOL) and with
+# Python 3.11.18. Pinned loosely because only pandas/numpy/scipy/matplotlib are
+# used, and only for reading CSVs and drawing.
+
+pandas>=1.3
+numpy>=1.21,<2
+scipy>=1.7
+matplotlib>=3.4
+
+# Optional, for re-rendering the structure images (conda is easier than pip):
+#   conda install -c conda-forge pymol-open-source=2.5

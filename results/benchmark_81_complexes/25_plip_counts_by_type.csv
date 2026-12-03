@@ -1,0 +1,10 @@
+structure,hydrogen_bond,hydrophobic_interaction,pi_cation_interaction,pi_stack,salt_bridge,TOTAL
+01_crystal_1YCR,8,12,0,0,3,23
+02_crystal_4HFZ,4,11,0,0,2,17
+03_boltz2_best_dockq,2,12,0,0,2,16
+04_boltz2_highest_confidence,3,10,0,0,2,15
+05_boltz2_median_dockq,4,11,0,0,2,17
+06_haddock3_best_score,1,5,0,0,0,6
+07_haddock3_best_dockq,7,4,1,0,0,12
+08_template_baseline,2,9,0,0,2,13
+09_extended_baseline,3,7,0,0,0,10

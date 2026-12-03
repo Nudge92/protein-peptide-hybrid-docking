@@ -1,0 +1,90 @@
+==============================================================================
+Official DockQ 2.1.3 re-evaluation of EXISTING predicted structures
+DockQ binary: /home/nudge/miniforge3/envs/mdm2p53-core/bin/DockQ
+started 2026-12-01 20:07:20
+==============================================================================
+peptide_pipeline jobs: 81
+  [  1/81] 1b6j  inhouse  0.529 | official  0.577 | capri_pep  0.530 | d=+0.047
+  [  2/81] 1bhf  inhouse  0.309 | official  0.348 | capri_pep  0.322 | d=+0.039
+  [  3/81] 1elr  inhouse  0.997 | official  0.992 | capri_pep  0.988 | d=-0.005
+  [  4/81] 1fiv  inhouse  0.067 | official  0.106 | capri_pep  0.081 | d=+0.039
+  [  5/81] 1jq8  inhouse  0.963 | official  0.956 | capri_pep  0.961 | d=-0.007
+  [  6/81] 1nh0  inhouse  0.867 | official  0.881 | capri_pep  0.886 | d=+0.014
+  [  7/81] 2pv1  inhouse  0.975 | official  0.969 | capri_pep  0.966 | d=-0.006
+  [  8/81] 2qbw  inhouse  0.614 | official  0.614 | capri_pep  0.576 | d=+0.000
+  [  9/81] 2v88  inhouse  0.883 | official  0.895 | capri_pep  0.907 | d=+0.012
+  [ 10/81] 2vpe  inhouse  0.906 | official  0.853 | capri_pep  0.860 | d=-0.053
+  [ 11/81] 3ery  inhouse  0.970 | official  0.970 | capri_pep  0.942 | d=+0.000
+  [ 12/81] 3fvh  inhouse  0.813 | official  0.892 | capri_pep  0.833 | d=+0.079
+  [ 13/81] 3fwv  inhouse  0.991 | official  0.988 | capri_pep  0.962 | d=-0.003
+  [ 14/81] 3ov1  capri_failed: all 3 mapping strategies failed
+  [ 15/81] 3ove  inhouse  0.530 | official  0.518 | capri_pep  0.418 | d=-0.012
+  [ 16/81] 3s8l  inhouse  0.691 | official  0.867 | capri_pep  0.929 | d=+0.176
+  [ 17/81] 3s8n  inhouse  0.682 | official  0.877 | capri_pep  0.865 | d=+0.195
+  [ 18/81] 3s8o  inhouse  0.950 | official  0.933 | capri_pep  0.966 | d=-0.017
+  [ 19/81] 3upv  inhouse  0.970 | official  0.969 | capri_pep  0.992 | d=-0.001
+  [ 20/81] 4b3b  inhouse  0.951 | official  0.951 | capri_pep  0.932 | d=-0.000
+  [ 21/81] 4e67  inhouse  0.721 | official  0.845 | capri_pep  0.835 | d=+0.124
+  [ 22/81] 4ezx  inhouse  0.873 | official  0.844 | capri_pep  0.802 | d=-0.029
+  [ 23/81] 4h75  inhouse  0.811 | official  0.795 | capri_pep  0.773 | d=-0.016
+  [ 24/81] 4mn3  inhouse  0.984 | official  0.948 | capri_pep  0.965 | d=-0.036
+  [ 25/81] 4o6w  inhouse  0.105 | official  0.093 | capri_pep  0.074 | d=-0.012
+  [ 26/81] 4o9w  inhouse  0.357 | official  0.420 | capri_pep  0.346 | d=+0.063
+  [ 27/81] 4sga  inhouse  0.959 | official  0.970 | capri_pep  0.975 | d=+0.011
+  [ 28/81] 4tt2  inhouse  0.352 | official  0.430 | capri_pep  0.380 | d=+0.078
+  [ 29/81] 4x3k  inhouse  0.767 | official  0.753 | capri_pep  0.823 | d=-0.014
+  [ 30/81] 4ynl  inhouse  0.942 | official  0.903 | capri_pep  0.936 | d=-0.039
+  [ 31/81] 5a2i  inhouse  0.960 | official  0.976 | capri_pep  0.970 | d=+0.016
+  [ 32/81] 5e8f  inhouse  0.953 | official  0.967 | capri_pep  0.931 | d=+0.014
+  [ 33/81] 5epl  inhouse  0.444 | official  0.522 | capri_pep  0.447 | d=+0.078
+  [ 34/81] 5fot  inhouse  0.944 | official  0.957 | capri_pep  0.943 | d=+0.013
+  [ 35/81] 5fou  inhouse  0.978 | official  0.978 | capri_pep  0.930 | d=-0.000
+  [ 36/81] 5fov  inhouse  0.940 | official  0.958 | capri_pep  0.917 | d=+0.018
+  [ 37/81] 5fox  inhouse  0.990 | official  0.990 | capri_pep  0.931 | d=-0.000
+  [ 38/81] 5fpk  inhouse  0.961 | official  0.960 | capri_pep  0.925 | d=-0.001
+  [ 39/81] 5lso  inhouse  0.900 | official  0.913 | capri_pep  0.859 | d=+0.013
+  [ 40/81] 5ovc  inhouse  0.996 | official  0.987 | capri_pep  0.995 | d=-0.009
+  [ 41/81] 5ovp  inhouse  0.956 | official  0.949 | capri_pep  0.947 | d=-0.007
+  [ 42/81] 5ovv  inhouse  0.983 | official  0.975 | capri_pep  0.949 | d=-0.008
+  [ 43/81] 5wxh  capri_failed: all 3 mapping strategies failed
+  [ 44/81] 5yyf  inhouse  0.725 | official  0.798 | capri_pep  0.661 | d=+0.073
+  [ 45/81] 6b5q  official_failed: all 3 mapping strategies failed
+  [ 46/81] 6evn  inhouse  0.989 | official  0.980 | capri_pep  0.984 | d=-0.009
+  [ 47/81] 6exj  inhouse  0.956 | official  0.947 | capri_pep  0.932 | d=-0.009
+  [ 48/81] 6nsv  inhouse  0.991 | official  0.991 | capri_pep  0.962 | d=-0.000
+  [ 49/81] 6q3q  inhouse  0.964 | official  0.970 | capri_pep  0.959 | d=+0.006
+  [ 50/81] 24sq  inhouse  0.043 | official  0.061 | capri_pep  0.052 | d=+0.018
+  [ 51/81] 36ou  inhouse  0.753 | official  0.831 | capri_pep  0.731 | d=+0.078
+  [ 52/81] 7r5i  inhouse  0.030 | official  0.031 | capri_pep  0.030 | d=+0.001
+  [ 53/81] 7yaa  inhouse  0.295 | official  0.314 | capri_pep  0.266 | d=+0.019
+  [ 54/81] 7z8o  inhouse  0.012 | official  0.012 | capri_pep  0.013 | d=+0.000
+  [ 55/81] 8alx  inhouse  0.128 | official  0.147 | capri_pep  0.134 | d=+0.019
+  [ 56/81] 8b2f  inhouse  0.948 | official  0.961 | capri_pep  0.865 | d=+0.013
+  [ 57/81] 8bp4  inhouse  0.964 | official  0.925 | capri_pep  0.920 | d=-0.039
+  [ 58/81] 8bzc  inhouse  0.947 | official  0.958 | capri_pep  0.871 | d=+0.011
+  [ 59/81] 8ebk  inhouse  0.612 | official  0.627 | capri_pep  0.488 | d=+0.015
+  [ 60/81] 8gck  inhouse  0.936 | official  0.944 | capri_pep  0.888 | d=+0.008
+  [ 61/81] 8ibp  inhouse  0.135 | official  0.137 | capri_pep  0.135 | d=+0.002
+  [ 62/81] 8jug  inhouse  0.575 | official  0.745 | capri_pep  0.410 | d=+0.170
+  [ 63/81] 8kdx  inhouse  0.178 | official  0.177 | capri_pep  0.142 | d=-0.001
+  [ 64/81] 8pef  inhouse  0.599 | official  0.600 | capri_pep  0.570 | d=+0.001
+  [ 65/81] 8pfe  inhouse  0.913 | official  0.922 | capri_pep  0.925 | d=+0.009
+  [ 66/81] 8q64  inhouse  0.790 | official  0.773 | capri_pep  0.728 | d=-0.017
+  [ 67/81] 8r7s  official_failed: all 3 mapping strategies failed
+  [ 68/81] 8s6a  inhouse  0.211 | official  0.230 | capri_pep  0.177 | d=+0.019
+  [ 69/81] 8sii  inhouse  0.476 | official  0.519 | capri_pep  0.446 | d=+0.043
+  [ 70/81] 8sp6  inhouse  0.886 | official  0.877 | capri_pep  0.892 | d=-0.009
+  [ 71/81] 8t4r  inhouse  0.321 | official  0.367 | capri_pep  0.295 | d=+0.046
+  [ 72/81] 8vjp  inhouse  0.919 | official  0.911 | capri_pep  0.910 | d=-0.008
+  [ 73/81] 9eik  inhouse  0.901 | official  0.907 | capri_pep  0.878 | d=+0.006
+  [ 74/81] 9f6s  inhouse  0.853 | official  0.878 | capri_pep  0.830 | d=+0.025
+  [ 75/81] 9grf  capri_failed: all 3 mapping strategies failed
+  [ 76/81] 9hfv  inhouse  0.259 | official  0.285 | capri_pep  0.257 | d=+0.026
+  [ 77/81] 9mux  inhouse  0.878 | official  0.896 | capri_pep  0.850 | d=+0.018
+  [ 78/81] 9mxd  inhouse  0.820 | official  0.814 | capri_pep  0.780 | d=-0.006
+  [ 79/81] 9pg4  NO PREDICTION FILE
+  [ 80/81] 9syn  inhouse  0.883 | official  0.914 | capri_pep  0.865 | d=+0.031
+  [ 81/81] 9yb9  inhouse  0.941 | official  0.938 | capri_pep  0.876 | d=-0.003
+
+scored ok: 75 / 81   failures: 6
+wrote raw_results/20_dockq_three_scales.csv

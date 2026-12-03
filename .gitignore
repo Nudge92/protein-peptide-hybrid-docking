@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# virtual environments
+/venv/
+/.venv/
+/env/
+/.conda/
+
+# model weights and caches — never commit these
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+~/.boltz/
+.cache/
+
+# HADDOCK3 / CNS run output (large, regenerable)
+run_*/
+*.psf
+*.cns
+*.inp
+*.out.gz
+cns*.out
+
+# temporary layout created by scripts/visualization/render_figures.sh
+/pymol_scripts
+/figures_out
+
+# OS / editor
+.DS_Store
+._*
+*.swp
+.idea/
+.vscode/
+
+# credentials — belt and braces, nothing of the sort belongs here
+.env
+*.key
+*.pem
+credentials.json

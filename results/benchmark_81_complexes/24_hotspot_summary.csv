@@ -1,0 +1,10 @@
+structure,n_mapped,n_pass_2A,n_assignment_correct,max_dist
+01_crystal_1YCR,3,3,3,0.001
+02_crystal_4HFZ,3,3,3,0.854
+03_boltz2_best_dockq,3,3,3,0.794
+04_boltz2_highest_confidence,3,3,3,1.479
+05_boltz2_median_dockq,3,3,3,1.234
+06_haddock3_best_score,3,0,2,16.383
+07_haddock3_best_dockq,3,1,2,13.278
+08_template_baseline,3,3,3,0.886
+09_extended_baseline,3,0,2,7.431

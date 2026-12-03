@@ -1,0 +1,14 @@
+condition,outcome_group,stage,source_file,n_models_in_group,dockq,score,file
+bound_from_1ycr,1,A1_rigid,rigidbody_67.pdb,11,0.999,-57.087,bound_from_1ycr_group1_A1_rigid.pdb
+bound_from_1ycr,1,A2_flexref,flexref_1.pdb,11,0.882,-201.494,bound_from_1ycr_group1_A2_flexref.pdb
+bound_from_1ycr,1,A3_emref,emref_1.pdb,11,0.908,-121.346,bound_from_1ycr_group1_A3_emref.pdb
+bound_from_1ycr,2,A1_rigid,rigidbody_107.pdb,9,0.999,-56.963,bound_from_1ycr_group2_A1_rigid.pdb
+bound_from_1ycr,2,A2_flexref,flexref_12.pdb,9,0.445,-65.239,bound_from_1ycr_group2_A2_flexref.pdb
+bound_from_1ycr,2,A3_emref,emref_12.pdb,9,0.465,-35.288,bound_from_1ycr_group2_A3_emref.pdb
+unbound_extended,1,A1_rigid,rigidbody_87.pdb,11,0.283,-36.85,unbound_extended_group1_A1_rigid.pdb
+unbound_extended,1,A2_flexref,flexref_1.pdb,11,0.269,-58.828,unbound_extended_group1_A2_flexref.pdb
+unbound_extended,1,A3_emref,emref_1.pdb,11,0.28,-52.329,unbound_extended_group1_A3_emref.pdb
+unbound_extended,2,A1_rigid,rigidbody_58.pdb,9,0.3,-31.757,unbound_extended_group2_A1_rigid.pdb
+unbound_extended,2,A2_flexref,flexref_12.pdb,9,0.221,-113.413,unbound_extended_group2_A2_flexref.pdb
+unbound_extended,2,A3_emref,emref_12.pdb,9,0.22,-63.624,unbound_extended_group2_A3_emref.pdb
+reference,0,crystal,reference.pdb,1,,,reference_1YCR.pdb

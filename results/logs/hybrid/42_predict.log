@@ -1,0 +1,14 @@
+--- 36ou seed 20261128
+    models 5  38.5s  peak VRAM 6142 MiB  rc=0
+--- 36ou seed 20261129
+    models 5  37.7s  peak VRAM 6142 MiB  rc=0
+--- 36ou seed 20261130
+    models 5  36.7s  peak VRAM 6142 MiB  rc=0
+--- 8kdx seed 20261128
+    models 5  30.1s  peak VRAM 4532 MiB  rc=0
+--- 8kdx seed 20261129
+    models 5  30.2s  peak VRAM 4532 MiB  rc=0
+--- 8kdx seed 20261130
+    models 5  30.2s  peak VRAM 4532 MiB  rc=0
+
+total wall 203s  max peak VRAM 6142 MiB  models 30

@@ -1,0 +1,4 @@
+target,model,model_id,model_path,arm,status,dockq,irmsd,lrmsd,fnat,ilrmsd,score,wall_s,returncode,convert_max_shift_A,note
+8kdx_C2actrl,8kdx_model_0.cif,8kdx_C2actrl_boltz_results_8kdx_8kdx_model_0,work/boltz/8kdx_seed20261128/out/boltz_results_8kdx/predictions/8kdx/8kdx_model_0.cif,C2a,ok,0.061,9.524,19.467,0.0,19.597,-1.428,14.8,0,0.000815,
+8kdx_C2actrl,8kdx_model_1.cif,8kdx_C2actrl_boltz_results_8kdx_8kdx_model_1,work/boltz/8kdx_seed20261128/out/boltz_results_8kdx/predictions/8kdx/8kdx_model_1.cif,C2a,ok,0.1,8.447,16.307,0.056,16.213,-15.044,15.1,0,0.000809,
+8kdx_C2actrl,8kdx_model_2.cif,8kdx_C2actrl_boltz_results_8kdx_8kdx_model_2,work/boltz/8kdx_seed20261128/out/boltz_results_8kdx/predictions/8kdx/8kdx_model_2.cif,C2a,ok,0.068,9.374,18.138,0.0,18.151,0.205,14.7,0,0.000831,

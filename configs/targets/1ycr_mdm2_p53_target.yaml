@@ -1,0 +1,133 @@
+# 생성 파일 — scripts/build_target_config.py 가 조회 결과로 씀. 손으로 고치지 말고
+# 스크립트를 고쳐라. 생성 시각: 2026-11-28
+#
+# 표적 선택 근거는 README.md 참고. 이 파일에는 **조회로 확인한 값만** 들어간다.
+name: MDM2_p53
+uniprot: Q00987
+chembl_target_id: CHEMBL5023   # UniProt 로 조회 (외운 값 아님)
+
+receptor:
+  pdb_id: 1YCR
+  format: mmcif
+  chains: [A]   # MDM2 109 aa
+  assembly: 1
+  resolution_angstrom: 2.6
+
+reference_complex:
+  pdb_id: 1YCR
+  format: mmcif
+  chains: [A, B]   # A=MDM2, B=p53 TAD 15 aa
+  resolution_angstrom: 2.6
+
+binding_site:
+  method: reference_ligand   # *요청*이다. center/size 는 P1a 가 계산해 manifest 에 쓴다
+
+# p53 나선이 파묻는 소수성 서브포켓. 파마코포어 필터(P2)와 MD 수소결합 감시(P5)의 기준점.
+hot_spot_residues: [PHE19, TRP23, LEU26]   # p53 쪽 번호
+
+notes: "MDM2 N말단 도메인 - p53 TAD. 재도킹 세트의 리간드 코드와 SMILES 는 PDB 화학 성분에서 받았다 (타이핑 금지). E69A/K70A 표면엔트로피 감소 변이 엔트리는 mutant_entries 에 표시했고, 야생형 가정이 들어가는 분석에서 제외한다."
+
+# --- 아래는 manifest.target 에 들어가지 않는 config 전용 섹션 ---
+
+structures:   # scripts/fetch_pdb.py 로 받는 목록
+  1YCR:
+    resolution_angstrom: 2.6
+    released: 1997-11-19
+    mdm2_chains: [A]
+    mdm2_length: 109
+    p53_chains: [B]
+    ligand_codes: []
+    e69a_k70a_mutant: false
+    title: "MDM2 BOUND TO THE TRANSACTIVATION DOMAIN OF P53"
+  4HFZ:
+    resolution_angstrom: 2.694
+    released: 2013-07-31
+    mdm2_chains: [A, C]
+    mdm2_length: 109
+    p53_chains: [B, D]
+    ligand_codes: []
+    e69a_k70a_mutant: true
+    title: "Crystal Structure of an MDM2/P53 Peptide Complex"
+  4HG7:
+    resolution_angstrom: 1.6
+    released: 2013-07-31
+    mdm2_chains: [A]
+    mdm2_length: 97
+    ligand_codes: [NUT]
+    e69a_k70a_mutant: true
+    title: "Crystal Structure of an MDM2/Nutlin-3a complex"
+  4OAS:
+    resolution_angstrom: 1.7
+    released: 2014-02-19
+    mdm2_chains: [A, C, E]
+    mdm2_length: 96
+    ligand_codes: [2SW]
+    e69a_k70a_mutant: false
+    title: "co-crystal structure of MDM2 (17-111) in complex with compound 25"
+  4WT2:
+    resolution_angstrom: 1.42
+    released: 2014-12-03
+    mdm2_chains: [A]
+    mdm2_length: 105
+    ligand_codes: [3UD]
+    e69a_k70a_mutant: false
+    title: "Co-crystal Structure of MDM2 in Complex with AM-7209"
+  4QOC:
+    resolution_angstrom: 1.7
+    released: 2015-05-06
+    mdm2_chains: [A, C, E, G, I, K]
+    mdm2_length: 96
+    ligand_codes: [35T]
+    e69a_k70a_mutant: false
+    title: "crystal structure of compound 16 bound to MDM2(17-111), {(3R,5R,6S)-5-(3-CHLOROPHENYL)-6-(4-CHLOROPHENYL)-1-[(1S)-1-CYCLOPROPYL-2-(PYRROLIDIN-1-YLSULFONYL)ETHYL]-3-METHYL-2-OXOPIPERIDIN-3-YL}ACETIC ACID"
+
+mutant_entries: [4HG7, 4HFZ]
+
+redocking_set: [4HG7, 4OAS, 4WT2, 4QOC]
+second_peptide_complex: 4HFZ
+
+chembl_candidates:   # 참고: PPI 타깃도 있다. P3 의 '활성 정의' 논점에서 다룬다
+  - CHEMBL1907611   # PROTEIN-PROTEIN INTERACTION: Tumour suppressor p53/oncoprotein Mdm2
+  - CHEMBL3883306   # PROTEIN-PROTEIN INTERACTION: E3 ubiquitin-protein ligase Mdm2/Cellular tumor antigen p53/Protein Mdm4
+  - CHEMBL4879538   # PROTEIN-PROTEIN INTERACTION: Protein cereblon/E3 ubiquitin-protein ligase Mdm2/Cellular tumor antigen p53
+
+ligands:
+  - id: nut
+    ligand_type: small_molecule
+    name: "4-({(4S,5R)-4,5-bis(4-chlorophenyl)-2-[4-methoxy-2-(propan-2-yloxy)phenyl]-4,5-dihydro-1H-imidazol-1-yl}carbonyl)piperazin-2-one"
+    smiles: 'CC(C)Oc1cc(ccc1C2=N[C@H]([C@H](N2C(=O)N3CCNC(=O)C3)c4ccc(cc4)Cl)c5ccc(cc5)Cl)OC'
+    pdb_id: 4HG7
+    ligand_code: NUT
+    source: "RCSB chemcomp NUT (SMILES_stereo); 결정 포즈 data/raw/pdb/ligands/NUT_ideal.sdf"
+    notes: "MW 581.49, InChIKey BDUHCSBCVGXTJM-WUFINQPMSA-N. 재도킹 기준 엔트리 4HG7 (E69A/K70A 변이체 - 야생형 비교 제외)"
+  - id: 2sw
+    ligand_type: small_molecule
+    name: "[(3R,5R,6S)-1-[(2S)-1-(tert-butylsulfonyl)butan-2-yl]-5-(3-chlorophenyl)-6-(4-chlorophenyl)-3-methyl-2-oxopiperidin-3-yl]acetic acid"
+    smiles: 'CC[C@@H](CS(=O)(=O)C(C)(C)C)N1[C@@H]([C@H](C[C@](C1=O)(C)CC(=O)O)c2cccc(c2)Cl)c3ccc(cc3)Cl'
+    pdb_id: 4OAS
+    ligand_code: 2SW
+    source: "RCSB chemcomp 2SW (SMILES_stereo); 결정 포즈 data/raw/pdb/ligands/2SW_ideal.sdf"
+    notes: "MW 568.552, InChIKey AXQMSOFCQLTJGV-ZJTSJXPUSA-N. 재도킹 기준 엔트리 4OAS"
+  - id: 3ud
+    ligand_type: small_molecule
+    name: "4-({[(3R,5R,6S)-1-[(1S)-2-(tert-butylsulfonyl)-1-cyclopropylethyl]-6-(4-chloro-3-fluorophenyl)-5-(3-chlorophenyl)-3-methyl-2-oxopiperidin-3-yl]acetyl}amino)-2-methoxybenzoic acid"
+    smiles: 'C[C@@]1(C[C@@H]([C@H](N(C1=O)[C@H](CS(=O)(=O)C(C)(C)C)C2CC2)c3ccc(c(c3)F)Cl)c4cccc(c4)Cl)CC(=O)Nc5ccc(c(c5)OC)C(=O)O'
+    pdb_id: 4WT2
+    ligand_code: 3UD
+    source: "RCSB chemcomp 3UD (SMILES_stereo); 결정 포즈 data/raw/pdb/ligands/3UD_ideal.sdf"
+    notes: "MW 747.7, InChIKey QGOICCMBEDDFCI-NXQGQTBASA-N. 재도킹 기준 엔트리 4WT2"
+  - id: 35t
+    ligand_type: small_molecule
+    name: "{(3R,5R,6S)-5-(3-chlorophenyl)-6-(4-chlorophenyl)-1-[(1S)-1-cyclopropyl-2-(pyrrolidin-1-ylsulfonyl)ethyl]-3-methyl-2-oxopiperidin-3-yl}acetic acid"
+    smiles: 'C[C@@]1(C[C@@H]([C@H](N(C1=O)[C@H](CS(=O)(=O)N2CCCC2)C3CC3)c4ccc(cc4)Cl)c5cccc(c5)Cl)CC(=O)O'
+    pdb_id: 4QOC
+    ligand_code: 35T
+    source: "RCSB chemcomp 35T (SMILES_stereo); 결정 포즈 data/raw/pdb/ligands/35T_ideal.sdf"
+    notes: "MW 593.562, InChIKey JHVUPAFRBHMUAB-GCMXZSHTSA-N. 재도킹 기준 엔트리 4QOC"
+  - id: p53_tad
+    ligand_type: peptide
+    name: "p53 transactivation domain (1YCR chain B)"
+    sequence: SQETFSDLWKLLPEN
+    pdb_id: 1YCR
+    source: "RCSB polymer_entity 1YCR entity 2 (pdbx_seq_one_letter_code_can)"
+    notes: "조회 결과 15 aa (SQETFSDLWKLLPEN). 인계 문서의 ETFSDLWKLLPEN 은 13 aa 로 앞의 SQ 두 잔기가 빠져 있었다. 결정구조에 있는 15-mer 를 쓴다."

@@ -1,0 +1,13 @@
+file,rows,suggested_chart,note
+g01_target_selection.csv,3,table / bar of total_residues,after_training_cutoff=False means the structure predates the Boltz-2 cutoff
+g02_method_comparison_dockq.csv,855,"grouped box plot, x = method, facet = target",NEVER pool methods without showing information_given
+g03_method_comparison_irmsd.csv,855,box plots of iRMSD / LRMSD / Fnat,iRMSD and LRMSD are lower-is-better; Fnat is higher-is-better
+g04_rigid_vs_flexible.csv,720,slope chart by stage,HADDOCK score weights differ per stage - do not pool stages on one score axis
+g05_boltz_vs_hybrid.csv,135,"grouped box, x = method",same models flow B -> C1 / C2b
+g06_paired_before_after.csv,90,"dumbbell plot, one row per model",paired on absolute file path
+g07_haddock_score_vs_dockq.csv,810,"scatter, facet by stage",lower score = better; weights differ per stage
+g08_confidence_vs_dockq.csv,45,"scatter, colour by target","WITHIN-target ranking is the question here, not between"
+g09_native_contact_recovery.csv,855,box plot of Fnat,fraction of native contacts recovered
+g10_runtime.csv,96,bar of median wall_s by method,"measured, not estimated"
+g11_gpu_memory.csv,6,bar of peak_vram_mib with an 8188 MiB ceiling line,"measured by polling nvidia-smi; includes the CUDA context, so it is NOT the same quantity as a framework-reported figure"
+g12_target_specific.csv,12,heatmap target x method of dockq_median,dockq_best is an ORACLE value - show dockq_median or the top-ranked value beside it

@@ -1,0 +1,7 @@
+condition,transition,n,median_delta_dockq,mean_delta_dockq,n_improved,n_worsened,n_unchanged,wilcoxon_p
+bound_from_1ycr,rigid -> flexref,20,-0.117,-0.3137,0,20,0,5.312e-05
+bound_from_1ycr,flexref -> emref,20,0.026,0.0233,20,0,0,5.312e-05
+bound_from_1ycr,rigid -> emref (total),20,-0.091,-0.2903,0,20,0,5.312e-05
+unbound_extended,rigid -> flexref,20,-0.014,-0.0432,0,20,0,5.312e-05
+unbound_extended,flexref -> emref,20,0.011,0.0056,11,0,9,0.02092
+unbound_extended,rigid -> emref (total),20,-0.003,-0.0376,0,9,11,5.312e-05

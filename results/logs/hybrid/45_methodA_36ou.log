@@ -1,0 +1,174 @@
+[2026-12-01 12:22:03,295 cli INFO] 
+##############################################
+#                                            #
+#                 HADDOCK3                   #
+#                                            #
+##############################################
+
+!! Some of the HADDOCK3 components use CNS (Crystallographic and NMR System) which is free of use for non-profit applications. !!
+!! For commercial use it is your own responsibility to have a proper license. !!
+!! For details refer to the DISCLAIMER file in the HADDOCK3 repository. !!
+
+Starting HADDOCK3 v2026.11.0 on 2026-12-01 12:22:00
+
+Python 3.14.10 (main, Nov  5 2026, 09:34:56) [GCC 14.2.0]
+
+[2026-12-01 12:22:03,332 workflow_ordering INFO] Workflow module order validated.
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 0_topoaa
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 1_rigidbody
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 2_caprieval
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 3_seletop
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 4_flexref
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 5_caprieval
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 6_emref
+[2026-12-01 12:22:06,256 libworkflow INFO] Reading instructions step 7_caprieval
+[2026-12-01 12:22:06,271 base_cns_module INFO] Running [topoaa] module
+[2026-12-01 12:22:06,271 __init__ INFO] [topoaa] Molecule 1: receptor.pdb
+[2026-12-01 12:22:06,273 __init__ INFO] [topoaa] Termini of molecule 1:
+ N-ter: uncharged C-ter: uncharged 5'phosphate: no
+[2026-12-01 12:22:06,273 __init__ INFO] [topoaa] Sanitizing molecule receptor.pdb
+[2026-12-01 12:22:06,298 __init__ INFO] [topoaa] No unknown atoms found
+[2026-12-01 12:22:06,302 __init__ INFO] [topoaa] Topology CNS input created
+[2026-12-01 12:22:06,302 __init__ INFO] [topoaa] Molecule 2: peptide.pdb
+[2026-12-01 12:22:06,302 __init__ INFO] [topoaa] Termini of molecule 2:
+ N-ter: uncharged C-ter: uncharged 5'phosphate: no
+[2026-12-01 12:22:06,302 __init__ INFO] [topoaa] Sanitizing molecule peptide.pdb
+[2026-12-01 12:22:06,302 __init__ INFO] [topoaa] No unknown atoms found
+[2026-12-01 12:22:06,303 __init__ INFO] [topoaa] Topology CNS input created
+[2026-12-01 12:22:06,303 __init__ INFO] [topoaa] Running CNS Jobs n=2
+[2026-12-01 12:22:06,303 libutil INFO] Selected 2 cores to process 2 jobs, with 16 maximum available cores.
+[2026-12-01 12:22:06,309 libparallel INFO] Using 2 cores
+[2026-12-01 12:22:08,868 libparallel INFO] 2 tasks finished
+[2026-12-01 12:22:08,868 __init__ INFO] [topoaa] CNS jobs have finished
+[2026-12-01 12:22:08,869 base_cns_module INFO] Module [topoaa] finished.
+[2026-12-01 12:22:08,869 __init__ INFO] [topoaa] took 3 seconds
+[2026-12-01 12:22:09,122 base_cns_module INFO] Running [rigidbody] module
+[2026-12-01 12:22:09,123 __init__ INFO] [rigidbody] crossdock=true
+[2026-12-01 12:22:09,123 __init__ INFO] [rigidbody] Preparing CNS jobs...
+[2026-12-01 12:22:09,123 libutil INFO] Selected 4 cores to process 200 jobs, with 16 maximum available cores.
+[2026-12-01 12:22:09,123 libparallel INFO] Using 4 cores
+[2026-12-01 12:22:09,203 libparallel INFO] 200 tasks finished
+[2026-12-01 12:22:09,208 __init__ INFO] [rigidbody] Running CNS Jobs n=200
+[2026-12-01 12:22:09,208 libutil INFO] Selected 4 cores to process 200 jobs, with 16 maximum available cores.
+[2026-12-01 12:22:09,208 libparallel INFO] Using 4 cores
+[2026-12-01 12:24:01,738 libparallel INFO] 200 tasks finished
+[2026-12-01 12:24:01,739 __init__ INFO] [rigidbody] CNS jobs have finished
+[2026-12-01 12:24:01,787 base_cns_module INFO] Module [rigidbody] finished.
+[2026-12-01 12:24:01,787 __init__ INFO] [rigidbody] took 1 minute and 53 seconds
+[2026-12-01 12:24:01,807 __init__ INFO] Running [caprieval] module
+[2026-12-01 12:24:01,807 capri INFO] Found previous CNS step: 1_rigidbody
+[2026-12-01 12:24:01,939 capri INFO] Saved scoring weights to: weights_params.json
+[2026-12-01 12:24:02,145 libutil INFO] Selected 4 cores to process 200 jobs, with 16 maximum available cores.
+[2026-12-01 12:24:02,146 libparallel INFO] Using 4 cores
+[2026-12-01 12:24:03,852 libparallel INFO] 200 tasks finished
+[2026-12-01 12:24:03,855 libcapri INFO] Rearranging cluster information into capri_clt.tsv
+[2026-12-01 12:24:03,871 __init__ INFO] Module [caprieval] finished.
+[2026-12-01 12:24:03,871 __init__ INFO] [caprieval] took 2 seconds
+[2026-12-01 12:24:03,881 __init__ INFO] Running [seletop] module
+[2026-12-01 12:24:03,882 __init__ INFO] [seletop] Selecting models with the lowest score
+[2026-12-01 12:24:03,892 __init__ INFO] Module [seletop] finished.
+[2026-12-01 12:24:03,892 __init__ INFO] [seletop] took 0 seconds
+[2026-12-01 12:24:04,191 base_cns_module INFO] Running [flexref] module
+[2026-12-01 12:24:04,214 __init__ INFO] [flexref] Running CNS Jobs n=20
+[2026-12-01 12:24:04,214 libutil INFO] Selected 4 cores to process 20 jobs, with 16 maximum available cores.
+[2026-12-01 12:24:04,215 libparallel INFO] Using 4 cores
+[2026-12-01 12:25:23,138 libparallel INFO] 20 tasks finished
+[2026-12-01 12:25:23,138 __init__ INFO] [flexref] CNS jobs have finished
+[2026-12-01 12:25:23,144 base_cns_module INFO] Module [flexref] finished.
+[2026-12-01 12:25:23,144 __init__ INFO] [flexref] took 1 minute and 19 seconds
+[2026-12-01 12:25:23,157 __init__ INFO] Running [caprieval] module
+[2026-12-01 12:25:23,158 capri INFO] Found previous CNS step: 4_flexref
+[2026-12-01 12:25:23,454 capri INFO] Saved scoring weights to: weights_params.json
+[2026-12-01 12:25:23,476 libutil INFO] Selected 4 cores to process 20 jobs, with 16 maximum available cores.
+[2026-12-01 12:25:23,476 libparallel INFO] Using 4 cores
+[2026-12-01 12:25:23,662 libparallel INFO] 20 tasks finished
+[2026-12-01 12:25:23,663 libcapri INFO] Rearranging cluster information into capri_clt.tsv
+[2026-12-01 12:25:23,665 __init__ INFO] Module [caprieval] finished.
+[2026-12-01 12:25:23,665 __init__ INFO] [caprieval] took 1 seconds
+[2026-12-01 12:25:23,916 base_cns_module INFO] Running [emref] module
+[2026-12-01 12:25:23,939 __init__ INFO] [emref] Running CNS Jobs n=20
+[2026-12-01 12:25:23,939 libutil INFO] Selected 4 cores to process 20 jobs, with 16 maximum available cores.
+[2026-12-01 12:25:23,939 libparallel INFO] Using 4 cores
+[2026-12-01 12:25:30,535 libparallel INFO] 20 tasks finished
+[2026-12-01 12:25:30,535 __init__ INFO] [emref] CNS jobs have finished
+[2026-12-01 12:25:30,541 base_cns_module INFO] Module [emref] finished.
+[2026-12-01 12:25:30,541 __init__ INFO] [emref] took 7 seconds
+[2026-12-01 12:25:30,554 __init__ INFO] Running [caprieval] module
+[2026-12-01 12:25:30,554 capri INFO] Found previous CNS step: 6_emref
+[2026-12-01 12:25:30,678 capri INFO] Saved scoring weights to: weights_params.json
+[2026-12-01 12:25:30,699 libutil INFO] Selected 4 cores to process 20 jobs, with 16 maximum available cores.
+[2026-12-01 12:25:30,699 libparallel INFO] Using 4 cores
+[2026-12-01 12:25:30,887 libparallel INFO] 20 tasks finished
+[2026-12-01 12:25:30,888 libcapri INFO] Rearranging cluster information into capri_clt.tsv
+[2026-12-01 12:25:30,890 __init__ INFO] Module [caprieval] finished.
+[2026-12-01 12:25:30,890 __init__ INFO] [caprieval] took 0 seconds
+[2026-12-01 12:25:30,890 cli_analyse INFO] Running haddock3-analyse on ./, modules [2, 5, 7], with top_clusters = 10
+[2026-12-01 12:25:30,896 cli_analyse INFO] Created directory: /data/run_A/analysis
+[2026-12-01 12:25:30,896 cli_analyse INFO] Reading input run directory
+[2026-12-01 12:25:30,896 cli_analyse INFO] selected steps: 2_caprieval, 5_caprieval, 7_caprieval
+[2026-12-01 12:25:30,896 cli_analyse INFO] Analysing step 2_caprieval
+[2026-12-01 12:25:30,896 cli_analyse INFO] step 2_caprieval is caprieval, files should be already available
+[2026-12-01 12:25:30,896 cli_analyse INFO] CAPRI files identified
+[2026-12-01 12:25:31,025 cli_analyse INFO] Top structures summary archive summary.tgz created!
+[2026-12-01 12:25:31,025 cli_analyse INFO] Plotting results..
+[2026-12-01 12:25:31,876 cli_analyse INFO] Analysing step 5_caprieval
+[2026-12-01 12:25:31,876 cli_analyse INFO] step 5_caprieval is caprieval, files should be already available
+[2026-12-01 12:25:31,876 cli_analyse INFO] CAPRI files identified
+[2026-12-01 12:25:32,004 cli_analyse INFO] Top structures summary archive summary.tgz created!
+[2026-12-01 12:25:32,004 cli_analyse INFO] Plotting results..
+[2026-12-01 12:25:32,498 cli_analyse INFO] Analysing step 7_caprieval
+[2026-12-01 12:25:32,498 cli_analyse INFO] step 7_caprieval is caprieval, files should be already available
+[2026-12-01 12:25:32,498 cli_analyse INFO] CAPRI files identified
+[2026-12-01 12:25:32,626 cli_analyse INFO] Top structures summary archive summary.tgz created!
+[2026-12-01 12:25:32,626 cli_analyse INFO] Plotting results..
+[2026-12-01 12:25:33,165 cli_analyse INFO] moving files to analysis folder
+[2026-12-01 12:25:33,165 cli_analyse INFO] updating paths in analysis/2_caprieval_analysis/capri_ss.tsv
+[2026-12-01 12:25:33,165 cli_analyse INFO] View the results in analysis/2_caprieval_analysis/report.html
+[2026-12-01 12:25:33,165 cli_analyse INFO] To view structures or download the structure files, in a terminal run the command: 
+>python -m http.server --directory /data/run_A
+And open the link http://0.0.0.0:8000/analysis/2_caprieval_analysis/report.html in a web browser.
+[2026-12-01 12:25:33,165 cli_analyse INFO] updating paths in analysis/5_caprieval_analysis/capri_ss.tsv
+[2026-12-01 12:25:33,165 cli_analyse INFO] View the results in analysis/5_caprieval_analysis/report.html
+[2026-12-01 12:25:33,165 cli_analyse INFO] To view structures or download the structure files, in a terminal run the command: 
+>python -m http.server --directory /data/run_A
+And open the link http://0.0.0.0:8000/analysis/5_caprieval_analysis/report.html in a web browser.
+[2026-12-01 12:25:33,165 cli_analyse INFO] updating paths in analysis/7_caprieval_analysis/capri_ss.tsv
+[2026-12-01 12:25:33,165 cli_analyse INFO] View the results in analysis/7_caprieval_analysis/report.html
+[2026-12-01 12:25:33,165 cli_analyse INFO] To view structures or download the structure files, in a terminal run the command: 
+>python -m http.server --directory /data/run_A
+And open the link http://0.0.0.0:8000/analysis/7_caprieval_analysis/report.html in a web browser.
+[2026-12-01 12:25:33,166 cli_traceback INFO] Running haddock3-traceback on ./
+[2026-12-01 12:25:33,166 cli_traceback INFO] Reading input run directory
+[2026-12-01 12:25:33,166 cli_traceback INFO] All_steps: 0_topoaa, 1_rigidbody, 2_caprieval, 3_seletop, 4_flexref, 5_caprieval, 6_emref, 7_caprieval
+[2026-12-01 12:25:33,166 cli_traceback INFO] Modules not to be analysed: 0_topoaa, 2_caprieval, 3_seletop, 5_caprieval, 7_caprieval
+[2026-12-01 12:25:33,166 cli_traceback INFO] Steps to trace back: 1_rigidbody, 4_flexref, 6_emref
+[2026-12-01 12:25:33,166 cli_traceback INFO] Created directory: /data/run_A/traceback
+[2026-12-01 12:25:33,166 cli_traceback INFO] Tracing back step 6_emref
+[2026-12-01 12:25:33,169 cli_traceback INFO] Tracing back step 4_flexref
+[2026-12-01 12:25:33,171 cli_traceback INFO] Tracing back step 1_rigidbody
+[2026-12-01 12:25:33,185 cli_traceback INFO] Output dataframe traceback/traceback.tsv created with shape (200, 8)
+[2026-12-01 12:25:33,212 clean_steps INFO] Cleaning output for '0_topoaa' using 4 cores.
+[2026-12-01 12:25:33,284 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:33,284 clean_steps INFO] Cleaning output for '1_rigidbody' using 4 cores.
+[2026-12-01 12:25:33,900 libtimer INFO] cleaning output files took 1 seconds
+[2026-12-01 12:25:33,900 clean_steps INFO] Cleaning output for '2_caprieval' using 4 cores.
+[2026-12-01 12:25:33,917 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:33,917 clean_steps INFO] Cleaning output for '3_seletop' using 4 cores.
+[2026-12-01 12:25:33,934 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:33,934 clean_steps INFO] Cleaning output for '4_flexref' using 4 cores.
+[2026-12-01 12:25:34,033 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:34,033 clean_steps INFO] Cleaning output for '5_caprieval' using 4 cores.
+[2026-12-01 12:25:34,051 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:34,051 clean_steps INFO] Cleaning output for '6_emref' using 4 cores.
+[2026-12-01 12:25:34,150 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:34,150 clean_steps INFO] Cleaning output for '7_caprieval' using 4 cores.
+[2026-12-01 12:25:34,167 libtimer INFO] cleaning output files took 0 seconds
+[2026-12-01 12:25:34,167 cli INFO] This HADDOCK3 run took: 3 minutes and 31 seconds
+[2026-12-01 12:25:34,167 greetings INFO] Your feedback matters in Haddock3! Share your experience and help us grow:
+[2026-12-01 12:25:34,167 greetings INFO] GitHub issues: https://github.com/haddocking/haddock3/issues
+[2026-12-01 12:25:34,167 greetings INFO] BioExcel feedback: https://www.bonvinlab.org/feedback
+[2026-12-01 12:25:34,167 greetings INFO] BioExcel forum: https://ask.bioexcel.eu/c/haddock/6
+[2026-12-01 12:25:34,167 greetings INFO] BioExcel survey: https://forms.gle/6Y83f4qQgLQnon9VA
+[2026-12-01 12:25:34,167 greetings INFO] Haddock3 user manual: https://www.bonvinlab.org/haddock3-user-manual/
+[2026-12-01 12:25:34,167 cli INFO] Finished at 01/12/2026 12:25:34. Adéu-siau! Até logo! Au revoir!
+212.95 s wall, 29344 KB maxRSS

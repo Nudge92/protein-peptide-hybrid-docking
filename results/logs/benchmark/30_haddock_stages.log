@@ -1,0 +1,115 @@
+==============================================================================
+CONDITION: unbound_extended
+==============================================================================
+  A1 rigid-body                      models=200  DockQ median 0.301  best 0.348  score best -36.850
+  A2 semi-flexible refinement        models=20  DockQ median 0.269  best 0.269  score best -113.413
+  A3 energy minimisation             models=20  DockQ median 0.280  best 0.280  score best -63.624
+
+  seletop selected 20 of 200 rigid-body models
+  provenance pairs: flexref 20, emref 20
+
+  SELETOP BIAS
+    selected   DockQ median 0.283  best 0.300
+    not sel.   DockQ median 0.302  best 0.348
+    best rigid-body model selected? False
+    200 models -> 21 distinct energy vectors, 4 distinct DockQ values
+    selected 20 contain 2 distinct DockQ values
+==============================================================================
+CONDITION: bound_from_1ycr
+==============================================================================
+  A1 rigid-body                      models=200  DockQ median 0.999  best 0.999  score best -57.087
+  A2 semi-flexible refinement        models=20  DockQ median 0.882  best 0.882  score best -201.494
+  A3 energy minimisation             models=20  DockQ median 0.908  best 0.908  score best -121.346
+
+  seletop selected 20 of 200 rigid-body models
+  provenance pairs: flexref 20, emref 20
+
+  SELETOP BIAS
+    selected   DockQ median 0.999  best 0.999
+    not sel.   DockQ median 0.999  best 0.999
+    best rigid-body model selected? True
+    200 models -> 21 distinct energy vectors, 2 distinct DockQ values
+    selected 20 contain 1 distinct DockQ values
+
+==============================================================================
+PAIRED CHANGE — same model, before vs after each stage
+==============================================================================
+
+--- bound_from_1ycr  (n=20 tracked models)
+  rigid -> flexref           median -0.1170  improved  0 / worsened 20 / unchanged  0  Wilcoxon p=5.312e-05
+  flexref -> emref           median +0.0260  improved 20 / worsened  0 / unchanged  0  Wilcoxon p=5.312e-05
+  rigid -> emref (total)     median -0.0910  improved  0 / worsened 20 / unchanged  0  Wilcoxon p=5.312e-05
+    flexref: too few distinct values for a correlation (distinct dScore=2, dDockQ=2)
+    emref: too few distinct values for a correlation (distinct dScore=2, dDockQ=2)
+
+--- unbound_extended  (n=20 tracked models)
+  rigid -> flexref           median -0.0140  improved  0 / worsened 20 / unchanged  0  Wilcoxon p=5.312e-05
+  flexref -> emref           median +0.0110  improved 11 / worsened  0 / unchanged  9  Wilcoxon p=0.02092
+  rigid -> emref (total)     median -0.0030  improved  0 / worsened  9 / unchanged 11  Wilcoxon p=5.312e-05
+    flexref: too few distinct values for a correlation (distinct dScore=2, dDockQ=2)
+    emref: too few distinct values for a correlation (distinct dScore=2, dDockQ=2)
+
+==============================================================================
+PER-MODEL TABLE (unbound_extended) — the fate of each selected model
+==============================================================================
+       rigidbody  rigid_dockq  flex_dockq  em_dockq  d_dockq_flex  d_dockq_em  rigid_score  flex_score  em_score verdict_flex verdict_em
+rigidbody_63.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_64.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_65.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_58.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_66.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_61.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_60.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_59.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_62.pdb        0.300       0.221      0.22        -0.079      -0.001      -31.757    -113.413   -63.624     worsened  unchanged
+rigidbody_89.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_88.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_87.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_90.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_97.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_95.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_96.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_92.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_93.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_91.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+rigidbody_94.pdb        0.283       0.269      0.28        -0.014       0.011      -36.850     -58.828   -52.329     worsened   improved
+
+==============================================================================
+ADDENDUM — stage scores are not comparable; re-scoring under common weights
+==============================================================================
+
+  (a) verify the score formula per stage
+      1_rigidbody  n=400  max|recomputed - published| = 0.0011  -> MATCHES
+      4_flexref    n= 40  max|recomputed - published| = 0.0007  -> MATCHES
+      6_emref      n= 40  max|recomputed - published| = 0.0011  -> MATCHES
+
+  (b) re-score each stage's structures under ALL three weight sets
+       condition       stage   n  published_score_median  score_under_1_rigidbody_median  score_under_4_flexref_median  score_under_6_emref_median
+unbound_extended 1_rigidbody 200                 -29.976                         -29.977                       -18.693                      -4.573
+ bound_from_1ycr 1_rigidbody 200                 -56.633                         -56.633                      -120.180                    -100.429
+unbound_extended   4_flexref  20                 -58.828                         -44.085                       -58.828                     -43.222
+ bound_from_1ycr   4_flexref  20                -201.494                        -157.275                      -201.493                    -102.659
+unbound_extended     6_emref  20                 -52.329                         -62.167                       -79.732                     -52.329
+ bound_from_1ycr     6_emref  20                -121.346                        -284.131                      -325.822                    -121.346
+
+  (c) the tracked groups, re-scored under the FLEXREF weight set only
+
+    --- unbound_extended
+      A1 rigid-body                      common-weight score: median   -18.693  best   -21.023   (published median   -29.976)
+      A2 semi-flexible refinement        common-weight score: median   -58.828  best  -113.413   (published median   -58.828)
+      A3 energy minimisation             common-weight score: median   -79.732  best  -190.008   (published median   -52.329)
+
+    --- bound_from_1ycr
+      A1 rigid-body                      common-weight score: median  -120.180  best  -120.633   (published median   -56.633)
+      A2 semi-flexible refinement        common-weight score: median  -201.493  best  -201.493   (published median  -201.494)
+      A3 energy minimisation             common-weight score: median  -325.822  best  -325.822   (published median  -121.346)
+
+  (d) restraint energy (AIR) is what refinement actually drove down
+    --- unbound_extended
+      A1 rigid-body                      AIR median   363.240   vdw  -24.612   elec    -2.418   desolv -19.846
+      A2 semi-flexible refinement        AIR median    26.876   vdw  -17.335   elec   -11.543   desolv -26.266
+      A3 energy minimisation             AIR median    22.423   vdw  -19.781   elec   -26.018   desolv -29.587
+    --- bound_from_1ycr
+      A1 rigid-body                      AIR median    47.897   vdw  -68.544   elec    -6.481   desolv -35.379
+      A2 semi-flexible refinement        AIR median    11.494   vdw  -45.710   elec  -105.862   desolv -36.926
+      A3 energy minimisation             AIR median    10.068   vdw  -43.028   elec  -237.330   desolv -31.859

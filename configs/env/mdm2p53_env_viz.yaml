@@ -1,0 +1,13 @@
+# viz — figure 생성. PyMOL 은 수치 스택과 충돌이 잦아 따로 둔다.
+#
+# ChimeraX 는 conda 에 없다(UCSF 배포판). scripts/setup_external.sh 참고.
+# figure 는 손으로 만들지 않는다 — 스크립트 실행으로 재생성돼야 한다.
+name: mdm2p53-viz
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - pymol-open-source
+  - matplotlib
+  - numpy<2
+  - pandas
+  - pyyaml

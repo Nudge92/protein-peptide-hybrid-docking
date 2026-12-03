@@ -1,0 +1,4 @@
+scale,n,rho_iptm,rho_interface_plddt,delta_rho,delta_ci95_low,delta_ci95_high,auc80_iptm,auc80_iplddt,verdict
+in-house,73,0.739,0.791,0.052,-0.068,0.178,0.862,0.91,구분 안 됨 (CI 가 0 포함)
+official,73,0.762,0.798,0.036,-0.086,0.161,0.884,0.913,구분 안 됨 (CI 가 0 포함)
+capri_peptide,72,0.71,0.775,0.065,-0.068,0.194,0.895,0.926,구분 안 됨 (CI 가 0 포함)

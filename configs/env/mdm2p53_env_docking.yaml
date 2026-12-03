@@ -1,0 +1,17 @@
+# docking — P2. Vina + 포맷 배관. gnina 는 여기 없다(바이너리/컨테이너 경로).
+#
+# 분리 이유: vina 바이너리는 시스템 라이브러리에 민감하고, ML 스테이지의 torch 와
+# 같은 env 에 두면 재현 조건이 섞인다. 도킹 결과는 도구 버전이 바뀌면 무효이므로
+# cache.inputs_hash 가 vina --version 을 키에 넣는다.
+name: mdm2p53-docking
+channels: [conda-forge]
+dependencies:
+  - python=3.11
+  - autodock-vina
+  - openbabel>=3.1
+  - rdkit>=2024.03       # 대칭 보정 RMSD (GetBestRMS), 파마코포어
+  - numpy<2
+  - pandas
+  - scipy
+  - pyyaml
+  - jsonschema>=4.18

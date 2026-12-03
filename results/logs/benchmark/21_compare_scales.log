@@ -1,0 +1,62 @@
+==============================================================================
+1. SCORING COVERAGE
+==============================================================================
+                   scale          column  n_scored  n_missing                   missing_ids
+      in-house (CA, 5 A)   inhouse_dockq        79          2                     8r7s 9pg4
+    official DockQ 2.1.3  official_dockq        78          3                6b5q 8r7s 9pg4
+official --capri_peptide capri_pep_dockq        75          6 3ov1 5wxh 6b5q 8r7s 9grf 9pg4
+
+==============================================================================
+2. AGREEMENT BETWEEN SCALES (pairs scored on both)
+==============================================================================
+                 scale_a              scale_b  n  spearman  pearson  median_diff_b_minus_a  mean_diff  sd_diff  max_abs_diff max_abs_diff_id  loa_lower  loa_upper
+      in-house (CA, 5 A) official DockQ 2.1.3 78    0.9721   0.9892                 0.0043     0.0182   0.0460        0.1951            3s8n    -0.0720     0.1084
+official --capri_peptide   in-house (CA, 5 A) 75    0.9488   0.9845                 0.0193     0.0143   0.0539        0.2376            3s8l    -0.0914     0.1200
+official --capri_peptide official DockQ 2.1.3 75    0.9400   0.9855                 0.0260     0.0318   0.0522        0.3350            8jug    -0.0706     0.1342
+
+==============================================================================
+3. CAPRI CLASS CHANGES (the thing that actually matters for a benchmark)
+==============================================================================
+    3ov1   set49       in-house 0.799 (medium) -> official DockQ 2.1.3 0.926 (high)
+    3s8l   set49       in-house 0.691 (medium) -> official DockQ 2.1.3 0.867 (high)
+    3s8n   set49       in-house 0.682 (medium) -> official DockQ 2.1.3 0.877 (high)
+    4e67   set49       in-house 0.721 (medium) -> official DockQ 2.1.3 0.845 (high)
+    4h75   set49       in-house 0.811 (high) -> official DockQ 2.1.3 0.795 (medium)
+    5epl   set49       in-house 0.444 (acceptable) -> official DockQ 2.1.3 0.522 (medium)
+    36ou   postcutoff  in-house 0.753 (medium) -> official DockQ 2.1.3 0.831 (high)
+    8s6a   postcutoff  in-house 0.211 (incorrect) -> official DockQ 2.1.3 0.230 (acceptable)
+    8sii   postcutoff  in-house 0.476 (acceptable) -> official DockQ 2.1.3 0.519 (medium)
+
+    3ove   set49       in-house 0.530 (medium) -> official --capri_peptide 0.418 (acceptable)
+    3s8l   set49       in-house 0.691 (medium) -> official --capri_peptide 0.929 (high)
+    3s8n   set49       in-house 0.682 (medium) -> official --capri_peptide 0.865 (high)
+    4e67   set49       in-house 0.721 (medium) -> official --capri_peptide 0.835 (high)
+    4h75   set49       in-house 0.811 (high) -> official --capri_peptide 0.773 (medium)
+    4x3k   set49       in-house 0.767 (medium) -> official --capri_peptide 0.823 (high)
+    8ebk   postcutoff  in-house 0.612 (medium) -> official --capri_peptide 0.488 (acceptable)
+    8jug   postcutoff  in-house 0.575 (medium) -> official --capri_peptide 0.410 (acceptable)
+    9mxd   postcutoff  in-house 0.820 (high) -> official --capri_peptide 0.780 (medium)
+
+                   scale  n  n_class_changed  pct_changed
+    official DockQ 2.1.3 78                9         11.5
+official --capri_peptide 75                9         12.0
+
+==============================================================================
+4. PUBLISHED CONCLUSIONS RE-DERIVED ON EACH SCALE
+   (peptide_pipeline filters F1/F2/F3 + receptor-cluster medians, its own code)
+==============================================================================
+
+A. 학습창 안(set49) vs 밖(post-cutoff), 길이 맞춤 3-9 aa, 묶음 단위
+                   scale  set49_clusters  set49_median set49_high  postcutoff_clusters  postcutoff_median postcutoff_high  diff_median  ci95_low  ci95_high  mwu_p verdict
+      in-house (CA, 5 A)              22         0.911      16/22                   13              0.878            8/13        0.033    -0.066      0.376 0.1565  구분 안 됨
+    official DockQ 2.1.3              22         0.910      16/22                   13              0.878            9/13        0.032    -0.072      0.201 0.2255  구분 안 됨
+official --capri_peptide              22         0.900      16/22                   13              0.850            8/13        0.050    -0.028      0.484 0.0422  구분 안 됨
+
+B. 공폴딩 vs 도킹 — 같은 분자 짝지은 검정 (도킹은 in-house 눈금만 존재)
+                   scale        set  n_paired  cofolding_median  docking_median  cofolding_wins   wilcoxon_p
+      in-house (CA, 5 A)      set49        44            0.9469          0.2403              42 3.490000e-11
+      in-house (CA, 5 A) postcutoff        25            0.6119          0.0913              22 9.550000e-05
+    official DockQ 2.1.3      set49        44            0.9475          0.2403              42 2.350000e-11
+    official DockQ 2.1.3 postcutoff        25            0.7450          0.0913              22 1.010000e-05
+official --capri_peptide      set49        43            0.9310          0.2414              41 8.440000e-11
+official --capri_peptide postcutoff        24            0.6095          0.0950              20 4.420000e-05

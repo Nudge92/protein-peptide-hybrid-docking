@@ -1,0 +1,25 @@
+set,method,scale,n_scored,threshold,band,n_success,success_rate
+postcutoff,Boltz-2 co-folding,official --capri_peptide,29,0.23,acceptable or better,22,0.7586
+postcutoff,Boltz-2 co-folding,official --capri_peptide,29,0.49,medium or better,16,0.5517
+postcutoff,Boltz-2 co-folding,official --capri_peptide,29,0.8,high,12,0.4138
+postcutoff,Boltz-2 co-folding,official DockQ 2.1.3,30,0.23,acceptable or better,24,0.8
+postcutoff,Boltz-2 co-folding,official DockQ 2.1.3,30,0.49,medium or better,19,0.6333
+postcutoff,Boltz-2 co-folding,official DockQ 2.1.3,30,0.8,high,14,0.4667
+postcutoff,smina docking (blind),in-house,26,0.23,acceptable or better,10,0.3846
+postcutoff,smina docking (blind),in-house,26,0.49,medium or better,1,0.0385
+postcutoff,smina docking (blind),in-house,26,0.8,high,0,0.0
+set49,Boltz-2 co-folding,in-house,49,0.23,acceptable or better,45,0.9184
+set49,Boltz-2 co-folding,in-house,49,0.49,medium or better,41,0.8367
+set49,Boltz-2 co-folding,in-house,49,0.8,high,32,0.6531
+set49,Boltz-2 co-folding,official --capri_peptide,46,0.23,acceptable or better,44,0.9565
+set49,Boltz-2 co-folding,official --capri_peptide,46,0.49,medium or better,39,0.8478
+set49,Boltz-2 co-folding,official --capri_peptide,46,0.8,high,35,0.7609
+set49,Boltz-2 co-folding,official DockQ 2.1.3,48,0.23,acceptable or better,45,0.9375
+set49,Boltz-2 co-folding,official DockQ 2.1.3,48,0.49,medium or better,42,0.875
+set49,Boltz-2 co-folding,official DockQ 2.1.3,48,0.8,high,35,0.7292
+set49,smina docking (blind),in-house,44,0.23,acceptable or better,23,0.5227
+set49,smina docking (blind),in-house,44,0.49,medium or better,9,0.2045
+set49,smina docking (blind),in-house,44,0.8,high,1,0.0227
+set49,smina docking (site given),in-house,44,0.23,acceptable or better,37,0.8409
+set49,smina docking (site given),in-house,44,0.49,medium or better,13,0.2955
+set49,smina docking (site given),in-house,44,0.8,high,6,0.1364

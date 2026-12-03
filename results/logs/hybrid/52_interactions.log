@@ -1,0 +1,15 @@
+  mdm2p53  reference  sha af602b4edc34  interactions 22
+  mdm2p53  B_boltz2  crystal 22  predicted 12  recovered 11  recall 0.5
+  mdm2p53  C1        crystal 22  predicted 16  recovered 13  recall 0.591
+  mdm2p53  C2b       crystal 22  predicted 21  recovered 15  recall 0.682
+  36ou     reference  sha 796fe0ac552d  interactions 14
+  36ou     B_boltz2  crystal 14  predicted 14  recovered  9  recall 0.643
+  36ou     C1        crystal 14  predicted 18  recovered  9  recall 0.643
+  36ou     C2b       crystal 14  predicted 23  recovered 10  recall 0.714
+  8kdx     reference  sha 38ba701cb6f2  interactions 8
+  8kdx     B_boltz2  crystal  8  predicted 11  recovered  5  recall 0.625
+  8kdx     C1        crystal  8  predicted  9  recovered  5  recall 0.625
+  8kdx     C2b       crystal  8  predicted 14  recovered  3  recall 0.375
+
+PLIP input sha256 vs raw_results/50_figure_structures.csv
+  [OK] every PLIP input is the file the index names

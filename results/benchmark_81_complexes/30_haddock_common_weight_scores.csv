@@ -1,0 +1,7 @@
+condition,stage,n,published_score_median,score_under_1_rigidbody_median,score_under_4_flexref_median,score_under_6_emref_median
+unbound_extended,1_rigidbody,200,-29.976,-29.977,-18.693,-4.573
+bound_from_1ycr,1_rigidbody,200,-56.633,-56.633,-120.18,-100.429
+unbound_extended,4_flexref,20,-58.828,-44.085,-58.828,-43.222
+bound_from_1ycr,4_flexref,20,-201.494,-157.275,-201.493,-102.659
+unbound_extended,6_emref,20,-52.329,-62.167,-79.732,-52.329
+bound_from_1ycr,6_emref,20,-121.346,-284.131,-325.822,-121.346

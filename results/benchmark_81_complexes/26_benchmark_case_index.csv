@@ -1,0 +1,6 @@
+pdb_id,kind,why,rec_chain,pep_chain,official_dockq,capri_pep_dockq,capri,pep_len,pep_seq,receptor,partner,crystal,predicted,receptor_super_rmsd,receptor_super_atoms
+36ou,success,PDZ domain (PSD-95) + CRIPT peptide,A,B,0.831,0.731,high,9,TKNYKQTSV,Disks large homolog 4,Cysteine-rich PDZ-binding protein,36ou_crystal.pdb,36ou_predicted.pdb,0.249,690
+8vjp,success,"Mcl-1 + stapled BH3 alpha-helix, 15 aa",A,B,0.911,0.91,high,15,XAIAEQLRAIGDAFX,Induced myeloid leukemia cell differentiation protein Mcl-1,Histidine-covalent stapled alpha-helical peptide,8vjp_crystal.pdb,8vjp_predicted.pdb,0.404,939
+7yaa,partial,Bcl-xL + cp3 BH3-like peptide — a BH3 case that did NOT work,A,B,0.314,0.266,acceptable,10,PIRYPWDVEC,Bcl-2-like protein 1,cp3 peptide,7yaa_crystal.pdb,7yaa_predicted.pdb,1.155,779
+24sq,failure,"HRas + AP6296, 12 aa with 5 non-standard residues",A,I,0.061,0.052,incorrect,12,LIGGXGXPXAXX,"GTPase HRas, N-terminally processed",AP6296,24sq_crystal.pdb,24sq_predicted.pdb,0.294,892
+7z8o,failure,Spike S1 + stapled peptide — lowest DockQ in the set,A,B,0.012,0.013,incorrect,14,XCPYVAGXATCLXC,Spike protein S1,Stapled peptide,7z8o_crystal.pdb,7z8o_predicted.pdb,0.443,1184

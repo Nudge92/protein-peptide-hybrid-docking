@@ -1,0 +1,13 @@
+structure,rmsd,n
+bound_from_1ycr_group1_A1_rigid,0.001,705
+bound_from_1ycr_group1_A2_flexref,0.7,676
+bound_from_1ycr_group1_A3_emref,0.68,637
+bound_from_1ycr_group2_A1_rigid,0.001,705
+bound_from_1ycr_group2_A2_flexref,0.309,573
+bound_from_1ycr_group2_A3_emref,0.555,626
+unbound_extended_group1_A1_rigid,0.001,705
+unbound_extended_group1_A2_flexref,0.669,605
+unbound_extended_group1_A3_emref,0.877,666
+unbound_extended_group2_A1_rigid,0.001,705
+unbound_extended_group2_A2_flexref,0.413,680
+unbound_extended_group2_A3_emref,0.519,647

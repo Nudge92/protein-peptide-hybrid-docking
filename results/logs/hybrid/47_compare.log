@@ -1,0 +1,87 @@
+==============================================================================
+1. MODEL COUNTS
+==============================================================================
+
+Method A (HADDOCK3), per stage:
+                     size  median    max
+target  stage                           
+36ou    1_rigidbody   200   0.281  0.401
+        4_flexref      20   0.269  0.296
+        6_emref        20   0.273  0.295
+8kdx    1_rigidbody   200   0.152  0.344
+        4_flexref      20   0.168  0.281
+        6_emref        20   0.178  0.299
+mdm2p53 1_rigidbody   200   0.301  0.348
+        4_flexref      20   0.269  0.269
+        6_emref        20   0.280  0.280
+
+Method B (Boltz-2):
+         size  median    max
+target                      
+36ou       15   0.834  0.844
+8kdx       15   0.177  0.650
+mdm2p53    15   0.672  0.835
+
+Method C (hybrid):
+                size  median    max
+target  method                     
+36ou    C_C1      15   0.814  0.827
+        C_C2b     15   0.807  0.844
+8kdx    C_C1      15   0.177  0.680
+        C_C2b     15   0.176  0.692
+mdm2p53 C_C1      15   0.645  0.824
+        C_C2b     15   0.649  0.810
+
+==============================================================================
+2. HEADLINE TABLE — top-ranked (usable) vs best-of-N (ORACLE)
+==============================================================================
+ target           method  n_models      selector  top_ranked_dockq  best_of_n_dockq_ORACLE  median_dockq top_ranked_capri best_of_n_capri
+mdm2p53 A_haddock3_final        20 HADDOCK score             0.220                   0.280         0.280        incorrect      acceptable
+mdm2p53 A_haddock3_rigid       200 HADDOCK score             0.283                   0.348         0.301       acceptable      acceptable
+mdm2p53         B_boltz2        15          ipTM             0.676                   0.835         0.672           medium            high
+mdm2p53             C_C1        15 HADDOCK score             0.619                   0.824         0.645           medium            high
+mdm2p53            C_C2b        15 HADDOCK score             0.810                   0.810         0.649             high            high
+   36ou A_haddock3_final        20 HADDOCK score             0.244                   0.295         0.273       acceptable      acceptable
+   36ou A_haddock3_rigid       200 HADDOCK score             0.257                   0.401         0.281       acceptable      acceptable
+   36ou         B_boltz2        15          ipTM             0.834                   0.844         0.834             high            high
+   36ou             C_C1        15 HADDOCK score             0.827                   0.827         0.814             high            high
+   36ou            C_C2b        15 HADDOCK score             0.810                   0.844         0.807             high            high
+   8kdx A_haddock3_final        20 HADDOCK score             0.180                   0.299         0.177        incorrect      acceptable
+   8kdx A_haddock3_rigid       200 HADDOCK score             0.244                   0.344         0.152       acceptable      acceptable
+   8kdx         B_boltz2        15          ipTM             0.176                   0.650         0.177        incorrect          medium
+   8kdx             C_C1        15 HADDOCK score             0.680                   0.680         0.177           medium          medium
+   8kdx            C_C2b        15 HADDOCK score             0.692                   0.692         0.176           medium          medium
+
+★ best_of_n_dockq_ORACLE needs the answer key to choose. It is NOT achievable
+  in a real prediction. Compare methods on top_ranked_dockq.
+
+==============================================================================
+3. PAIRED — the SAME Boltz-2 model, before vs after hybrid refinement
+==============================================================================
+ target   arm  n  median_before  median_after  median_delta  n_improved  n_worsened  n_unchanged  wilcoxon_p
+   36ou  C_C1 15          0.834         0.814        -0.018           0          13            2    0.000650
+   36ou C_C2b 15          0.834         0.807        -0.029           0          14            1    0.000803
+   8kdx  C_C1 15          0.177         0.177         0.000           1           1           13    0.566000
+   8kdx C_C2b 15          0.177         0.176        -0.002           4           2            9    0.614000
+mdm2p53  C_C1 15          0.672         0.645        -0.024           0          14            1    0.000803
+mdm2p53 C_C2b 15          0.672         0.649        -0.018           1          12            2    0.000854
+
+  per-model rows: 90
+  written to raw_results/48_paired_hybrid_per_model.csv
+
+==============================================================================
+4. SELECTOR QUALITY - can each method's own score find its best model?
+==============================================================================
+ target   method      selector  n  picked_dockq  best_dockq  rank_of_best  loss_vs_best
+mdm2p53 B_boltz2          ipTM 15         0.676       0.835            15         0.159
+mdm2p53     C_C1 HADDOCK score 15         0.619       0.824             2         0.205
+mdm2p53    C_C2b HADDOCK score 15         0.810       0.810             1         0.000
+   36ou B_boltz2          ipTM 15         0.834       0.844             4         0.010
+   36ou     C_C1 HADDOCK score 15         0.827       0.827             1         0.000
+   36ou    C_C2b HADDOCK score 15         0.810       0.844            14         0.034
+   8kdx B_boltz2          ipTM 15         0.176       0.650            13         0.474
+   8kdx     C_C1 HADDOCK score 15         0.680       0.680             1         0.000
+   8kdx    C_C2b HADDOCK score 15         0.692       0.692             1         0.000
+
+  rank_of_best = where each method's OWN score places the model that is
+  actually best. 1 is perfect; n is the worst possible.
