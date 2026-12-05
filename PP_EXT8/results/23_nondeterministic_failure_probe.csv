@@ -1,0 +1,23 @@
+field,value,evidence
+question,did the single C2b failure depend on the input?,NO
+failed_item,1pq1 / C2b / seed20261128_d6d5f345_1pq1_model_3,"flexref produced 0/1 output, tolerance 5% -> run aborted"
+haddock_message,libutil ERROR,100.00% of output was not generated for this module and tolerance was set to 5.00%
+cns_stdout_recoverable,no,haddock3 deletes the per-model CNS stdout on failure; the exact CNS message is gone
+retry_protocol,"same 4 input files, same cfg + clean=false debug=true",run_dir work/_debug_1pq1_C2b_model3/run_C2b_debug
+input_md5_receptor,9561916a88ee961bcba75430fb20e1ab,identical in failed run and retry
+input_md5_peptide,cf2206cbcb132a64c89ccff344585d4c,identical in failed run and retry
+input_md5_reference,b716736908715b4a30539487c681836f,identical in failed run and retry
+input_md5_ambig_tbl,3786f393d14c20a102fc0dd4c0a36884,identical in failed run and retry
+flexref_iniseed,917,identical in failed run and retry (1_flexref/params.cfg)
+retry_outcome,SUCCEEDED,"flexref 1/1, emref 1/1, caprieval 1 row"
+verdict,non-deterministic failure below the seed level,identical inputs + identical iniseed gave abort once and success once; the failure is NOT input-dependent
+retry_haddock_score,-197.537,from 3_caprieval/capri_ss.tsv
+retry_caprieval_irmsd,1.089,from 3_caprieval/capri_ss.tsv
+retry_caprieval_fnat,0.939,from 3_caprieval/capri_ss.tsv
+retry_official_dockq,0.853,"DockQ 2.1.3 --mapping AB:AB, same binary as every other model"
+control_was_a_bad_model_hidden,YES it was the worst of the 15,retry DockQ 0.853 < min of the surviving 14 (0.911); range 0.911-0.932
+control_does_headline_change,NO,"retry score -197.537 would rank 3rd of 15, not 1st -> top-ranked pick stays 0.911"
+control_does_best_of_n_change,NO,oracle best stays 0.932 (> 0.853)
+effect_on_mean,mean would fall 0.9194 -> 0.9150,reported so the 14/15 denominator is not read as a clean sample
+how_retry_is_used,"DIAGNOSIS ONLY, not backfilled",the retry is a different stochastic realisation; headline CSVs keep n=14 for 1pq1 C2b
+side_observation,score does not track DockQ,the retry is the DockQ-worst of 15 yet the 3rd-best by HADDOCK score

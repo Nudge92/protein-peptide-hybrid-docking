@@ -16,6 +16,16 @@ and measures what the chain is actually good for.
 > good model where the AI's own confidence could not. On Fyn SH3–tau, confidence picked
 > a model scoring DockQ **0.176**; the physics score picked **0.692** — out of the same
 > 15 models.
+>
+> **Extended to 7 targets, the win count stays at 2 — only the denominator grows, and
+> the two wins are not arbitrary: in both, AI co-folding had failed.** On the five
+> targets where co-folding already scored DockQ ≥ 0.83, the hybrid cost accuracy
+> **every time** — median over those five targets −0.019 (the median over all seven is
+> −0.016, dragged up by the two rescues). A hybrid is a safety net, not an upgrade.
+> Measured in [`PP_EXT8/`](PP_EXT8/) — 444 models, one official DockQ 2.1.3 scale, plus
+> a rescoring-only arm (**C0**) whose coordinate change is a measured 0.0000 Å on 45
+> of 60 models — the exception, 1QJB, carries a phosphoserine that forces a topology
+> rebuild (0.27–0.39 Å), and is reported as a limitation rather than smoothed over.
 
 **No model was trained here.** Boltz-2 and HADDOCK3 are existing programs. What was
 built is the pipeline between them, the restraint generator, the scoring and curation
@@ -407,9 +417,14 @@ the corrected structures — is in [`docs/VERIFICATION.md`](docs/VERIFICATION.md
 - **Structure generation and model selection are separate results.** Co-folding won on
   generation; physics won on selection. Neither statement transfers to the other.
 - **The hybrid is not better everywhere.** It lost on 36OU, and its selector failed there
-  (14/15). The headline is 2 of 3, not 3 of 3.
-- **n = 3 targets for the hybrid.** Three cases, no repeat runs with different seeds.
-  (Re-running the *same* seed is bit-identical — that is reproducibility, not replication.)
+  (14/15). The headline is 2 of 3, not 3 of 3 — and on 7 targets it is 2 of 7
+  ([`PP_EXT8/`](PP_EXT8/)), with both wins on targets where co-folding had failed.
+- **n = 3 targets in this directory; 7 once the extension is counted.** Still no repeat
+  runs with different seeds here. (Re-running the *same* seed is bit-identical — that is
+  reproducibility, not replication.) The extension adds 4 targets, a CPU↔GPU paired
+  control, and BH-corrected pairwise tests — but **all 4 of its new targets were
+  released 1999–2003, inside Boltz-2's training window**, so their 0.93–0.98 co-folding
+  scores cannot be read as general performance either.
 - **The three methods got different inputs.** Method A received the crystal binding site.
   "Fair comparison" is not a phrase that applies.
 - **DockQ is a geometry score, not an affinity.** Nothing here predicts binding strength.
@@ -570,8 +585,17 @@ protein-peptide-hybrid-docking/
 ├── results/        all result CSVs, long-format graph data, run logs
 ├── structures/     reference / predicted / refined PDBs (sha256-indexed)
 ├── figures/        6 performance figures + 12 structure images
-└── docs/           research reports (KR), code provenance, path inventory, verification
+├── docs/           research reports (KR), code provenance, path inventory, verification
+└── PP_EXT8/        validation extended 3 → 7 targets: its own scripts/results/figures/docs
 ```
+
+**The validation extension** — [`PP_EXT8/`](PP_EXT8/) re-runs this comparison on 4 more
+targets and rescores all **444** models — every arm, not just the hybrid — on a single
+official DockQ 2.1.3 scale, adding a rescoring-only arm (**C0**, coordinate change
+0.0000 Å on 45 of its 60 models), a CPU↔GPU paired control, and BH-corrected
+pairwise tests. It reuses the pipelines above; nothing
+new was trained. English summary:
+[`PP_EXT8/docs/README_CORE_RESULTS_EN.md`](PP_EXT8/docs/README_CORE_RESULTS_EN.md).
 
 **What was built here, and what was not** —
 [`docs/CODE_PROVENANCE.md`](docs/CODE_PROVENANCE.md) draws the line file by file:

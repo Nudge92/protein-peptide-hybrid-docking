@@ -1,0 +1,4 @@
+stage,file,sep_present,sep_heavy_atoms,phosphate_atoms,note
+boltz2_prediction,work/boltz/1qjb_seed20261128/out/boltz_results_1qjb/predictions/1qjb/1qjb_model_0.cif,yes,10,4,mmCIF output of Method B seed 20261128 model 0
+complex_pdb_for_C0,work/sep_probe/complex.pdb,yes,10,4,single-file complex built by scripts/06_cif_to_complex_pdb.py
+after_haddock3_topoaa,work/sep_probe/run_T/0_topoaa/complex_haddock.pdb,yes,10,4,CNS topology built without error; '[topoaa] No unknown atoms found'

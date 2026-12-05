@@ -1,0 +1,5 @@
+comparison,n_models,mean_abs_delta_dockq,max_abs_delta_dockq,mean_pose_rmsd_A,max_pose_rmsd_A,bit_identical_models
+"GPU run1 vs GPU run2 (same seed, same accelerator)",5,0.0,0.0,0.0,0.0,5/5
+"CPU run1 vs CPU run2 (same seed, same accelerator)",5,0.0,0.0,0.0,0.0,5/5
+"GPU      vs CPU      (same seed, DIFFERENT accel.)",5,0.0486,0.064,1.0766,1.1503,0/5
+"CPU run1 vs CPU run2, target 1QJB, ACROSS A REBOOT (same seed)",5,0.0,0.0,0.0,0.0,5/5

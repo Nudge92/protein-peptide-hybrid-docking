@@ -1,0 +1,17 @@
+scope,metric,target,n,spearman_rho,p_value,dockq_range
+within_complex,iptm,1d4t,15,-0.2116,0.44903,0.017
+within_complex,iptm,1evh,15,-0.1995,0.47602,0.037
+within_complex,iptm,1pq1,15,0.1521,0.58852,0.031
+within_complex,iptm,1qjb,15,0.4307,0.10897,0.056
+within_complex,iptm,36ou,15,0.7415,0.00156,0.023
+within_complex,iptm,8kdx,15,-0.5488,0.03411,0.475
+within_complex,iptm,mdm2p53,15,0.0054,0.98487,0.217
+between_complex,iptm,ALL,7,0.7143,0.07134,0.804
+within_complex,complex_iplddt,1d4t,15,-0.3508,0.19979,0.017
+within_complex,complex_iplddt,1evh,15,0.0126,0.96451,0.037
+within_complex,complex_iplddt,1pq1,15,0.0483,0.86427,0.031
+within_complex,complex_iplddt,1qjb,15,0.7435,0.00149,0.056
+within_complex,complex_iplddt,36ou,15,-0.4327,0.10721,0.023
+within_complex,complex_iplddt,8kdx,15,-0.6167,0.01433,0.475
+within_complex,complex_iplddt,mdm2p53,15,-0.3735,0.17022,0.217
+between_complex,complex_iplddt,ALL,7,0.6429,0.11939,0.804

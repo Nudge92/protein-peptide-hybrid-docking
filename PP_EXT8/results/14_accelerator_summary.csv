@@ -1,0 +1,4 @@
+target,n_paired_models,mean_abs_delta_dockq,median_abs_delta_dockq,max_abs_delta_dockq,spearman_dockq_gpu_vs_cpu,mean_relative_pose_rmsd_A,max_relative_pose_rmsd_A,top_pick_gpu,top_pick_cpu,top_pick_same_model,dockq_of_gpu_pick_scored_on_gpu,dockq_of_cpu_pick_scored_on_cpu,delta_reported_topranked_dockq
+1d4t,15,0.0546,0.056,0.093,-0.1685,1.114,1.5126,seed20261128|m1,seed20261129|m0,False,0.98,0.941,0.039
+1evh,15,0.0198,0.016,0.054,-0.0477,1.0474,1.8571,seed20261130|m0,seed20261128|m1,False,0.947,0.943,0.004
+1pq1,15,0.06,0.06,0.095,0.0483,3.7359,7.0586,seed20261128|m0,seed20261128|m0,True,0.94,0.928,0.012

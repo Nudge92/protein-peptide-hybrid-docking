@@ -1,0 +1,19 @@
+item,value,how_measured
+incident_date,2026-12-05,build run while creating the patched CNS copy
+original_tree,/home/nudge/Project/elix/mdm2p53/external/cns_v1.3_r9,
+files_touched_total,142,find -newermt
+object_files_o,134,find -newermt -name '*.o'
+executables,1,find -newermt -name '*.exe'
+utility_binaries,6,find -newermt -path '*utils*'
+source_files_modified,0,find -newermt restricted to .f/.inc/.c/.h
+original_MAXCP_after,8000,grep source/param.inc in the ORIGINAL tree
+patched_copy_MAXCP,MAXCP=80000; MAXCB=30000; MAXCI=30000,grep source/param.inc in PP_EXT8/external copy
+binary_before,cns_solve-2611282242.exe,name recorded in the existing study's logs
+binary_after,cns_solve-2612050754.exe,find -name cns_solve-*.exe in intel-x86_64bit-linux/source
+original_binary_recoverable,no,no copy exists anywhere on disk; external/ is untracked by git
+git_tracked,no,external/ is not tracked in the elix repository
+original_tree_still_MAXCP_limited,yes,behavioural test 2026-12-05: ran the C0 config with the ORIGINAL tree's CNS; emscoring_1.out.gz contains '%PARRDR error encountered: exceeded MAXCP (PARAM) parameter' -> the rebuilt binary was compiled from the unmodified original source
+two_builds_byte_identical,no,"15053 of 3236080 bytes differ (cmp -l) -> the original-tree build and the patched build are different programs, consistent with different MAXCP"
+functional_equivalence_check,C1 re-run reproduced DockQ 0.177 / score -69.297 / iRMSD 8.574 / fnat 0.278 / LRMSD 15.889; all diffs 0.000000 vs the 2026-12-01 recorded values,re-ran the existing study's C1 job on the same input with the rebuilt binary
+evidence_log,logs/91_stock_cns_c0_test.log,haddock3 log of the behavioural test
+evidence_cns_out,work/c0_stockcns_test/run_C0/1_emscoring/emscoring_1.out.gz,CNS output holding the MAXCP error

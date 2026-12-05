@@ -1,0 +1,302 @@
+study,target,arm,accelerator,seed,n_models,wall_s,peak_mem_mib,peak_mem_kind,host_rss_mib,gpu_vram_mib_whole_device,wall_s_scope,wall_s_per_model
+new,1d4t,B,cpu,20261128,5,99.8,5530.4,host RAM (RSS),5530.4,,one seed of n_models models,19.96
+new,1d4t,B,cpu,20261129,5,102.9,5471.4,host RAM (RSS),5471.4,,one seed of n_models models,20.58
+new,1d4t,B,cpu,20261130,5,107.1,5698.2,host RAM (RSS),5698.2,,one seed of n_models models,21.42
+new,1qjb,B,cpu,20261128,5,554.1,9874.2,host RAM (RSS),9874.2,4958.0,one seed of n_models models,110.82
+new,1qjb,B,cpu,20261129,5,384.9,9514.7,host RAM (RSS),9514.7,678.0,one seed of n_models models,76.98
+new,1qjb,B,cpu,20261130,5,392.0,10411.1,host RAM (RSS),10411.1,590.0,one seed of n_models models,78.4
+new,1evh,B,cpu,20261128,5,143.9,5120.0,host RAM (RSS),5120.0,,one seed of n_models models,28.78
+new,1evh,B,cpu,20261129,5,97.7,4693.7,host RAM (RSS),4693.7,,one seed of n_models models,19.54
+new,1evh,B,cpu,20261130,5,99.2,5136.0,host RAM (RSS),5136.0,,one seed of n_models models,19.84
+new,1pq1,B,cpu,20261128,5,283.0,6293.9,host RAM (RSS),6293.9,,one seed of n_models models,56.6
+new,1pq1,B,cpu,20261129,5,328.3,6311.8,host RAM (RSS),6311.8,,one seed of n_models models,65.66
+new,1pq1,B,cpu,20261130,5,342.3,6357.6,host RAM (RSS),6357.6,,one seed of n_models models,68.46
+new,1qjb,B,cpu,20261128,5,404.6,9649.9,host RAM (RSS),9649.9,,one seed of n_models models,80.92
+new,1evh,B,gpu,20261128,5,32.2,3509.0,GPU VRAM,5131.8,3509.0,one seed of n_models models,6.44
+new,1evh,B,gpu,20261129,5,32.3,3510.0,GPU VRAM,5168.1,3510.0,one seed of n_models models,6.46
+new,1evh,B,gpu,20261130,5,32.7,3509.0,GPU VRAM,5135.8,3509.0,one seed of n_models models,6.54
+new,1pq1,B,gpu,20261128,5,52.3,6780.0,GPU VRAM,5153.6,6780.0,one seed of n_models models,10.46
+new,1pq1,B,gpu,20261129,5,52.3,6773.0,GPU VRAM,5151.5,6773.0,one seed of n_models models,10.46
+new,1pq1,B,gpu,20261130,5,56.3,6773.0,GPU VRAM,5159.5,6773.0,one seed of n_models models,11.26
+new,1d4t,B,gpu,20261128,5,32.3,4742.0,GPU VRAM,5145.2,4742.0,one seed of n_models models,6.46
+new,1d4t,B,gpu,20261129,5,32.0,4742.0,GPU VRAM,5131.5,4742.0,one seed of n_models models,6.4
+new,1d4t,B,gpu,20261130,5,32.4,4743.0,GPU VRAM,5095.7,4743.0,one seed of n_models models,6.48
+existing,36ou,B,gpu,20261128,5,38.5,6142.0,GPU VRAM,,6142.0,one seed of n_models models,7.7
+existing,36ou,B,gpu,20261129,5,37.7,6142.0,GPU VRAM,,6142.0,one seed of n_models models,7.54
+existing,36ou,B,gpu,20261130,5,36.7,6142.0,GPU VRAM,,6142.0,one seed of n_models models,7.34
+existing,8kdx,B,gpu,20261128,5,30.1,4532.0,GPU VRAM,,4532.0,one seed of n_models models,6.02
+existing,8kdx,B,gpu,20261129,5,30.2,4532.0,GPU VRAM,,4532.0,one seed of n_models models,6.04
+existing,8kdx,B,gpu,20261130,5,30.2,4532.0,GPU VRAM,,4532.0,one seed of n_models models,6.04
+new,1d4t,C1,cpu,seed20261128,1,8.7,,not measured,,,one model,8.7
+new,1d4t,C2b,cpu,seed20261128,1,44.0,,not measured,,,one model,44.0
+new,1d4t,C1,cpu,seed20261128,1,10.2,,not measured,,,one model,10.2
+new,1d4t,C2b,cpu,seed20261128,1,48.2,,not measured,,,one model,48.2
+new,1d4t,C1,cpu,seed20261128,1,13.3,,not measured,,,one model,13.3
+new,1d4t,C2b,cpu,seed20261128,1,45.9,,not measured,,,one model,45.9
+new,1d4t,C1,cpu,seed20261128,1,13.7,,not measured,,,one model,13.7
+new,1d4t,C2b,cpu,seed20261128,1,63.1,,not measured,,,one model,63.1
+new,1d4t,C1,cpu,seed20261128,1,17.2,,not measured,,,one model,17.2
+new,1d4t,C2b,cpu,seed20261128,1,59.8,,not measured,,,one model,59.8
+new,1d4t,C1,cpu,seed20261129,1,13.4,,not measured,,,one model,13.4
+new,1d4t,C2b,cpu,seed20261129,1,56.9,,not measured,,,one model,56.9
+new,1d4t,C1,cpu,seed20261129,1,13.1,,not measured,,,one model,13.1
+new,1d4t,C2b,cpu,seed20261129,1,55.6,,not measured,,,one model,55.6
+new,1d4t,C1,cpu,seed20261129,1,13.1,,not measured,,,one model,13.1
+new,1d4t,C2b,cpu,seed20261129,1,55.9,,not measured,,,one model,55.9
+new,1d4t,C1,cpu,seed20261129,1,13.4,,not measured,,,one model,13.4
+new,1d4t,C2b,cpu,seed20261129,1,38.6,,not measured,,,one model,38.6
+new,1d4t,C1,cpu,seed20261129,1,13.2,,not measured,,,one model,13.2
+new,1d4t,C2b,cpu,seed20261129,1,45.2,,not measured,,,one model,45.2
+new,1d4t,C1,cpu,seed20261130,1,10.2,,not measured,,,one model,10.2
+new,1d4t,C2b,cpu,seed20261130,1,42.6,,not measured,,,one model,42.6
+new,1d4t,C1,cpu,seed20261130,1,12.1,,not measured,,,one model,12.1
+new,1d4t,C2b,cpu,seed20261130,1,48.7,,not measured,,,one model,48.7
+new,1d4t,C1,cpu,seed20261130,1,19.4,,not measured,,,one model,19.4
+new,1d4t,C2b,cpu,seed20261130,1,81.8,,not measured,,,one model,81.8
+new,1d4t,C1,cpu,seed20261130,1,16.4,,not measured,,,one model,16.4
+new,1d4t,C2b,cpu,seed20261130,1,53.3,,not measured,,,one model,53.3
+new,1d4t,C1,cpu,seed20261130,1,8.5,,not measured,,,one model,8.5
+new,1d4t,C2b,cpu,seed20261130,1,41.7,,not measured,,,one model,41.7
+new,1evh,C1,cpu,seed20261128,1,19.9,,not measured,,,one model,19.9
+new,1evh,C2b,cpu,seed20261128,1,34.5,,not measured,,,one model,34.5
+new,1evh,C1,cpu,seed20261128,1,20.1,,not measured,,,one model,20.1
+new,1evh,C2b,cpu,seed20261128,1,33.8,,not measured,,,one model,33.8
+new,1evh,C1,cpu,seed20261128,1,20.1,,not measured,,,one model,20.1
+new,1evh,C2b,cpu,seed20261128,1,42.5,,not measured,,,one model,42.5
+new,1evh,C1,cpu,seed20261128,1,8.0,,not measured,,,one model,8.0
+new,1evh,C2b,cpu,seed20261128,1,24.4,,not measured,,,one model,24.4
+new,1evh,C1,cpu,seed20261128,1,8.0,,not measured,,,one model,8.0
+new,1evh,C2b,cpu,seed20261128,1,24.5,,not measured,,,one model,24.5
+new,1evh,C1,cpu,seed20261129,1,8.0,,not measured,,,one model,8.0
+new,1evh,C2b,cpu,seed20261129,1,24.4,,not measured,,,one model,24.4
+new,1evh,C1,cpu,seed20261129,1,8.1,,not measured,,,one model,8.1
+new,1evh,C2b,cpu,seed20261129,1,24.4,,not measured,,,one model,24.4
+new,1evh,C1,cpu,seed20261129,1,8.2,,not measured,,,one model,8.2
+new,1evh,C2b,cpu,seed20261129,1,24.6,,not measured,,,one model,24.6
+new,1evh,C1,cpu,seed20261129,1,8.1,,not measured,,,one model,8.1
+new,1evh,C2b,cpu,seed20261129,1,24.4,,not measured,,,one model,24.4
+new,1evh,C1,cpu,seed20261129,1,8.1,,not measured,,,one model,8.1
+new,1evh,C2b,cpu,seed20261129,1,24.3,,not measured,,,one model,24.3
+new,1evh,C1,cpu,seed20261130,1,8.0,,not measured,,,one model,8.0
+new,1evh,C2b,cpu,seed20261130,1,24.5,,not measured,,,one model,24.5
+new,1evh,C1,cpu,seed20261130,1,8.0,,not measured,,,one model,8.0
+new,1evh,C2b,cpu,seed20261130,1,24.3,,not measured,,,one model,24.3
+new,1evh,C1,cpu,seed20261130,1,8.0,,not measured,,,one model,8.0
+new,1evh,C2b,cpu,seed20261130,1,24.2,,not measured,,,one model,24.2
+new,1evh,C1,cpu,seed20261130,1,8.1,,not measured,,,one model,8.1
+new,1evh,C2b,cpu,seed20261130,1,24.4,,not measured,,,one model,24.4
+new,1evh,C1,cpu,seed20261130,1,8.1,,not measured,,,one model,8.1
+new,1evh,C2b,cpu,seed20261130,1,24.5,,not measured,,,one model,24.5
+new,1pq1,C1,cpu,seed20261128,1,10.2,,not measured,,,one model,10.2
+new,1pq1,C2b,cpu,seed20261128,1,78.0,,not measured,,,one model,78.0
+new,1pq1,C1,cpu,seed20261128,1,10.2,,not measured,,,one model,10.2
+new,1pq1,C2b,cpu,seed20261128,1,69.5,,not measured,,,one model,69.5
+new,1pq1,C1,cpu,seed20261128,1,10.1,,not measured,,,one model,10.1
+new,1pq1,C2b,cpu,seed20261128,1,67.7,,not measured,,,one model,67.7
+new,1pq1,C1,cpu,seed20261128,1,10.1,,not measured,,,one model,10.1
+new,1pq1,C2b,cpu,seed20261128,1,50.1,,not measured,,,one model,50.1
+new,1pq1,C1,cpu,seed20261128,1,10.1,,not measured,,,one model,10.1
+new,1pq1,C2b,cpu,seed20261128,1,87.7,,not measured,,,one model,87.7
+new,1pq1,C1,cpu,seed20261129,1,10.0,,not measured,,,one model,10.0
+new,1pq1,C2b,cpu,seed20261129,1,69.4,,not measured,,,one model,69.4
+new,1pq1,C1,cpu,seed20261129,1,10.1,,not measured,,,one model,10.1
+new,1pq1,C2b,cpu,seed20261129,1,74.6,,not measured,,,one model,74.6
+new,1pq1,C1,cpu,seed20261129,1,10.0,,not measured,,,one model,10.0
+new,1pq1,C2b,cpu,seed20261129,1,74.0,,not measured,,,one model,74.0
+new,1pq1,C1,cpu,seed20261129,1,10.3,,not measured,,,one model,10.3
+new,1pq1,C2b,cpu,seed20261129,1,77.0,,not measured,,,one model,77.0
+new,1pq1,C1,cpu,seed20261129,1,10.1,,not measured,,,one model,10.1
+new,1pq1,C2b,cpu,seed20261129,1,80.4,,not measured,,,one model,80.4
+new,1pq1,C1,cpu,seed20261130,1,10.3,,not measured,,,one model,10.3
+new,1pq1,C2b,cpu,seed20261130,1,71.8,,not measured,,,one model,71.8
+new,1pq1,C1,cpu,seed20261130,1,10.0,,not measured,,,one model,10.0
+new,1pq1,C2b,cpu,seed20261130,1,72.4,,not measured,,,one model,72.4
+new,1pq1,C1,cpu,seed20261130,1,10.1,,not measured,,,one model,10.1
+new,1pq1,C2b,cpu,seed20261130,1,72.0,,not measured,,,one model,72.0
+new,1pq1,C1,cpu,seed20261130,1,10.0,,not measured,,,one model,10.0
+new,1pq1,C2b,cpu,seed20261130,1,75.6,,not measured,,,one model,75.6
+new,1pq1,C1,cpu,seed20261130,1,10.2,,not measured,,,one model,10.2
+new,1pq1,C2b,cpu,seed20261130,1,71.3,,not measured,,,one model,71.3
+new,1qjb,C1,cpu,seed20261128,1,16.6,,not measured,,,one model,16.6
+new,1qjb,C2b,cpu,seed20261128,1,56.4,,not measured,,,one model,56.4
+new,1qjb,C1,cpu,seed20261128,1,14.5,,not measured,,,one model,14.5
+new,1qjb,C2b,cpu,seed20261128,1,54.3,,not measured,,,one model,54.3
+new,1qjb,C1,cpu,seed20261128,1,12.2,,not measured,,,one model,12.2
+new,1qjb,C2b,cpu,seed20261128,1,52.0,,not measured,,,one model,52.0
+new,1qjb,C1,cpu,seed20261128,1,13.5,,not measured,,,one model,13.5
+new,1qjb,C2b,cpu,seed20261128,1,53.1,,not measured,,,one model,53.1
+new,1qjb,C1,cpu,seed20261128,1,12.0,,not measured,,,one model,12.0
+new,1qjb,C2b,cpu,seed20261128,1,52.5,,not measured,,,one model,52.5
+new,1qjb,C1,cpu,seed20261129,1,12.3,,not measured,,,one model,12.3
+new,1qjb,C2b,cpu,seed20261129,1,51.5,,not measured,,,one model,51.5
+new,1qjb,C1,cpu,seed20261129,1,12.4,,not measured,,,one model,12.4
+new,1qjb,C2b,cpu,seed20261129,1,52.3,,not measured,,,one model,52.3
+new,1qjb,C1,cpu,seed20261129,1,12.3,,not measured,,,one model,12.3
+new,1qjb,C2b,cpu,seed20261129,1,52.1,,not measured,,,one model,52.1
+new,1qjb,C1,cpu,seed20261129,1,12.4,,not measured,,,one model,12.4
+new,1qjb,C2b,cpu,seed20261129,1,52.5,,not measured,,,one model,52.5
+new,1qjb,C1,cpu,seed20261129,1,13.9,,not measured,,,one model,13.9
+new,1qjb,C2b,cpu,seed20261129,1,54.0,,not measured,,,one model,54.0
+new,1qjb,C1,cpu,seed20261130,1,12.0,,not measured,,,one model,12.0
+new,1qjb,C2b,cpu,seed20261130,1,51.7,,not measured,,,one model,51.7
+new,1qjb,C1,cpu,seed20261130,1,13.9,,not measured,,,one model,13.9
+new,1qjb,C2b,cpu,seed20261130,1,54.7,,not measured,,,one model,54.7
+new,1qjb,C1,cpu,seed20261130,1,16.1,,not measured,,,one model,16.1
+new,1qjb,C2b,cpu,seed20261130,1,56.1,,not measured,,,one model,56.1
+new,1qjb,C1,cpu,seed20261130,1,12.6,,not measured,,,one model,12.6
+new,1qjb,C2b,cpu,seed20261130,1,53.7,,not measured,,,one model,53.7
+new,1qjb,C1,cpu,seed20261130,1,12.4,,not measured,,,one model,12.4
+new,1qjb,C2b,cpu,seed20261130,1,53.5,,not measured,,,one model,53.5
+new,1d4t,C0,cpu,seed20261128,1,11.2,,not measured,,,one model,11.2
+new,1d4t,C0,cpu,seed20261128,1,8.8,,not measured,,,one model,8.8
+new,1d4t,C0,cpu,seed20261128,1,9.2,,not measured,,,one model,9.2
+new,1d4t,C0,cpu,seed20261128,1,10.9,,not measured,,,one model,10.9
+new,1d4t,C0,cpu,seed20261128,1,10.9,,not measured,,,one model,10.9
+new,1d4t,C0,cpu,seed20261129,1,9.6,,not measured,,,one model,9.6
+new,1d4t,C0,cpu,seed20261129,1,9.7,,not measured,,,one model,9.7
+new,1d4t,C0,cpu,seed20261129,1,11.2,,not measured,,,one model,11.2
+new,1d4t,C0,cpu,seed20261129,1,10.7,,not measured,,,one model,10.7
+new,1d4t,C0,cpu,seed20261129,1,9.1,,not measured,,,one model,9.1
+new,1d4t,C0,cpu,seed20261130,1,10.6,,not measured,,,one model,10.6
+new,1d4t,C0,cpu,seed20261130,1,11.7,,not measured,,,one model,11.7
+new,1d4t,C0,cpu,seed20261130,1,11.6,,not measured,,,one model,11.6
+new,1d4t,C0,cpu,seed20261130,1,16.5,,not measured,,,one model,16.5
+new,1d4t,C0,cpu,seed20261130,1,16.7,,not measured,,,one model,16.7
+new,1evh,C0,cpu,seed20261128,1,6.8,,not measured,,,one model,6.8
+new,1evh,C0,cpu,seed20261128,1,7.3,,not measured,,,one model,7.3
+new,1evh,C0,cpu,seed20261128,1,7.9,,not measured,,,one model,7.9
+new,1evh,C0,cpu,seed20261128,1,7.9,,not measured,,,one model,7.9
+new,1evh,C0,cpu,seed20261128,1,7.9,,not measured,,,one model,7.9
+new,1evh,C0,cpu,seed20261129,1,7.8,,not measured,,,one model,7.8
+new,1evh,C0,cpu,seed20261129,1,7.6,,not measured,,,one model,7.6
+new,1evh,C0,cpu,seed20261129,1,7.9,,not measured,,,one model,7.9
+new,1evh,C0,cpu,seed20261129,1,7.4,,not measured,,,one model,7.4
+new,1evh,C0,cpu,seed20261129,1,6.8,,not measured,,,one model,6.8
+new,1evh,C0,cpu,seed20261130,1,6.8,,not measured,,,one model,6.8
+new,1evh,C0,cpu,seed20261130,1,6.7,,not measured,,,one model,6.7
+new,1evh,C0,cpu,seed20261130,1,6.8,,not measured,,,one model,6.8
+new,1evh,C0,cpu,seed20261130,1,6.8,,not measured,,,one model,6.8
+new,1evh,C0,cpu,seed20261130,1,6.8,,not measured,,,one model,6.8
+new,1pq1,C0,cpu,seed20261128,1,8.4,,not measured,,,one model,8.4
+new,1pq1,C0,cpu,seed20261128,1,8.6,,not measured,,,one model,8.6
+new,1pq1,C0,cpu,seed20261128,1,8.5,,not measured,,,one model,8.5
+new,1pq1,C0,cpu,seed20261128,1,13.0,,not measured,,,one model,13.0
+new,1pq1,C0,cpu,seed20261128,1,14.8,,not measured,,,one model,14.8
+new,1pq1,C0,cpu,seed20261129,1,8.7,,not measured,,,one model,8.7
+new,1pq1,C0,cpu,seed20261129,1,11.3,,not measured,,,one model,11.3
+new,1pq1,C0,cpu,seed20261129,1,14.9,,not measured,,,one model,14.9
+new,1pq1,C0,cpu,seed20261129,1,13.8,,not measured,,,one model,13.8
+new,1pq1,C0,cpu,seed20261129,1,12.8,,not measured,,,one model,12.8
+new,1pq1,C0,cpu,seed20261130,1,8.8,,not measured,,,one model,8.8
+new,1pq1,C0,cpu,seed20261130,1,8.5,,not measured,,,one model,8.5
+new,1pq1,C0,cpu,seed20261130,1,8.5,,not measured,,,one model,8.5
+new,1pq1,C0,cpu,seed20261130,1,8.5,,not measured,,,one model,8.5
+new,1pq1,C0,cpu,seed20261130,1,8.6,,not measured,,,one model,8.6
+new,1qjb,C0,cpu,seed20261128,1,12.0,,not measured,,,one model,12.0
+new,1qjb,C0,cpu,seed20261128,1,10.3,,not measured,,,one model,10.3
+new,1qjb,C0,cpu,seed20261128,1,10.1,,not measured,,,one model,10.1
+new,1qjb,C0,cpu,seed20261128,1,11.7,,not measured,,,one model,11.7
+new,1qjb,C0,cpu,seed20261128,1,10.0,,not measured,,,one model,10.0
+new,1qjb,C0,cpu,seed20261129,1,10.2,,not measured,,,one model,10.2
+new,1qjb,C0,cpu,seed20261129,1,10.5,,not measured,,,one model,10.5
+new,1qjb,C0,cpu,seed20261129,1,9.8,,not measured,,,one model,9.8
+new,1qjb,C0,cpu,seed20261129,1,10.0,,not measured,,,one model,10.0
+new,1qjb,C0,cpu,seed20261129,1,12.0,,not measured,,,one model,12.0
+new,1qjb,C0,cpu,seed20261130,1,9.8,,not measured,,,one model,9.8
+new,1qjb,C0,cpu,seed20261130,1,11.8,,not measured,,,one model,11.8
+new,1qjb,C0,cpu,seed20261130,1,14.5,,not measured,,,one model,14.5
+new,1qjb,C0,cpu,seed20261130,1,10.3,,not measured,,,one model,10.3
+new,1qjb,C0,cpu,seed20261130,1,10.1,,not measured,,,one model,10.1
+existing,36ou,C1,cpu,,1,8.4,,not measured,,,one model,8.4
+existing,36ou,C2b,cpu,,1,28.6,,not measured,,,one model,28.6
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,28.8,,not measured,,,one model,28.8
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,29.4,,not measured,,,one model,29.4
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,29.0,,not measured,,,one model,29.0
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,29.0,,not measured,,,one model,29.0
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,28.9,,not measured,,,one model,28.9
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,28.9,,not measured,,,one model,28.9
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,29.1,,not measured,,,one model,29.1
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,29.1,,not measured,,,one model,29.1
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,29.2,,not measured,,,one model,29.2
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,29.2,,not measured,,,one model,29.2
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,29.0,,not measured,,,one model,29.0
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,29.0,,not measured,,,one model,29.0
+existing,36ou,C1,cpu,,1,8.1,,not measured,,,one model,8.1
+existing,36ou,C2b,cpu,,1,28.9,,not measured,,,one model,28.9
+existing,36ou,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,36ou,C2b,cpu,,1,29.0,,not measured,,,one model,29.0
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,21.6,,not measured,,,one model,21.6
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,21.0,,not measured,,,one model,21.0
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,20.0,,not measured,,,one model,20.0
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,20.1,,not measured,,,one model,20.1
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,24.4,,not measured,,,one model,24.4
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,20.5,,not measured,,,one model,20.5
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,21.3,,not measured,,,one model,21.3
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,20.6,,not measured,,,one model,20.6
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,20.3,,not measured,,,one model,20.3
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,22.4,,not measured,,,one model,22.4
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,20.2,,not measured,,,one model,20.2
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,20.5,,not measured,,,one model,20.5
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,19.8,,not measured,,,one model,19.8
+existing,8kdx,C1,cpu,,1,7.0,,not measured,,,one model,7.0
+existing,8kdx,C2b,cpu,,1,20.4,,not measured,,,one model,20.4
+existing,8kdx,C1,cpu,,1,7.1,,not measured,,,one model,7.1
+existing,8kdx,C2b,cpu,,1,25.5,,not measured,,,one model,25.5
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,36.0,,not measured,,,one model,36.0
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,35.4,,not measured,,,one model,35.4
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,38.8,,not measured,,,one model,38.8
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,36.0,,not measured,,,one model,36.0
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,39.3,,not measured,,,one model,39.3
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,38.2,,not measured,,,one model,38.2
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,34.8,,not measured,,,one model,34.8
+existing,mdm2p53,C1,cpu,,1,7.9,,not measured,,,one model,7.9
+existing,mdm2p53,C2b,cpu,,1,38.5,,not measured,,,one model,38.5
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,37.8,,not measured,,,one model,37.8
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,38.3,,not measured,,,one model,38.3
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,38.3,,not measured,,,one model,38.3
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,37.5,,not measured,,,one model,37.5
+existing,mdm2p53,C1,cpu,,1,7.9,,not measured,,,one model,7.9
+existing,mdm2p53,C2b,cpu,,1,39.8,,not measured,,,one model,39.8
+existing,mdm2p53,C1,cpu,,1,8.0,,not measured,,,one model,8.0
+existing,mdm2p53,C2b,cpu,,1,38.2,,not measured,,,one model,38.2
+existing,mdm2p53,C1,cpu,,1,7.9,,not measured,,,one model,7.9
+existing,mdm2p53,C2b,cpu,,1,34.3,,not measured,,,one model,34.3
+new,1d4t,A,cpu,,20,395.0,,not measured,,,one run of n_models models,19.75
+new,1evh,A,cpu,,20,275.0,,not measured,,,one run of n_models models,13.75
+new,1pq1,A,cpu,,20,722.0,,not measured,,,one run of n_models models,36.1

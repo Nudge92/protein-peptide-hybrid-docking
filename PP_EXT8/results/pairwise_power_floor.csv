@@ -1,0 +1,6 @@
+n_nonzero_pairs,smallest_attainable_two_sided_p,reaches_0_05
+3,0.25,False
+4,0.125,False
+5,0.0625,False
+6,0.03125,True
+7,0.01562,True

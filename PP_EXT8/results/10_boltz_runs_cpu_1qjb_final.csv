@@ -1,0 +1,4 @@
+target,pdb_id,seed,accelerator,diffusion_samples,n_models,complete,wall_s,peak_rss_mib,peak_gpu_vram_mib_whole_device,returncode,oom,msa_md5,out_dir,models
+1qjb,1QJB,20261128,cpu,5,5,True,554.1,9874.2,4958,0,False,1qjb_0.csv=48e8c6494f3592033ed18708c52c9ef6 1qjb_1.csv=c276c5de87a863b91040e93f6fbcd7ec,work/boltz/1qjb_seed20261128/out,1qjb_model_0.cif 1qjb_model_1.cif 1qjb_model_2.cif 1qjb_model_3.cif 1qjb_model_4.cif
+1qjb,1QJB,20261129,cpu,5,5,True,384.9,9514.7,678,0,False,1qjb_0.csv=48e8c6494f3592033ed18708c52c9ef6 1qjb_1.csv=c276c5de87a863b91040e93f6fbcd7ec,work/boltz/1qjb_seed20261129/out,1qjb_model_0.cif 1qjb_model_1.cif 1qjb_model_2.cif 1qjb_model_3.cif 1qjb_model_4.cif
+1qjb,1QJB,20261130,cpu,5,5,True,392.0,10411.1,590,0,False,1qjb_0.csv=48e8c6494f3592033ed18708c52c9ef6 1qjb_1.csv=c276c5de87a863b91040e93f6fbcd7ec,work/boltz/1qjb_seed20261130/out,1qjb_model_0.cif 1qjb_model_1.cif 1qjb_model_2.cif 1qjb_model_3.cif 1qjb_model_4.cif

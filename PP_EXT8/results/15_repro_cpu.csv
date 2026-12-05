@@ -1,0 +1,2 @@
+target,pdb_id,seed,accelerator,diffusion_samples,n_models,complete,wall_s,peak_rss_mib,peak_gpu_vram_mib_whole_device,returncode,oom,msa_md5,out_dir,models
+1d4t,1D4T,20261128,cpu,5,5,True,307.7,5815.5,842,0,False,1d4t_0.csv=ef7f8b5838d563b1164e86bd6d3b0166 1d4t_1.csv=2952a5bdc9cace0712f001268b3d7038,work/repro_cpu/1d4t_seed20261128/out,1d4t_model_0.cif 1d4t_model_1.cif 1d4t_model_2.cif 1d4t_model_3.cif 1d4t_model_4.cif

@@ -1,0 +1,8 @@
+target,peptide_residues,conformation_call,n_alpha,n_PPII,n_beta_extended,n_other,ca_end_to_end_A,ca_end_to_end_per_residue_A
+mdm2p53,13,alpha,6,3,0,4,23.2,1.93
+36ou,9,PPII,0,3,2,4,20.42,2.55
+8kdx,10,PPII,2,5,0,3,18.73,2.08
+1d4t,11,PPII,0,4,3,4,27.89,2.79
+1evh,5,PPII,0,3,0,2,12.12,3.03
+1pq1,33,alpha,27,2,0,4,48.68,1.52
+1qjb,8,PPII,0,4,2,2,14.41,2.06
